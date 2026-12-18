@@ -23,6 +23,11 @@ self.addEventListener("fetch", (e) => {
     (u.origin !== location.origin && u.hostname !== "cdnjs.cloudflare.com")
   )
     return;
+  // Haber akışı her zaman ağdan gelir; eski başlıklar güncelmiş gibi gösterilmez.
+  if (u.origin === location.origin && u.pathname.endsWith("/news.json")) {
+    e.respondWith(fetch(e.request, {cache: "no-store"}));
+    return;
+  }
   const data = u.pathname.endsWith("/data.json"),
     key = data ? new URL("data.json", self.registration.scope).href : e.request;
   e.respondWith(

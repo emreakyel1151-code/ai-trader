@@ -234,6 +234,17 @@
       #legend {
         margin: 8px 0 12px;
       }
+      #news { padding: 18px; }
+      #newsStatus { margin-bottom: 10px; }
+      #newsStatus.warn { color: #ffc779; }
+      #newsSources { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+      #newsSources .chip { font-weight: 550; }
+      #newsSources .warn { color: #ffc779; }
+      .headline { display: block; padding: 12px 0; border-top: 1px solid #213540; }
+      .headline a { display: block; color: #f1f7fa; font-weight: 620; text-decoration: none; overflow-wrap: anywhere; }
+      .headline a:hover { color: #76ebbc; text-decoration: underline; }
+      .headline small { display: block; margin-top: 5px; }
+      #newsMore { width: 100%; margin-top: 12px; }
       #more {
         width: 100%;
       }
@@ -299,6 +310,17 @@
           <p id="chartHint"></p>
         </section>
       </div>
+      <section id="news" aria-label="Piyasa haberleri">
+        <div class="row">
+          <h2>Piyasa haberleri</h2>
+          <small id="newsUpdated"></small>
+        </div>
+        <p id="newsStatus" role="status">Haber akışı okunuyor…</p>
+        <div id="newsSources"></div>
+        <div id="newsList"></div>
+        <button id="newsMore" hidden type="button">Tüm haberleri göster</button>
+        <p>Gemini bu haber başlıklarını ve mevcut kısa özetleri işlem kararında değerlendirir. AI yorumları işlem akışındadır.</p>
+      </section>
       <nav id="filters"></nav>
       <div class="columns">
         <div>
@@ -596,7 +618,67 @@
           },
         });
       }
+      let newsRows = [], newsExpanded = false, newsRequest = 0;
+      function renderNews() {
+        $("newsList").replaceChildren();
+        for (const h of newsRows.slice(0, newsExpanded ? newsRows.length : 6)) {
+          const row = document.createElement("div");
+          row.className = "headline";
+          let title = document.createElement("strong");
+          try {
+            if (typeof h.url !== "string") throw Error();
+            const url = new URL(h.url);
+            if (!["https:", "http:"].includes(url.protocol)) throw Error();
+            title = document.createElement("a");
+            title.href = url.href;
+            title.target = "_blank";
+            title.rel = "noopener noreferrer";
+          } catch {}
+          title.textContent = h.baslik;
+          const meta = document.createElement("small");
+          meta.textContent = h.kaynak + " · " + h.kategori + " · " + date(h.yayin_zamani) + " · " + h.id;
+          row.append(title, meta);
+          $("newsList").append(row);
+        }
+        $("newsMore").hidden = newsRows.length <= 6;
+        $("newsMore").textContent = newsExpanded ? "Daha az göster" : "Tüm " + newsRows.length + " haberi göster";
+      }
+      async function refreshNews() {
+        const request = ++newsRequest;
+        try {
+          const r = await fetch("news.json?t=" + Date.now(), {cache: "no-store"});
+          if (!r.ok) throw Error();
+          const d = await r.json();
+          if (!Array.isArray(d.haberler) || !Array.isArray(d.kaynaklar)) throw Error();
+          if (request !== newsRequest) return;
+          newsRows = d.haberler;
+          $("newsUpdated").textContent = "Tarama · " + date(d.guncelleme);
+          const age = (Date.now() - Date.parse(d.guncelleme)) / 3600000;
+          const failed = d.kaynaklar.filter(s => s.durum === "ERISIM_HATASI").length;
+          const stale = !Number.isFinite(age) || age > 4 || age < -0.1;
+          $("newsStatus").textContent = (stale ? "Eski tarama · " : "") + d.durum + " · " + newsRows.length + " haber" + (failed ? " · " + failed + " kaynak erişilemedi" : "");
+          $("newsStatus").classList.toggle("warn", stale || !!failed || !newsRows.length || d.test);
+          $("newsSources").replaceChildren();
+          for (const s of d.kaynaklar) {
+            const badge = document.createElement("span");
+            badge.className = "chip" + (s.durum === "ERISIM_HATASI" ? " warn" : "");
+            badge.textContent = s.kaynak + " · " + (s.durum === "ERISIM_HATASI" ? "erişilemedi" : s.adet);
+            $("newsSources").append(badge);
+          }
+          renderNews();
+        } catch {
+          if (request !== newsRequest) return;
+          newsRows = [];
+          $("newsUpdated").textContent = "";
+          $("newsSources").replaceChildren();
+          $("newsStatus").textContent = "Haber akışı henüz hazır değil veya ağ erişimi yok.";
+          $("newsStatus").classList.add("warn");
+          renderNews();
+        }
+      }
+      $("newsMore").onclick = () => { newsExpanded = !newsExpanded; renderNews(); };
       async function refresh() {
+        refreshNews();
         $("refresh").disabled = true;
         try {
           const r = await fetch("data.json?t=" + Date.now(), {
