@@ -1,5 +1,6 @@
 """OHLC adaptörleri. Mum = (başlangıç epoch, düşük, yüksek, kapanış)."""
 
+import analiz
 import logging, os, json, time
 from urllib.request import Request, urlopen
 from bisect import bisect_right
@@ -167,6 +168,7 @@ def quote(bars, since, step=300, continuous=False):
 
 
 def prices(stocks, t, last, leveraged):
+    analiz.series.clear()
     out = {}
     now = int(t.timestamp())
 
@@ -224,6 +226,7 @@ def prices(stocks, t, last, leveraged):
                 if since and since < bars[0][0] - 86400:
                     raise ValueError("Geçmiş yetersiz")
                 out[a] = quote(bars, since)
+                analiz.capture(a, bars, 300, t)
                 if a == "USD":
                     fx = bars
                 break
@@ -239,7 +242,9 @@ def prices(stocks, t, last, leveraged):
                 bars = kraken(a) if step == 300 else gecko(a, now)
                 if now - bars[-1][0] > 900:
                     raise ValueError("Eski kripto fiyatı")
-                out[a] = quote(convert(bars, fx, step=step), prev(a), step, True)
+                converted = convert(bars, fx, step=step)
+                out[a] = quote(converted, prev(a), step, True)
+                analiz.capture(a, converted, step, t, True)
                 break
             except Exception as e:
                 warn(a + (" Kraken" if step == 300 else " CoinGecko"), e)
