@@ -39,10 +39,12 @@ jobs:
       - name: Durumu kaydet
         run: |
           git add data.json runtime.json
+          if [ -f news.json ]; then git add news.json; fi
           git diff --cached --quiet || git commit -m "Update virtual portfolio"
           git push origin HEAD:main
           mkdir -p _site
           cp index.html manifest.json sw.js icon*.png data.json _site/
+          if [ -f news.json ]; then cp news.json _site/; fi
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
