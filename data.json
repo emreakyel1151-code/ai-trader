@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-18T18:57:03+03:00",
+ "guncelleme": "2026-12-18T23:55:25+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "max_kaldirac": 5,
@@ -7,11 +7,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6994.0,
-  "toplam_deger": 9994.0,
-  "kar_zarar_yuzde": -0.060000000000004494,
+  "nakit": 6993.627041666667,
+  "toplam_deger": 10057.604806533429,
+  "kar_zarar_yuzde": 0.5760480653342892,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 0,
+  "toplam_finansman": 0.37295833333333334,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -22,10 +22,10 @@
    "kaldirac": 2,
    "adet": 0.002589703093114123,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2316867.912755585,
+   "guncel_fiyat": 2341572.584513855,
    "teminat": 3000,
-   "anlik_kar_zarar": 0,
-   "anlik_kar_zarar_yuzde": 0,
+   "anlik_kar_zarar": 63.97776486676186,
+   "anlik_kar_zarar_yuzde": 2.1325921622253956,
    "likidasyon_fiyati": 1158433.9563777924,
    "acilis_zamani": "2026-12-18T18:57:03+03:00"
   }
@@ -49,6 +49,10 @@
   {
    "zaman": "2026-12-18T18:57:03+03:00",
    "toplam_deger": 9994.0
+  },
+  {
+   "zaman": "2026-12-18T23:55:25+03:00",
+   "toplam_deger": 10057.604806533429
   }
  ],
  "kiyas": {
@@ -56,17 +60,29 @@
    {
     "zaman": "2026-12-18T18:57:03+03:00",
     "deger": 10000.0
+   },
+   {
+    "zaman": "2026-12-18T23:55:25+03:00",
+    "deger": 10048.926556439654
    }
   ],
   "btc": [
    {
     "zaman": "2026-12-18T18:57:03+03:00",
     "deger": 10000.0
+   },
+   {
+    "zaman": "2026-12-18T23:55:25+03:00",
+    "deger": 10106.629608111269
    }
   ],
   "bist100": [
    {
     "zaman": "2026-12-18T18:57:03+03:00",
+    "deger": 10000.0
+   },
+   {
+    "zaman": "2026-12-18T23:55:25+03:00",
     "deger": 10000.0
    }
   ],
@@ -74,6 +90,10 @@
    {
     "zaman": "2026-12-18T18:57:03+03:00",
     "deger": 10000.0
+   },
+   {
+    "zaman": "2026-12-18T23:55:25+03:00",
+    "deger": 10001.657067187381
    }
   ]
  },
@@ -81,6 +101,10 @@
   {
    "zaman": "2026-12-18T18:57:03+03:00",
    "not": "BIST kapalı olduğu için hisse senedi işlemlerine ara verildi. Nakit rezervimin bir kısmını BTC'nin momentumuna dahil ederek kaldıraçlı bir şekilde değerlendirmeyi uygun gördüm. · Fiyat yok, son değer taşındı: BIMAS"
+  },
+  {
+   "zaman": "2026-12-18T23:55:25+03:00",
+   "not": "BTC pozisyonum kârda ve piyasa trendi destekliyor. BIST kapalı olduğu ve kripto piyasasında halihazırda aktif bir pozisyonum bulunduğu için günlük işlem limitimi ve risk yönetimimi koruyarak beklemeyi tercih ediyorum."
   }
  ]
 }
