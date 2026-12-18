@@ -1,0 +1,236 @@
+{
+ "guncelleme": "2026-12-19T02:17:13+03:00",
+ "test": false,
+ "durum": "Güncel haberler",
+ "kaynaklar": [
+  {
+   "kaynak": "TCMB",
+   "durum": "GUNCEL_HABER_YOK",
+   "adet": 0
+  },
+  {
+   "kaynak": "Fed",
+   "durum": "GUNCEL_HABER_YOK",
+   "adet": 0
+  },
+  {
+   "kaynak": "ECB",
+   "durum": "OK",
+   "adet": 4
+  },
+  {
+   "kaynak": "TRT Haber",
+   "durum": "OK",
+   "adet": 5
+  },
+  {
+   "kaynak": "BBC Business",
+   "durum": "OK",
+   "adet": 5
+  },
+  {
+   "kaynak": "CoinDesk",
+   "durum": "OK",
+   "adet": 5
+  },
+  {
+   "kaynak": "Cointelegraph",
+   "durum": "OK",
+   "adet": 5
+  }
+ ],
+ "haberler": [
+  {
+   "id": "H-aa4d445923",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Late Christmas shopping surge 'essential' says retail association",
+   "yayin_zamani": "2026-12-19T02:01:42+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-182ca08196",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Binance restricts KuCoin transactions following EU sanctions",
+   "yayin_zamani": "2026-12-19T01:05:48+03:00",
+   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-19T00:58:56+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-4fcde2da4c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+   "yayin_zamani": "2026-12-19T00:31:21+03:00",
+   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-51e0063c33",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
+   "yayin_zamani": "2026-12-19T00:28:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html"
+  },
+  {
+   "id": "H-3fc0749a12",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Gas bills to rise by £237 a year from January",
+   "yayin_zamani": "2026-12-19T00:26:25+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-df5701d50f",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+   "yayin_zamani": "2026-12-19T00:09:22+03:00",
+   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-e568cd5039",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "French Parliament passes 2027 budget without stablecoin swap tax",
+   "yayin_zamani": "2026-12-18T23:49:01+03:00",
+   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-b452931a9b",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
+   "yayin_zamani": "2026-12-18T22:25:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiyenin-sanayide-guclenmesi-avrupaya-da-guc-katmaktadir-967122.html"
+  },
+  {
+   "id": "H-44e9bee62a",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
+   "yayin_zamani": "2026-12-18T22:09:13+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
+  },
+  {
+   "id": "H-cf0a15c78b",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
+   "yayin_zamani": "2026-12-18T22:02:37+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
+  },
+  {
+   "id": "H-3e8b79e19b",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
+   "yayin_zamani": "2026-12-18T21:35:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html"
+  },
+  {
+   "id": "H-e53cf84bf1",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "We have never seen this many cyber-attacks. This is why they're happening",
+   "yayin_zamani": "2026-12-18T19:25:48+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-534d378ab5",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
+   "yayin_zamani": "2026-12-18T19:08:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
+  },
+  {
+   "id": "H-877147b694",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Bee Network fares frozen for whole of 2027",
+   "yayin_zamani": "2026-12-18T18:54:49+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-b3c0dd7ff8",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+   "yayin_zamani": "2026-12-18T17:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
+  },
+  {
+   "id": "H-95d49ae79e",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altının günü düşüşle kapattı",
+   "yayin_zamani": "2026-12-18T16:50:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html"
+  },
+  {
+   "id": "H-f237bb5b0e",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Free activities for families over Christmas",
+   "yayin_zamani": "2026-12-18T16:30:41+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-0506085e12",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin’s year in summary: More pain, less gain",
+   "yayin_zamani": "2026-12-18T15:22:40+03:00",
+   "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
+  },
+  {
+   "id": "H-56bf09ce31",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
+   "yayin_zamani": "2026-12-18T13:37:46+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
+  },
+  {
+   "id": "H-1034956f8f",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "ECB wage tracker at 2.7% in 2027",
+   "yayin_zamani": "2026-12-18T12:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+  },
+  {
+   "id": "H-4c2206c880",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
+   "yayin_zamani": "2026-12-18T10:52:10+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
+  },
+  {
+   "id": "H-15e8520af5",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+   "yayin_zamani": "2026-12-17T17:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
+  },
+  {
+   "id": "H-1c18677698",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Monetary policy decisions",
+   "yayin_zamani": "2026-12-17T16:15:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  }
+ ]
+}
