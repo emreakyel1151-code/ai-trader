@@ -1,6 +1,6 @@
 """OHLC adaptörleri. Mum = (başlangıç epoch, düşük, yüksek, kapanış)."""
 
-import logging, os, json
+import logging, os, json, time
 from urllib.request import Request, urlopen
 from bisect import bisect_right
 from datetime import datetime
@@ -41,18 +41,64 @@ def check(rows):
     return sorted(rows)
 
 
-def yahoo(symbol):
+def clean_yahoo(df, symbol, since=None):
+    rows = []
+    bad = []
+    if df is None or df.empty:
+        raise ValueError("Yahoo boş yanıt verdi")
+    for idx, x in df.sort_index().iterrows():
+        if x[["Low", "High", "Close"]].isna().all() and any(
+            x.get(k, 0) > 0 for k in ("Dividends", "Stock Splits", "Capital Gains")
+        ):
+            continue
+        stamp = int(idx.timestamp())
+        try:
+            low, high, close = map(float, (x.Low, x.High, x.Close))
+            if not 0 < low <= close <= high < 1e15:
+                raise ValueError("0 < düşük <= kapanış <= yüksek koşulu sağlanmadı")
+        except (ValueError, TypeError, OverflowError) as exc:
+            bad.append(stamp)
+            if len(bad) <= 3:
+                logging.warning(
+                    "%s geçersiz mum %s [%s, %s, %s]: %s",
+                    symbol,
+                    idx,
+                    x.Low,
+                    x.High,
+                    x.Close,
+                    exc,
+                )
+            continue
+        rows.append((stamp, low, high, close))
+    if not rows:
+        raise ValueError("Geçerli fiyat mumu bulunamadı")
+    if bad and bad[-1] >= rows[-1][0]:
+        raise ValueError("En son mum geçersiz")
+    if since is not None and any(ts + 300 > since for ts in bad):
+        raise ValueError("Likidasyon kontrol aralığında geçersiz mum")
+    return check(rows)
+
+
+def yahoo(symbol, since=None):
     import yfinance as yf
 
     df = yf.Ticker(symbol).history(
-        period="5d", interval="5m", auto_adjust=False, timeout=12, raise_errors=True
+        period="5d",
+        interval="5m",
+        actions=False,
+        auto_adjust=False,
+        timeout=12,
+        raise_errors=True,
     )
-    return check(
-        [
-            (int(idx.timestamp()), float(x.Low), float(x.High), float(x.Close))
-            for idx, x in df.iterrows()
-        ]
-    )
+    return clean_yahoo(df, symbol, since)
+
+
+def reason(e):
+    msg = " ".join(str(e).split())
+    for k in ("GEMINI_API_KEY", "COINGECKO_API_KEY"):
+        if os.getenv(k):
+            msg = msg.replace(os.environ[k], "***")
+    return f"{type(e).__name__}: {msg[:300]}"
 
 
 def kraken(symbol):
@@ -132,7 +178,7 @@ def prices(stocks, t, last, leveraged):
         )
 
     def warn(a, e):
-        logging.warning("%s fiyat sorunu: %s", a, type(e).__name__)
+        logging.warning("%s fiyat sorunu: %s", a, reason(e))
 
     fx = None
     for a, code in [
@@ -141,31 +187,50 @@ def prices(stocks, t, last, leveraged):
         ("ALTIN", "GC=F"),
         ("XU100", "XU100.IS"),
     ] + [(s, s + ".IS") for s in stocks]:
-        try:
-            bars = yahoo(code)
-            age = now - bars[-1][0]
-            if age > 7 * 86400 or (
-                (a in stocks or a == "XU100") and bist_open(t) and age > 2700
-            ):
-                raise ValueError("Eski piyasa")
-            if (
-                a in ("USD", "EUR", "ALTIN")
-                and age > 3600
-                and not (
-                    t.weekday() >= 5 or (t.weekday() == 0 and t.hour < 5) or t.hour < 3
-                )
-            ):
-                raise ValueError("Eski fiyat")
-            if a == "USD":
-                fx = bars
-            if a == "ALTIN":
-                bars = convert(bars, fx, 31.1035)
-            since = prev(a)
-            if since and since < bars[0][0] - 86400:
-                raise ValueError("Geçmiş yetersiz")
-            out[a] = quote(bars, since)
-        except Exception as e:
-            warn(a, e)
+        for attempt in range(1, 4):
+            try:
+                since = prev(a)
+                if a == "USD":
+                    since = min(
+                        (
+                            v
+                            for v in [since, prev("ALTIN"), *(prev(c) for c in COINS)]
+                            if v is not None
+                        ),
+                        default=None,
+                    )
+                bars = yahoo(code, since)
+                age = now - bars[-1][0]
+                if age > 7 * 86400 or (
+                    (a in stocks or a == "XU100") and bist_open(t) and age > 2700
+                ):
+                    raise ValueError("Eski piyasa")
+                if (
+                    a in ("USD", "EUR", "ALTIN")
+                    and age > 3600
+                    and not (
+                        t.weekday() >= 5
+                        or (t.weekday() == 0 and t.hour < 5)
+                        or t.hour < 3
+                    )
+                ):
+                    raise ValueError("Eski fiyat")
+
+                if a == "ALTIN":
+                    if not fx:
+                        raise ValueError("USD/TL yok")
+                    bars = convert(bars, fx, 31.1035)
+                since = prev(a)
+                if since and since < bars[0][0] - 86400:
+                    raise ValueError("Geçmiş yetersiz")
+                out[a] = quote(bars, since)
+                if a == "USD":
+                    fx = bars
+                break
+            except Exception as e:
+                logging.warning("%s deneme %d/3: %s", code, attempt, reason(e))
+                if attempt < 3:
+                    time.sleep(2**attempt)
     if not fx:
         return out
     for a in COINS:
