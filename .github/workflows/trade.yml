@@ -1,0 +1,57 @@
+name: Sanal Trader
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+      timezone: "Europe/Istanbul"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: virtual-trader
+  cancel-in-progress: false
+env:
+  TZ: Europe/Istanbul
+jobs:
+  trade:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python -m unittest -v
+      - name: Simülasyon
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python trader.py --live
+      - name: Durumu kaydet
+        run: |
+          git add data.json runtime.json
+          git diff --cached --quiet || git commit -m "Update virtual portfolio"
+          git push origin HEAD:main
+          mkdir -p _site
+          cp index.html manifest.json sw.js icon*.png data.json _site/
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  publish:
+    needs: trade
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
