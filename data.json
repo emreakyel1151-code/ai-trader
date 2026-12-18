@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T02:17:08+03:00",
+ "guncelleme": "2026-12-19T02:27:27+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "max_kaldirac": 5,
@@ -7,11 +7,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6993.449895833333,
-  "toplam_deger": 10064.527335852346,
-  "kar_zarar_yuzde": 0.6452733585234682,
+  "nakit": 6993.437,
+  "toplam_deger": 10066.137285284452,
+  "kar_zarar_yuzde": 0.6613728528445328,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 0.5501041666666666,
+  "toplam_finansman": 0.563,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -22,10 +22,10 @@
    "kaldirac": 2,
    "adet": 0.002589703093114123,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2344314.0861057285,
+   "guncel_fiyat": 2344940.7391262054,
    "teminat": 3000,
-   "anlik_kar_zarar": 71.07744001901358,
-   "anlik_kar_zarar_yuzde": 2.3692480006337857,
+   "anlik_kar_zarar": 72.70028528445197,
+   "anlik_kar_zarar_yuzde": 2.4233428428150656,
    "likidasyon_fiyati": 1158433.9563777924,
    "acilis_zamani": "2026-12-18T18:57:03+03:00"
   }
@@ -57,6 +57,10 @@
   {
    "zaman": "2026-12-19T02:17:08+03:00",
    "toplam_deger": 10064.527335852346
+  },
+  {
+   "zaman": "2026-12-19T02:27:27+03:00",
+   "toplam_deger": 10066.137285284452
   }
  ],
  "kiyas": {
@@ -72,6 +76,10 @@
    {
     "zaman": "2026-12-19T02:17:08+03:00",
     "deger": 10054.906222515814
+   },
+   {
+    "zaman": "2026-12-19T02:27:27+03:00",
+    "deger": 10054.906222515814
    }
   ],
   "btc": [
@@ -86,6 +94,10 @@
    {
     "zaman": "2026-12-19T02:17:08+03:00",
     "deger": 10118.462400031689
+   },
+   {
+    "zaman": "2026-12-19T02:27:27+03:00",
+    "deger": 10121.167142140754
    }
   ],
   "bist100": [
@@ -99,6 +111,10 @@
    },
    {
     "zaman": "2026-12-19T02:17:08+03:00",
+    "deger": 10000.0
+   },
+   {
+    "zaman": "2026-12-19T02:27:27+03:00",
     "deger": 10000.0
    }
   ],
@@ -114,6 +130,10 @@
    {
     "zaman": "2026-12-19T02:17:08+03:00",
     "deger": 10002.444228629725
+   },
+   {
+    "zaman": "2026-12-19T02:27:27+03:00",
+    "deger": 10002.501534698446
    }
   ]
  },
@@ -129,6 +149,10 @@
   {
    "zaman": "2026-12-19T02:17:08+03:00",
    "not": "BIST kapalı olduğu için hisse senetlerinde işlem yapılamıyor. Kripto piyasasında Texas'taki yeni enerji maliyeti düzenlemeleri (Cointelegraph, H-df5701d50f) ve genel belirsizlikler, mevcut BTC pozisyonumdaki (2.36% kâr) kârın korunmasını ve piyasanın biraz daha soğumasını beklemeyi daha güvenli kılıyor. ECB'den gelen haberler (H-b3c0dd7ff8, H-1034956f8f) ve genel küresel ekonomik daralma sinyalleri risk iştahını baskılıyor. Mevcut BTC pozisyonunu riske atmadan piyasa yönünü teyit etmeyi tercih ediyorum."
+  },
+  {
+   "zaman": "2026-12-19T02:27:27+03:00",
+   "not": "Teknik: BTC 4 saatlik grafiklerde Bollinger orta bandına (2351829) göre negatif bir momentum sergiliyor. RSI (41.6) ve MACD histogramındaki düşüş, piyasadaki kararsızlığın sürdüğünü gösteriyor. Strateji: Mevcut BTC uzun pozisyonum %2.4 kar seviyesinde korunuyor. Texas enerji düzenlemeleri (Cointelegraph, H-df5701d50f) ve küresel ekonomik belirsizlikler (ECB raporları) piyasayı baskılıyor. BIST kapalı. Volatilite ve risk priminin yüksek olması nedeniyle pozisyonumu koruyup piyasanın net bir yön tayin etmesini izlemeyi, yeni bir emirle riski artırmamayı tercih ediyorum."
   }
  ]
 }
