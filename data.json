@@ -1,0 +1,86 @@
+{
+ "guncelleme": "2026-12-18T18:57:03+03:00",
+ "baslangic_nakit": 10000,
+ "ayarlar": {
+  "max_kaldirac": 5,
+  "tek_pozisyon_siniri": 0.3,
+  "gunluk_islem_siniri": 3
+ },
+ "portfoy": {
+  "nakit": 6994.0,
+  "toplam_deger": 9994.0,
+  "kar_zarar_yuzde": -0.060000000000004494,
+  "toplam_komisyon": 6.0,
+  "toplam_finansman": 0,
+  "likidasyon_sayisi": 0
+ },
+ "pozisyonlar": [
+  {
+   "id": "40ac9aea8b47407b8ea652573eafca52",
+   "varlik": "BTC",
+   "yon": "LONG",
+   "kaldirac": 2,
+   "adet": 0.002589703093114123,
+   "giris_fiyati": 2316867.912755585,
+   "guncel_fiyat": 2316867.912755585,
+   "teminat": 3000,
+   "anlik_kar_zarar": 0,
+   "anlik_kar_zarar_yuzde": 0,
+   "likidasyon_fiyati": 1158433.9563777924,
+   "acilis_zamani": "2026-12-18T18:57:03+03:00"
+  }
+ ],
+ "islemler": [
+  {
+   "zaman": "2026-12-18T18:57:03+03:00",
+   "varlik": "BTC",
+   "islem": "LONG_AC",
+   "fiyat": 2316867.912755585,
+   "miktar_tl": 3000,
+   "kaldirac": 2,
+   "komisyon": 6.0,
+   "gerekce": "Kripto piyasasındaki volatiliteden yararlanmak ve agresif büyüme hedefiyle yükseliş yönlü pozisyon açıldı.",
+   "durum": "uygulandi",
+   "red_nedeni": null,
+   "kar_zarar": null
+  }
+ ],
+ "gecmis": [
+  {
+   "zaman": "2026-12-18T18:57:03+03:00",
+   "toplam_deger": 9994.0
+  }
+ ],
+ "kiyas": {
+  "gram_altin": [
+   {
+    "zaman": "2026-12-18T18:57:03+03:00",
+    "deger": 10000.0
+   }
+  ],
+  "btc": [
+   {
+    "zaman": "2026-12-18T18:57:03+03:00",
+    "deger": 10000.0
+   }
+  ],
+  "bist100": [
+   {
+    "zaman": "2026-12-18T18:57:03+03:00",
+    "deger": 10000.0
+   }
+  ],
+  "mevduat": [
+   {
+    "zaman": "2026-12-18T18:57:03+03:00",
+    "deger": 10000.0
+   }
+  ]
+ },
+ "ai_notlari": [
+  {
+   "zaman": "2026-12-18T18:57:03+03:00",
+   "not": "BIST kapalı olduğu için hisse senedi işlemlerine ara verildi. Nakit rezervimin bir kısmını BTC'nin momentumuna dahil ederek kaldıraçlı bir şekilde değerlendirmeyi uygun gördüm. · Fiyat yok, son değer taşındı: BIMAS"
+  }
+ ]
+}
