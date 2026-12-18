@@ -1,0 +1,650 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#091219" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="apple-touch-icon" href="icon192.png" />
+    <title>Vektör • Sanal Trader</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        color: #f1f7fa;
+        background: #091219;
+        font:
+          15px/1.5 system-ui,
+          sans-serif;
+        margin: 0;
+        font-variant-numeric: tabular-nums;
+      }
+      main {
+        max-width: 1100px;
+        margin: auto;
+        padding: 16px 15px 80px;
+      }
+      header,
+      .row,
+      nav {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      header,
+      .row {
+        justify-content: space-between;
+      }
+      header {
+        margin: 6px 0 22px;
+      }
+      header strong {
+        font-size: 22px;
+        letter-spacing: -1px;
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+      img {
+        border-radius: 10px;
+      }
+      small,
+      p,
+      time,
+      footer {
+        font-size: 13px;
+        color: #a0b3c0;
+      }
+      p {
+        margin: 6px 0;
+      }
+      button {
+        color: inherit;
+        font: inherit;
+        font-size: 13px;
+        background: #142630;
+        border: 1px solid #2a414e;
+        padding: 9px 13px;
+        border-radius: 11px;
+        cursor: pointer;
+      }
+      button:hover,
+      button.active {
+        background: #8af2c6;
+        color: #092820;
+      }
+      button:focus-visible {
+        outline: 2px solid #fff;
+      }
+      section,
+      article {
+        background: #101e28;
+        border: 1px solid #213540;
+        border-radius: 20px;
+        padding: 18px;
+        margin-bottom: 14px;
+        min-width: 0;
+      }
+      .hero {
+        background:
+          radial-gradient(ellipse at top right, #15443e, transparent 65%),
+          #10222b;
+        border-color: #28504b;
+        padding: 22px;
+      }
+      .label {
+        font-weight: 650;
+        text-transform: uppercase;
+        letter-spacing: 1.6px;
+        font-size: 11px;
+        color: #b9d5d6;
+      }
+      h1 {
+        margin: 7px 0 0;
+        font-size: clamp(34px, 7vw, 49px);
+        letter-spacing: -1.8px;
+      }
+      h2 {
+        font-size: 18px;
+        letter-spacing: -0.5px;
+        margin: 0 0 12px;
+      }
+      .up {
+        color: #76ebbc;
+      }
+      .down {
+        color: #ff868e;
+      }
+      .metrics {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 8px;
+        margin-top: 15px;
+        border-top: 1px solid #ffffff1c;
+        padding-top: 15px;
+      }
+      .metrics b {
+        display: block;
+        font-size: 15px;
+      }
+      .chip {
+        display: inline-block;
+        background: #253d4c;
+        border-radius: 7px;
+        padding: 4px 8px;
+        font-size: 11px;
+        font-weight: 750;
+        letter-spacing: 0.3px;
+      }
+      .alert {
+        background: #702735;
+        color: #fff;
+      }
+      .chart {
+        height: 270px;
+        position: relative;
+      }
+      .grid {
+        display: grid;
+        gap: 14px;
+        grid-template-columns: repeat(auto-fit, minmax(min(285px, 100%), 1fr));
+      }
+      nav {
+        gap: 6px;
+        margin: 24px 0;
+      }
+      article {
+        overflow-wrap: anywhere;
+      }
+      article h2 {
+        margin: 0;
+      }
+      #feed {
+        border-left: 1px solid #2c414f;
+        margin-left: 6px;
+        padding-left: 16px;
+      }
+      #feed article {
+        position: relative;
+        border-radius: 14px;
+        padding: 15px;
+      }
+      #feed article:before {
+        content: "";
+        position: absolute;
+        left: -22px;
+        top: 22px;
+        background: #76ebbc;
+        width: 9px;
+        height: 9px;
+        border-radius: 50%;
+      }
+      #feed article.danger {
+        background: #361a25;
+        border-color: #ca434c;
+      }
+      #feed article.danger:before {
+        background: #ff4556;
+      }
+      .muted {
+        opacity: 0.68;
+      }
+      .note {
+        background: #171f34;
+        border-color: #303a60;
+      }
+      .note b {
+        color: #b6bbff;
+      }
+      #status {
+        color: #ffc779;
+      }
+      #status:empty {
+        display: none;
+      }
+      footer {
+        margin-top: 25px;
+      }
+      #chartHint {
+        font-size: 12px;
+      }
+      #legend button {
+        font-size: 12px;
+        padding: 6px 9px;
+        background: transparent;
+        color: inherit;
+      }
+      #legend button.off {
+        opacity: 0.42;
+        text-decoration: line-through;
+      }
+      .dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        margin-right: 6px;
+      }
+      #legend {
+        margin: 8px 0 12px;
+      }
+      #more {
+        width: 100%;
+      }
+      @media (min-width: 780px) {
+        main {
+          padding: 30px;
+        }
+        .top {
+          display: grid;
+          grid-template-columns: 2fr 3fr;
+          gap: 15px;
+        }
+        .hero {
+          display: flex;
+          flex-direction: column;
+          justify-content: center;
+        }
+        .hero .metrics {
+          gap: 24px 10px;
+        }
+        .columns {
+          display: grid;
+          grid-template-columns: 1fr 1.25fr;
+          gap: 24px;
+        }
+        section,
+        article {
+          padding: 22px;
+        }
+      }
+    </style>
+    <script
+      defer
+      src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"
+    ></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <strong
+          ><img src="icon192.png" width="36" height="36" alt="" />Vektör</strong
+        ><span class="chip up">SANAL PORTFÖY</span
+        ><button id="refresh">↻ Yenile</button>
+      </header>
+      <p role="status" id="status">Portföy okunuyor…</p>
+      <div class="top">
+        <section class="hero">
+          <div class="label">Toplam değer</div>
+          <h1 id="value">—</h1>
+          <b id="change"></b>
+          <div class="metrics" id="metrics"></div>
+          <p id="updated"></p>
+        </section>
+        <section>
+          <div class="row">
+            <h2>Portföy ve kıyaslar</h2>
+            <small>TL · Tüm dönem</small>
+          </div>
+          <nav id="legend"></nav>
+          <div class="chart">
+            <canvas id="plot" aria-label="Portföy ve kıyas değerleri"></canvas>
+          </div>
+          <p id="chartHint"></p>
+        </section>
+      </div>
+      <nav id="filters"></nav>
+      <div class="columns">
+        <div>
+          <h2 id="posTitle">Açık pozisyonlar</h2>
+          <div class="grid" id="pos"></div>
+        </div>
+        <div>
+          <h2>İşlem akışı</h2>
+          <div id="feed"></div>
+          <button hidden id="more">Daha fazla göster</button>
+        </div>
+      </div>
+      <footer>
+        Yalnızca simülasyon · Tüm saatler İstanbul · Fiyatlar gecikebilir.
+        Gerçek emir iletilmez.
+      </footer>
+    </main>
+    <script>
+      "use strict";
+      const $ = (id) => document.getElementById(id),
+        esc = (s) =>
+          String(s ?? "").replace(
+            /[&<>"']/g,
+            (x) => "&#" + x.charCodeAt(0) + ";",
+          );
+      const num = (n, k = 2) =>
+          Number(n).toLocaleString("tr-TR", {
+            maximumFractionDigits: k,
+            minimumFractionDigits: 2,
+          }),
+        tl = (n) => num(n) + " ₺",
+        pct = (n) => (n > 0 ? "+" : "") + num(n) + "%",
+        tone = (n) => (n < 0 ? "down" : "up");
+      const date = (t) =>
+        new Date(t).toLocaleString("tr-TR", {
+          timeZone: "Europe/Istanbul",
+          day: "2-digit",
+          month: "short",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+        });
+      const metric = (label, val, cls = "") =>
+        "<div><small>" +
+        label +
+        '</small><b class="' +
+        cls +
+        '">' +
+        val +
+        "</b></div>";
+      let data,
+        filter = 0,
+        limit = 40,
+        graph;
+      const hidden = new Set();
+      const types = [
+        "Tümü",
+        "Kripto",
+        "Hisse",
+        "Altın-Döviz",
+        "Sadece kaldıraçlı",
+      ];
+      function match(i) {
+        const a = i.varlik,
+          crypto = ["BTC", "ETH", "SOL"].includes(a),
+          fx = ["ALTIN", "USD", "EUR"].includes(a);
+        return [
+          true,
+          crypto,
+          a && !crypto && !fx && a !== "MEVDUAT",
+          fx,
+          i.kaldirac > 1,
+        ][filter];
+      }
+      function render() {
+        const d = data,
+          p = d.portfoy;
+        $("value").textContent = tl(p.toplam_deger);
+        $("change").textContent =
+          pct(p.kar_zarar_yuzde) +
+          "   ·   " +
+          tl(p.toplam_deger - d.baslangic_nakit);
+        $("change").className = tone(p.kar_zarar_yuzde);
+        $("metrics").innerHTML =
+          metric("Nakit", tl(p.nakit)) +
+          metric("Toplam gider", tl(p.toplam_komisyon + p.toplam_finansman)) +
+          metric("Komisyon", tl(p.toplam_komisyon)) +
+          metric("Finansman", tl(p.toplam_finansman)) +
+          metric("Başlangıç", tl(d.baslangic_nakit)) +
+          metric("Likidasyon", Number(p.likidasyon_sayisi));
+        $("updated").textContent = "Son güncelleme · " + date(d.guncelleme);
+        panels();
+        chart();
+      }
+      function panels() {
+        if (!data) return;
+        $("filters").innerHTML = types
+          .map(
+            (n, i) =>
+              '<button data-index="' +
+              i +
+              '" class="' +
+              (i === filter ? "active" : "") +
+              '">' +
+              n +
+              "</button>",
+          )
+          .join("");
+        let ps = data.pozisyonlar.filter(match);
+        $("posTitle").textContent = "Açık pozisyonlar · " + ps.length;
+        $("pos").innerHTML =
+          ps
+            .map((i) => {
+              let liq = i.likidasyon_fiyati,
+                dist =
+                  liq == null ? null : Math.abs(1 - liq / i.guncel_fiyat) * 100;
+              return (
+                '<article><div class="row"><h2>' +
+                esc(i.varlik) +
+                '</h2><span class="chip">' +
+                esc(i.yon) +
+                " · " +
+                Number(i.kaldirac) +
+                '×</span></div><div class="metrics">' +
+                metric("Giriş", tl(i.giris_fiyati)) +
+                metric("Güncel", tl(i.guncel_fiyat)) +
+                metric(
+                  "Anlık K/Z",
+                  tl(i.anlik_kar_zarar) + "<br>" + pct(i.anlik_kar_zarar_yuzde),
+                  tone(i.anlik_kar_zarar),
+                ) +
+                metric("Teminat", tl(i.teminat)) +
+                metric("Likidasyon", liq == null ? "—" : tl(liq)) +
+                metric("Adet", num(i.adet, 9)) +
+                "</div>" +
+                (dist != null
+                  ? '<p><span class="chip ' +
+                    (dist < 10 ? "alert" : "") +
+                    '">Likidasyona %' +
+                    num(dist) +
+                    "</span></p>"
+                  : "") +
+                "</article>"
+              );
+            })
+            .join("") || "<p>Bu görünümde açık pozisyon yok.</p>";
+        const rows = [
+          ...data.islemler.filter(match),
+          ...(filter ? [] : data.ai_notlari),
+        ]
+          .reverse()
+          .sort((a, b) => Date.parse(b.zaman) - Date.parse(a.zaman));
+        $("feed").innerHTML =
+          rows
+            .slice(0, limit)
+            .map((i) => {
+              let t = "<time>" + date(i.zaman) + "</time>";
+              if ("not" in i)
+                return (
+                  '<article class="note"><div class="row"><b>AI notu</b>' +
+                  t +
+                  "</div><p>" +
+                  esc(i.not) +
+                  "</p></article>"
+                );
+              const danger = i.islem === "LIKIDASYON",
+                reject = i.durum === "reddedildi";
+              return (
+                '<article class="' +
+                (danger ? "danger" : reject ? "muted" : "") +
+                '"><div class="row"><b><span class="chip ' +
+                (danger ? "alert" : "") +
+                '">' +
+                esc(i.islem) +
+                "</span> " +
+                esc(i.varlik) +
+                " · " +
+                Number(i.kaldirac) +
+                "×</b>" +
+                t +
+                "</div><p>Fiyat " +
+                tl(i.fiyat) +
+                " · Miktar " +
+                tl(i.miktar_tl) +
+                "</p><p>" +
+                esc(i.gerekce) +
+                "</p>" +
+                (reject
+                  ? '<strong class="down">Reddedildi · ' +
+                    esc(i.red_nedeni) +
+                    "</strong>"
+                  : "") +
+                (i.kar_zarar == null
+                  ? ""
+                  : '<b class="' +
+                    tone(i.kar_zarar) +
+                    '">' +
+                    tl(i.kar_zarar) +
+                    "</b>") +
+                "</article>"
+              );
+            })
+            .join("") || "<p>Henüz kayıt yok.</p>";
+        $("more").hidden = rows.length <= limit;
+      }
+      function chart() {
+        const series = [
+          ["Portföy", "#72efbe", data.gecmis],
+          ["Gram altın", "#ffd36a", data.kiyas.gram_altin],
+          ["BTC", "#ff895c", data.kiyas.btc],
+          ["BIST 100", "#90abff", data.kiyas.bist100],
+          ["Mevduat", "#c998ff", data.kiyas.mevduat],
+        ];
+        $("legend").innerHTML = series
+          .map(
+            ([n, c], i) =>
+              '<button class="' +
+              (hidden.has(i) ? "off" : "") +
+              '" data-index="' +
+              i +
+              '"><span class="dot" style="background:' +
+              c +
+              '"></span>' +
+              n +
+              "</button>",
+          )
+          .join("");
+        $("chartHint").textContent =
+          data.gecmis.length < 2
+            ? "İkinci değerlemede çizgiler oluşacak."
+            : "Kıyas serilerini açmak veya gizlemek için adlarına dokun.";
+        if (!window.Chart) {
+          $("chartHint").textContent =
+            "Grafik kitaplığı yüklenemedi. İnternet bağlantısını kontrol et.";
+          return;
+        }
+        graph?.destroy();
+        graph = new Chart($("plot"), {
+          type: "line",
+          data: {
+            datasets: series.map(([label, color, rows], i) => ({
+              label,
+              data: rows.map((r) => ({
+                x: Date.parse(r.zaman),
+                y: r.deger ?? r.toplam_deger,
+              })),
+              hidden: hidden.has(i),
+              borderColor: color,
+              backgroundColor: color,
+              pointRadius: rows.length < 3 ? 4 : 0,
+              pointHoverRadius: 4,
+              borderWidth: i ? 1.7 : 3,
+              spanGaps: true,
+            })),
+          },
+          options: {
+            maintainAspectRatio: false,
+            animation: false,
+            interaction: { intersect: false, mode: "nearest", axis: "x" },
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  title: (v) => date(v[0].parsed.x),
+                  label: (i) => i.dataset.label + " " + tl(i.parsed.y),
+                },
+              },
+            },
+            scales: {
+              x: {
+                type: "linear",
+                grid: { display: false },
+                ticks: {
+                  maxTicksLimit: 4,
+                  color: "#94aeba",
+                  callback: (x) =>
+                    new Date(x).toLocaleString("tr-TR", {
+                      timeZone: "Europe/Istanbul",
+                      day: "numeric",
+                      month: "short",
+                      hour: "2-digit",
+                      minute: "2-digit",
+                    }),
+                },
+              },
+              y: {
+                grid: { color: "#20323c" },
+                ticks: {
+                  color: "#94aeba",
+                  maxTicksLimit: 6,
+                  callback: (y) => y.toLocaleString("tr-TR"),
+                },
+              },
+            },
+          },
+        });
+      }
+      async function refresh() {
+        $("refresh").disabled = true;
+        try {
+          const r = await fetch("data.json?t=" + Date.now(), {
+            cache: "no-store",
+          });
+          if (!r.ok) throw Error();
+          let d = await r.json();
+          if (!d.portfoy || !d.kiyas) throw Error();
+          data = d;
+          $("status").textContent = r.headers.get("X-Offline")
+            ? "Çevrimdışı · Son kayıt gösteriliyor."
+            : "";
+          render();
+        } catch (e) {
+          $("status").textContent = data
+            ? "Yenileme yapılamadı. Eski kayıt gösteriliyor."
+            : "Veri bulunamadı. İlk çalışmayı tamamla ve HTTP üzerinden aç.";
+        } finally {
+          $("refresh").disabled = false;
+        }
+      }
+      $("filters").onclick = (e) => {
+        let b = e.target.closest("button");
+        if (b) {
+          filter = +b.dataset.index;
+          limit = 40;
+          panels();
+        }
+      };
+      $("legend").onclick = (e) => {
+        let b = e.target.closest("button");
+        if (b) {
+          let n = +b.dataset.index;
+          hidden.has(n) ? hidden.delete(n) : hidden.add(n);
+          chart();
+        }
+      };
+      $("more").onclick = () => {
+        limit += 40;
+        panels();
+      };
+      $("refresh").onclick = refresh;
+      window.addEventListener("load", () => {
+        refresh();
+        setInterval(refresh, 300000);
+        if ("serviceWorker" in navigator)
+          navigator.serviceWorker.register("sw.js").catch(() => {});
+      });
+    </script>
+  </body>
+</html>
