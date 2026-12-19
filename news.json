@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T02:27:31+03:00",
+ "guncelleme": "2026-12-19T03:03:46+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-77e013516f",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+   "yayin_zamani": "2026-12-19T02:42:28+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
+  },
   {
    "id": "H-aa4d445923",
    "kaynak": "BBC Business",
@@ -207,14 +215,6 @@
    "baslik": "ECB wage tracker at 2.7% in 2027",
    "yayin_zamani": "2026-12-18T12:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-  },
-  {
-   "id": "H-4c2206c880",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-   "yayin_zamani": "2026-12-18T10:52:10+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges"
   },
   {
    "id": "H-15e8520af5",
