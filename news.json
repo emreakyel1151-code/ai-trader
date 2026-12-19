@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T03:03:46+03:00",
+ "guncelleme": "2026-12-19T08:53:26+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-329e0b2f44",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
+   "yayin_zamani": "2026-12-19T06:59:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html"
+  },
   {
    "id": "H-77e013516f",
    "kaynak": "CoinDesk",
@@ -175,14 +183,6 @@
    "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "yayin_zamani": "2026-12-18T17:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "id": "H-95d49ae79e",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altının günü düşüşle kapattı",
-   "yayin_zamani": "2026-12-18T16:50:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altinin-gunu-dususle-kapatti-967102.html"
   },
   {
    "id": "H-f237bb5b0e",
