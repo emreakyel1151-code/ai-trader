@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T14:34:24+03:00",
+ "guncelleme": "2026-12-19T15:55:11+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-d72ea9b9da",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+   "yayin_zamani": "2026-12-19T15:39:00+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+  },
   {
    "id": "H-13888317bf",
    "kaynak": "TRT Haber",
@@ -199,14 +207,6 @@
    "baslik": "Bitcoin’s year in summary: More pain, less gain",
    "yayin_zamani": "2026-12-18T15:22:40+03:00",
    "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
-  },
-  {
-   "id": "H-56bf09ce31",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-   "yayin_zamani": "2026-12-18T13:37:46+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains"
   },
   {
    "id": "H-1034956f8f",
