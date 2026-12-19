@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T15:55:11+03:00",
+ "guncelleme": "2026-12-19T19:09:33+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,10 +41,50 @@
  ],
  "haberler": [
   {
+   "id": "H-f15fb033cc",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+   "yayin_zamani": "2026-12-19T18:00:00+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+  },
+  {
+   "id": "H-296b11e066",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
+   "yayin_zamani": "2026-12-19T17:43:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html"
+  },
+  {
+   "id": "H-89c282cb37",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
+   "yayin_zamani": "2026-12-19T16:03:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html"
+  },
+  {
+   "id": "H-e006fcb29d",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
+   "yayin_zamani": "2026-12-19T16:00:00+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
+  },
+  {
+   "id": "H-02b6271aaf",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
+   "yayin_zamani": "2026-12-19T15:48:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html"
+  },
+  {
    "id": "H-d72ea9b9da",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313M in BTC, ETH shorts",
+   "baslik": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
    "yayin_zamani": "2026-12-19T15:39:00+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
   },
@@ -71,30 +111,6 @@
    "baslik": "Late Christmas shopping surge 'essential' says retail association",
    "yayin_zamani": "2026-12-19T12:01:46+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-31611a846d",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı",
-   "yayin_zamani": "2026-12-19T11:49:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html"
-  },
-  {
-   "id": "H-905a1d30ce",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin",
-   "yayin_zamani": "2026-12-19T11:30:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html"
-  },
-  {
-   "id": "H-b2148560eb",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Turistik Doğu Ekspresi yola çıkıyor",
-   "yayin_zamani": "2026-12-19T11:15:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html"
   },
   {
    "id": "H-87861f3bfd",
@@ -185,28 +201,12 @@
    "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
   },
   {
-   "id": "H-cf0a15c78b",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-   "yayin_zamani": "2026-12-18T22:02:37+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
-  },
-  {
    "id": "H-b3c0dd7ff8",
    "kaynak": "ECB",
    "kategori": "Avrupa / faiz",
    "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "yayin_zamani": "2026-12-18T17:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "id": "H-0506085e12",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin’s year in summary: More pain, less gain",
-   "yayin_zamani": "2026-12-18T15:22:40+03:00",
-   "url": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain"
   },
   {
    "id": "H-1034956f8f",
