@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-19T08:53:26+03:00",
+ "guncelleme": "2026-12-19T14:34:24+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,76 @@
  ],
  "haberler": [
   {
-   "id": "H-329e0b2f44",
+   "id": "H-13888317bf",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Araç takip ve kamera sistemi zorunluluğuna kademeli erteleme",
-   "yayin_zamani": "2026-12-19T06:59:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/arac-takip-ve-kamera-sistemi-zorunluluguna-kademeli-erteleme-967136.html"
+   "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
+   "yayin_zamani": "2026-12-19T12:34:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html"
+  },
+  {
+   "id": "H-0c0dea8005",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
+   "yayin_zamani": "2026-12-19T12:04:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html"
+  },
+  {
+   "id": "H-aa4d445923",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Late Christmas shopping surge 'essential' says retail association",
+   "yayin_zamani": "2026-12-19T12:01:46+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-31611a846d",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türksat 5B uzaydaki 5 yılında 150 milyon liralık ihracata katkı sağladı",
+   "yayin_zamani": "2026-12-19T11:49:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turksat-5b-uzaydaki-5-yilinda-150-milyon-liralik-ihracata-katki-sagladi-967156.html"
+  },
+  {
+   "id": "H-905a1d30ce",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kiracılara kentsel dönüşüm uyarısı: Emlakçının beyanıyla yetinmeyin",
+   "yayin_zamani": "2026-12-19T11:30:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kiracilara-kentsel-donusum-uyarisi-emlakcinin-beyaniyla-yetinmeyin-967153.html"
+  },
+  {
+   "id": "H-b2148560eb",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Turistik Doğu Ekspresi yola çıkıyor",
+   "yayin_zamani": "2026-12-19T11:15:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yola-cikiyor-967149.html"
+  },
+  {
+   "id": "H-87861f3bfd",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Is it still affordable to study in Bristol?",
+   "yayin_zamani": "2026-12-19T10:20:07+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-730bb5eb60",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Flat owners complain about 'unfair' service charges",
+   "yayin_zamani": "2026-12-19T10:12:39+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-cc38bf95f3",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "What's your total Christmas present spend?",
+   "yayin_zamani": "2026-12-19T09:39:30+03:00",
+   "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-77e013516f",
@@ -55,14 +119,6 @@
    "baslik": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
    "yayin_zamani": "2026-12-19T02:42:28+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
-  },
-  {
-   "id": "H-aa4d445923",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Late Christmas shopping surge 'essential' says retail association",
-   "yayin_zamani": "2026-12-19T02:01:42+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-182ca08196",
@@ -89,14 +145,6 @@
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-51e0063c33",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Bolat: 'Made in EU' düzenlemesi Avrupa'daki istihdamı olumsuz etkileyebilir",
-   "yayin_zamani": "2026-12-19T00:28:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-made-in-eu-duzenlemesi-avrupadaki-istihdami-olumsuz-etkileyebilir-967127.html"
-  },
-  {
    "id": "H-3fc0749a12",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -121,14 +169,6 @@
    "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-b452931a9b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Kacır: Türkiye'nin sanayide güçlenmesi, Avrupa'ya da güç katmaktadır",
-   "yayin_zamani": "2026-12-18T22:25:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiyenin-sanayide-guclenmesi-avrupaya-da-guc-katmaktadir-967122.html"
-  },
-  {
    "id": "H-44e9bee62a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -145,52 +185,12 @@
    "url": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization"
   },
   {
-   "id": "H-3e8b79e19b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Merkez Bankası, 2027 yılı para politikası ve yol haritasını açıkladı",
-   "yayin_zamani": "2026-12-18T21:35:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-2027-yili-para-politikasi-ve-yol-haritasini-acikladi-967120.html"
-  },
-  {
-   "id": "H-e53cf84bf1",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "We have never seen this many cyber-attacks. This is why they're happening",
-   "yayin_zamani": "2026-12-18T19:25:48+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-534d378ab5",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Yatırım araçlarında haftanın kazandıranı Borsa İstanbul oldu",
-   "yayin_zamani": "2026-12-18T19:08:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/yatirim-araclarinda-haftanin-kazandirani-borsa-istanbul-oldu-967113.html"
-  },
-  {
-   "id": "H-877147b694",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Bee Network fares frozen for whole of 2027",
-   "yayin_zamani": "2026-12-18T18:54:49+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-b3c0dd7ff8",
    "kaynak": "ECB",
    "kategori": "Avrupa / faiz",
    "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "yayin_zamani": "2026-12-18T17:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "id": "H-f237bb5b0e",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Free activities for families over Christmas",
-   "yayin_zamani": "2026-12-18T16:30:41+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-0506085e12",
