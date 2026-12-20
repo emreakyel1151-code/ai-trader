@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T11:57:34+03:00",
+ "guncelleme": "2026-12-20T17:47:51+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -16,7 +16,7 @@
   {
    "kaynak": "ECB",
    "durum": "OK",
-   "adet": 4
+   "adet": 2
   },
   {
    "kaynak": "TRT Haber",
@@ -40,6 +40,46 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-9f62d1ffe1",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "How the fight against financial crime is helping criminals",
+   "yayin_zamani": "2026-12-20T17:00:00+03:00",
+   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-20T15:15:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-3258cc31ae",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Microsoft accelerates post-quantum encryption development: Reuters",
+   "yayin_zamani": "2026-12-20T14:53:00+03:00",
+   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-abe1efc0d9",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Iran bans sale of GTA 6 over violence and nudity",
+   "yayin_zamani": "2026-12-20T12:37:08+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-70e9c8d4c4",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+   "yayin_zamani": "2026-12-20T12:05:00+03:00",
+   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-84422b485d",
    "kaynak": "TRT Haber",
@@ -71,6 +111,14 @@
    "baslik": "The food banks relieving Christmas anxiety",
    "yayin_zamani": "2026-12-20T09:47:12+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-bc50a72f23",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "I asked an AI bot to make my phone calls. Here's what happened",
+   "yayin_zamani": "2026-12-20T03:40:33+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-f15fb033cc",
@@ -137,60 +185,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-87861f3bfd",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Is it still affordable to study in Bristol?",
-   "yayin_zamani": "2026-12-19T10:20:07+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-730bb5eb60",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Flat owners complain about 'unfair' service charges",
-   "yayin_zamani": "2026-12-19T10:12:39+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-77e013516f",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
    "yayin_zamani": "2026-12-19T02:42:28+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
-  },
-  {
-   "id": "H-182ca08196",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Binance restricts KuCoin transactions following EU sanctions",
-   "yayin_zamani": "2026-12-19T01:05:48+03:00",
-   "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-19T00:58:56+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-4fcde2da4c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-   "yayin_zamani": "2026-12-19T00:31:21+03:00",
-   "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-df5701d50f",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-   "yayin_zamani": "2026-12-19T00:09:22+03:00",
-   "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-44e9bee62a",
@@ -215,22 +215,6 @@
    "baslik": "ECB wage tracker at 2.7% in 2027",
    "yayin_zamani": "2026-12-18T12:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
-  },
-  {
-   "id": "H-15e8520af5",
-   "kaynak": "ECB",
-   "kategori": "Avrupa / faiz",
-   "baslik": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
-   "yayin_zamani": "2026-12-17T17:00:00+03:00",
-   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html"
-  },
-  {
-   "id": "H-1c18677698",
-   "kaynak": "ECB",
-   "kategori": "Avrupa / faiz",
-   "baslik": "Monetary policy decisions",
-   "yayin_zamani": "2026-12-17T16:15:00+03:00",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
   }
  ]
 }
