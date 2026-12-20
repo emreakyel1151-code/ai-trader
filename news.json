@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T04:39:06+03:00",
+ "guncelleme": "2026-12-20T11:57:34+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,38 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-84422b485d",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
+   "yayin_zamani": "2026-12-20T11:47:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html"
+  },
+  {
+   "id": "H-11007efaf6",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+   "yayin_zamani": "2026-12-20T10:43:00+03:00",
+   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-f80bc86608",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "BBQ was used to heat home, fire service says",
+   "yayin_zamani": "2026-12-20T10:40:58+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-e9c6f19d43",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "The food banks relieving Christmas anxiety",
+   "yayin_zamani": "2026-12-20T09:47:12+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
+  },
   {
    "id": "H-f15fb033cc",
    "kaynak": "CoinDesk",
@@ -97,14 +129,6 @@
    "url": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html"
   },
   {
-   "id": "H-0c0dea8005",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "EPDK, konutlarda doğal gaz serbest tüketici limitini değiştirmedi",
-   "yayin_zamani": "2026-12-19T12:04:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/epdk-konutlarda-dogal-gaz-serbest-tuketici-limitini-degistirmedi-967158.html"
-  },
-  {
    "id": "H-aa4d445923",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -127,14 +151,6 @@
    "baslik": "Flat owners complain about 'unfair' service charges",
    "yayin_zamani": "2026-12-19T10:12:39+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-cc38bf95f3",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "What's your total Christmas present spend?",
-   "yayin_zamani": "2026-12-19T09:39:30+03:00",
-   "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-77e013516f",
@@ -169,28 +185,12 @@
    "url": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-3fc0749a12",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Gas bills to rise by £237 a year from January",
-   "yayin_zamani": "2026-12-19T00:26:25+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-df5701d50f",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
    "yayin_zamani": "2026-12-19T00:09:22+03:00",
    "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-e568cd5039",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "French Parliament passes 2027 budget without stablecoin swap tax",
-   "yayin_zamani": "2026-12-18T23:49:01+03:00",
-   "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-44e9bee62a",
