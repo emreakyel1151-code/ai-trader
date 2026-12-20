@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-20T17:47:51+03:00",
+ "guncelleme": "2026-12-20T18:05:35+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "GUNCEL_HABER_YOK",
+   "durum": "ERISIM_HATASI",
    "adet": 0
   },
   {
