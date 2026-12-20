@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-20T18:05:35+03:00",
+ "guncelleme": "2026-12-20T23:24:24+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "ERISIM_HATASI",
+   "durum": "GUNCEL_HABER_YOK",
    "adet": 0
   },
   {
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-958623f188",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+   "yayin_zamani": "2026-12-20T22:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-9f62d1ffe1",
    "kaynak": "Cointelegraph",
@@ -87,14 +95,6 @@
    "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
    "yayin_zamani": "2026-12-20T11:47:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html"
-  },
-  {
-   "id": "H-11007efaf6",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-   "yayin_zamani": "2026-12-20T10:43:00+03:00",
-   "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-f80bc86608",
