@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-20T23:24:24+03:00",
+ "guncelleme": "2026-12-21T03:06:43+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-a1603e6fed",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+   "yayin_zamani": "2026-12-21T01:21:27+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+  },
   {
    "id": "H-958623f188",
    "kaynak": "Cointelegraph",
@@ -191,14 +199,6 @@
    "baslik": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
    "yayin_zamani": "2026-12-19T02:42:28+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
-  },
-  {
-   "id": "H-44e9bee62a",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-   "yayin_zamani": "2026-12-18T22:09:13+03:00",
-   "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares"
   },
   {
    "id": "H-b3c0dd7ff8",
