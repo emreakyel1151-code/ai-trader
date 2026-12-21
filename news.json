@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-21T09:46:39+03:00",
+ "guncelleme": "2026-12-21T14:57:02+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "GUNCEL_HABER_YOK",
+   "durum": "ERISIM_HATASI",
    "adet": 0
   },
   {
@@ -16,7 +16,7 @@
   {
    "kaynak": "ECB",
    "durum": "OK",
-   "adet": 2
+   "adet": 4
   },
   {
    "kaynak": "TRT Haber",
@@ -41,12 +41,140 @@
  ],
  "haberler": [
   {
-   "id": "H-8af82aa5b6",
+   "id": "H-6055157d4c",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "China threatens 'measures' against US laws to restrict AI chip exports",
+   "yayin_zamani": "2026-12-21T14:21:05+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-db2f9ecb79",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+   "yayin_zamani": "2026-12-21T14:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+  },
+  {
+   "id": "H-f5a2e9e442",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+   "yayin_zamani": "2026-12-21T14:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
+  },
+  {
+   "id": "H-e41a5631e8",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "South East Water shareholders exploring possible sale",
+   "yayin_zamani": "2026-12-21T13:50:14+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-fe3784be20",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "US Senate confirms four new SEC, CFTC commissioners",
+   "yayin_zamani": "2026-12-21T13:32:11+03:00",
+   "url": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-57ad89c227",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın haftaya artışla başladı",
-   "yayin_zamani": "2026-12-21T09:39:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html"
+   "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
+   "yayin_zamani": "2026-12-21T13:26:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html"
+  },
+  {
+   "id": "H-6907129f91",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "yayin_zamani": "2026-12-21T13:22:56+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-0a843d87e7",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+   "yayin_zamani": "2026-12-21T13:22:30+03:00",
+   "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-d654568be5",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+   "yayin_zamani": "2026-12-21T13:08:20+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-a3bfc1e1a2",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin is heading for its first-ever back-to-back annual loss",
+   "yayin_zamani": "2026-12-21T13:02:30+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
+  },
+  {
+   "id": "H-26c09418ec",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi alacak",
+   "yayin_zamani": "2026-12-21T12:57:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html"
+  },
+  {
+   "id": "H-e435716ff9",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+   "yayin_zamani": "2026-12-21T12:18:10+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
+  },
+  {
+   "id": "H-5963af34ba",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitget secures MiCA license in Austria, eyes European expansion",
+   "yayin_zamani": "2026-12-21T12:00:00+03:00",
+   "url": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-1efc9d0698",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "OSD'den Made in Europe uyarısı: Gümrük Birliği hükümlerine aykırı",
+   "yayin_zamani": "2026-12-21T11:52:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html"
+  },
+  {
+   "id": "H-9c3bf3ddfc",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+   "yayin_zamani": "2026-12-21T11:45:08+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter"
+  },
+  {
+   "id": "H-a30ef2c87c",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Rekabet Kurumu ihlallere 23 milyar lira ceza kesti",
+   "yayin_zamani": "2026-12-21T11:31:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/rekabet-kurumu-ihlallere-23-milyar-lira-ceza-kesti-967310.html"
+  },
+  {
+   "id": "H-fdb160fee6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kozmetik ürünlerde her derde deva tanıtımına izin yok",
+   "yayin_zamani": "2026-12-21T11:29:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kozmetik-urunlerde-her-derde-deva-tanitimina-izin-yok-967308.html"
   },
   {
    "id": "H-552e43ae5e",
@@ -55,6 +183,14 @@
    "baslik": "Here’s what happened in crypto today",
    "yayin_zamani": "2026-12-21T09:00:00+03:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-c19505f10f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Controversial park homes fee could be scrapped",
+   "yayin_zamani": "2026-12-21T08:59:06+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-12686ebdf1",
@@ -81,124 +217,12 @@
    "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
   },
   {
-   "id": "H-be399ecd77",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-   "yayin_zamani": "2026-12-21T08:16:41+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
-  },
-  {
-   "id": "H-15edbab333",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Turistik Doğu Ekspresi yeni sezonun ilk seferine çıkıyor",
-   "yayin_zamani": "2026-12-21T07:46:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html"
-  },
-  {
-   "id": "H-94f1b3ced2",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-   "yayin_zamani": "2026-12-21T06:52:03+03:00",
-   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-80118f4333",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Asgari ücrette kritik hafta",
-   "yayin_zamani": "2026-12-21T06:35:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html"
-  },
-  {
-   "id": "H-e04e931d0a",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-   "yayin_zamani": "2026-12-21T04:32:03+03:00",
-   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-af3ebdc7f4",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "yayin_zamani": "2026-12-21T03:43:14+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-80b1f8fea3",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "We're optimistic about the new Spanish government",
-   "yayin_zamani": "2026-12-21T03:27:51+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-301a342073",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-   "yayin_zamani": "2026-12-21T03:22:02+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
-  },
-  {
-   "id": "H-a1603e6fed",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-   "yayin_zamani": "2026-12-21T01:21:27+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
-  },
-  {
-   "id": "H-60a6b06ae0",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "'Dunesday' helps smash US box office record with $465m weekend",
-   "yayin_zamani": "2026-12-20T23:05:13+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-958623f188",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-   "yayin_zamani": "2026-12-20T22:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-9f62d1ffe1",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "How the fight against financial crime is helping criminals",
-   "yayin_zamani": "2026-12-20T17:00:00+03:00",
-   "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-abe1efc0d9",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Iran bans sale of GTA 6 over violence and nudity",
-   "yayin_zamani": "2026-12-20T12:37:08+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-84422b485d",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Avrasya Tüneli'nden ülke ekonomisine 3,1 milyar dolarlık katkı",
-   "yayin_zamani": "2026-12-20T11:47:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html"
-  },
-  {
-   "id": "H-296b11e066",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
-   "yayin_zamani": "2026-12-19T17:43:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html"
+   "id": "H-8c35ab384c",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Philip R. Lane: The December 2026 monetary policy decision",
+   "yayin_zamani": "2026-12-21T03:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
   },
   {
    "id": "H-b3c0dd7ff8",
@@ -207,14 +231,6 @@
    "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
    "yayin_zamani": "2026-12-18T17:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html"
-  },
-  {
-   "id": "H-1034956f8f",
-   "kaynak": "ECB",
-   "kategori": "Avrupa / faiz",
-   "baslik": "ECB wage tracker at 2.7% in 2027",
-   "yayin_zamani": "2026-12-18T12:00:00+03:00",
-   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
   }
  ]
 }
