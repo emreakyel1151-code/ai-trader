@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T03:06:43+03:00",
+ "guncelleme": "2026-12-21T09:46:39+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,124 @@
  ],
  "haberler": [
   {
+   "id": "H-8af82aa5b6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın haftaya artışla başladı",
+   "yayin_zamani": "2026-12-21T09:39:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-artisla-basladi-967286.html"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-21T09:00:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-12686ebdf1",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+   "yayin_zamani": "2026-12-21T08:56:45+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans"
+  },
+  {
+   "id": "H-ac472107f5",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Hundreds given free meals at Christmas event",
+   "yayin_zamani": "2026-12-21T08:49:49+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-32bc9070af",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+   "yayin_zamani": "2026-12-21T08:34:26+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge"
+  },
+  {
+   "id": "H-be399ecd77",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+   "yayin_zamani": "2026-12-21T08:16:41+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month"
+  },
+  {
+   "id": "H-15edbab333",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Turistik Doğu Ekspresi yeni sezonun ilk seferine çıkıyor",
+   "yayin_zamani": "2026-12-21T07:46:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turistik-dogu-ekspresi-yeni-sezonun-ilk-seferine-cikiyor-967277.html"
+  },
+  {
+   "id": "H-94f1b3ced2",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+   "yayin_zamani": "2026-12-21T06:52:03+03:00",
+   "url": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-80118f4333",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Asgari ücrette kritik hafta",
+   "yayin_zamani": "2026-12-21T06:35:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-kritik-hafta-967271.html"
+  },
+  {
+   "id": "H-e04e931d0a",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+   "yayin_zamani": "2026-12-21T04:32:03+03:00",
+   "url": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-af3ebdc7f4",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "yayin_zamani": "2026-12-21T03:43:14+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-80b1f8fea3",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "We're optimistic about the new Spanish government",
+   "yayin_zamani": "2026-12-21T03:27:51+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-301a342073",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+   "yayin_zamani": "2026-12-21T03:22:02+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations"
+  },
+  {
    "id": "H-a1603e6fed",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
    "yayin_zamani": "2026-12-21T01:21:27+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules"
+  },
+  {
+   "id": "H-60a6b06ae0",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'Dunesday' helps smash US box office record with $465m weekend",
+   "yayin_zamani": "2026-12-20T23:05:13+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-958623f188",
@@ -65,36 +177,12 @@
    "url": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-20T15:15:00+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-3258cc31ae",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Microsoft accelerates post-quantum encryption development: Reuters",
-   "yayin_zamani": "2026-12-20T14:53:00+03:00",
-   "url": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-abe1efc0d9",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Iran bans sale of GTA 6 over violence and nudity",
    "yayin_zamani": "2026-12-20T12:37:08+03:00",
    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-70e9c8d4c4",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-   "yayin_zamani": "2026-12-20T12:05:00+03:00",
-   "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-84422b485d",
@@ -105,100 +193,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/avrasya-tunelinden-ulke-ekonomisine-31-milyar-dolarlik-katki-967221.html"
   },
   {
-   "id": "H-f80bc86608",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "BBQ was used to heat home, fire service says",
-   "yayin_zamani": "2026-12-20T10:40:58+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-e9c6f19d43",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "The food banks relieving Christmas anxiety",
-   "yayin_zamani": "2026-12-20T09:47:12+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-bc50a72f23",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "I asked an AI bot to make my phone calls. Here's what happened",
-   "yayin_zamani": "2026-12-20T03:40:33+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-f15fb033cc",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-   "yayin_zamani": "2026-12-19T18:00:00+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
-  },
-  {
    "id": "H-296b11e066",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Enerji verimliliği desteklerinde 2027 yılı üst limitleri belli oldu",
    "yayin_zamani": "2026-12-19T17:43:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/enerji-verimliligi-desteklerinde-2027-yili-ust-limitleri-belli-oldu-967179.html"
-  },
-  {
-   "id": "H-89c282cb37",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türkiye'nin çevre koruma harcamaları 5 yılda 9 katına çıktı",
-   "yayin_zamani": "2026-12-19T16:03:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-cevre-koruma-harcamalari-5-yilda-9-katina-cikti-967174.html"
-  },
-  {
-   "id": "H-e006fcb29d",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-   "yayin_zamani": "2026-12-19T16:00:00+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny"
-  },
-  {
-   "id": "H-02b6271aaf",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İmalat sanayisinde yüksek teknolojili yeni girişim sayısı 10 yılda yüzde 91,7 arttı",
-   "yayin_zamani": "2026-12-19T15:48:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/imalat-sanayisinde-yuksek-teknolojili-yeni-girisim-sayisi-10-yilda-yuzde-917-artti-967173.html"
-  },
-  {
-   "id": "H-d72ea9b9da",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-   "yayin_zamani": "2026-12-19T15:39:00+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
-  },
-  {
-   "id": "H-13888317bf",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İş yerinde kreş yok diye istifa eden işçiye Yargıtay'dan kötü haber",
-   "yayin_zamani": "2026-12-19T12:34:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/is-yerinde-kres-yok-diye-istifa-eden-isciye-yargitaydan-kotu-haber-967160.html"
-  },
-  {
-   "id": "H-aa4d445923",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Late Christmas shopping surge 'essential' says retail association",
-   "yayin_zamani": "2026-12-19T12:01:46+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-77e013516f",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-   "yayin_zamani": "2026-12-19T02:42:28+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud"
   },
   {
    "id": "H-b3c0dd7ff8",
