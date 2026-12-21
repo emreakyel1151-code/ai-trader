@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-21T19:32:11+03:00",
+ "guncelleme": "2026-12-22T02:24:45+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,92 @@
  ],
  "haberler": [
   {
-   "id": "H-6055157d4c",
+   "id": "H-01bdbaac8c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "yayin_zamani": "2026-12-22T02:08:15+03:00",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-8ae9760aaf",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "China vows measures against US laws to restrict AI chip exports",
-   "yayin_zamani": "2026-12-21T18:54:41+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+   "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "yayin_zamani": "2026-12-22T01:52:24+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-6907129f91",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "yayin_zamani": "2026-12-22T01:46:57+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-22T01:20:25+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-190c7e0947",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "US Congress passes bill to ban prediction market bets on war, death",
+   "yayin_zamani": "2026-12-22T00:40:33+03:00",
+   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-17a8e9de2b",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "AI models cast doubt on agentic payments gaining traction in 2027",
+   "yayin_zamani": "2026-12-22T00:00:29+03:00",
+   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-76d68e8ae5",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+   "yayin_zamani": "2026-12-21T23:52:58+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
+  },
+  {
+   "id": "H-c8068779d2",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "yayin_zamani": "2026-12-21T23:46:23+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-018f28c847",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+   "yayin_zamani": "2026-12-21T23:38:35+03:00",
+   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-c798a8b766",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+   "yayin_zamani": "2026-12-21T23:34:32+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
+  },
+  {
+   "id": "H-f2bc94ca7c",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+   "yayin_zamani": "2026-12-21T19:45:59+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
   },
   {
    "id": "H-0c6392d37a",
@@ -57,36 +137,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html"
   },
   {
-   "id": "H-6907129f91",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "yayin_zamani": "2026-12-21T17:53:39+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-21T17:08:40+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-0598a30046",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
    "yayin_zamani": "2026-12-21T16:59:30+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security"
-  },
-  {
-   "id": "H-5ee7bbb0aa",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Aptos community approves post-quantum signatures with 100% support",
-   "yayin_zamani": "2026-12-21T16:51:00+03:00",
-   "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-12b5ae17ed",
@@ -97,44 +153,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html"
   },
   {
-   "id": "H-f91980d118",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-   "yayin_zamani": "2026-12-21T16:28:07+03:00",
-   "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-243bf05a51",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-   "yayin_zamani": "2026-12-21T15:53:55+03:00",
-   "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-406494e5dc",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Ethereum plans to suspend security penalty over quantum attack concerns",
    "yayin_zamani": "2026-12-21T15:49:28+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns"
-  },
-  {
-   "id": "H-5066c2fc90",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-   "yayin_zamani": "2026-12-21T15:14:52+03:00",
-   "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-435577613d",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
-   "yayin_zamani": "2026-12-21T15:02:08+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree"
   },
   {
    "id": "H-db2f9ecb79",
@@ -169,28 +193,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html"
   },
   {
-   "id": "H-a3bfc1e1a2",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
-   "yayin_zamani": "2026-12-21T13:02:30+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss"
-  },
-  {
    "id": "H-26c09418ec",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi alacak",
    "yayin_zamani": "2026-12-21T12:57:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html"
-  },
-  {
-   "id": "H-e435716ff9",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
-   "yayin_zamani": "2026-12-21T12:18:10+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why"
   },
   {
    "id": "H-1efc9d0698",
@@ -207,14 +215,6 @@
    "baslik": "Controversial park homes fee could be scrapped",
    "yayin_zamani": "2026-12-21T08:59:06+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-ac472107f5",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Hundreds given free meals at Christmas event",
-   "yayin_zamani": "2026-12-21T08:49:49+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-8c35ab384c",
