@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T10:16:08+03:00",
+ "guncelleme": "2026-12-22T19:27:43+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,164 +41,164 @@
  ],
  "haberler": [
   {
+   "id": "H-5ccab7f93d",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Borsa günü düşüşle tamamladı",
+   "yayin_zamani": "2026-12-22T19:00:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-dususle-tamamladi-967516.html"
+  },
+  {
+   "id": "H-27c766ab67",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Festive 1p supermarket veg sale causes farmer fury",
+   "yayin_zamani": "2026-12-22T18:02:11+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "id": "H-8ae9760aaf",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "yayin_zamani": "2026-12-22T09:54:51+03:00",
+   "baslik": "China and EU criticise US move to restrict AI chip exports",
+   "yayin_zamani": "2026-12-22T17:38:28+03:00",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-0964e29fe9",
+   "id": "H-2e6515f604",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+   "yayin_zamani": "2026-12-22T17:04:58+03:00",
+   "url": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-23f37b144c",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Altında düşüş sürüyor: İşte son fiyatlar",
-   "yayin_zamani": "2026-12-22T09:31:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html"
+   "baslik": "Asgari ücrette 3. toplantı başladı",
+   "yayin_zamani": "2026-12-22T16:46:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucrette-3-toplanti-basladi-967504.html"
   },
   {
-   "id": "H-a3e5445ed7",
+   "id": "H-4cb3f7c66a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
-   "yayin_zamani": "2026-12-22T09:27:57+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong"
-  },
-  {
-   "id": "H-6c887e3aff",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Families to miss out on free Christmas holiday clubs",
-   "yayin_zamani": "2026-12-22T09:16:27+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss"
+   "baslik": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
+   "yayin_zamani": "2026-12-22T16:42:49+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform"
   },
   {
    "id": "H-552e43ae5e",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-22T09:00:00+03:00",
+   "yayin_zamani": "2026-12-22T16:37:09+03:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-3c988b331d",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-   "yayin_zamani": "2026-12-22T08:28:05+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years"
-  },
-  {
-   "id": "H-6df4f01f60",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-   "yayin_zamani": "2026-12-22T08:21:53+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
-  },
-  {
-   "id": "H-d25aea8cc7",
+   "id": "H-1e3ac97e48",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
-   "yayin_zamani": "2026-12-22T06:36:21+03:00",
-   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Stacks moves up post-quantum upgrade target to Q1 2027",
+   "yayin_zamani": "2026-12-22T16:32:19+03:00",
+   "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-23b6d67c74",
+   "id": "H-73826691de",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+   "yayin_zamani": "2026-12-22T16:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-75eb7f25e9",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+   "yayin_zamani": "2026-12-22T15:58:36+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
+  },
+  {
+   "id": "H-b1b0446f94",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "DEİK'ten AB'ye Türkiye ile ilişkilerinde stratejik ortaklık anlayışını gözetme çağrısı",
+   "yayin_zamani": "2026-12-22T15:34:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/deikten-abye-turkiye-ile-iliskilerinde-stratejik-ortaklik-anlayisini-gozetme-cagrisi-967491.html"
+  },
+  {
+   "id": "H-e688861b15",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+   "yayin_zamani": "2026-12-22T15:23:21+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
+  },
+  {
+   "id": "H-586fa7b354",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+   "yayin_zamani": "2026-12-22T15:21:50+03:00",
+   "url": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-415280fbc8",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "US passes bill to ban prediction market bets on death and war",
-   "yayin_zamani": "2026-12-22T05:55:57+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+   "baslik": "Roblox sued for 'empty promises' over child safety",
+   "yayin_zamani": "2026-12-22T14:56:42+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-ead04f9e71",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "yayin_zamani": "2026-12-22T03:41:08+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-0adae863c4",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
-   "yayin_zamani": "2026-12-22T03:30:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html"
-  },
-  {
-   "id": "H-9cd27ab3e0",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
-   "yayin_zamani": "2026-12-22T03:25:54+03:00",
-   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-a0af678180",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "yayin_zamani": "2026-12-22T03:01:13+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-e3bb560597",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bangladesh banks begin restoring online services after cyberattack fears",
-   "yayin_zamani": "2026-12-22T02:56:36+03:00",
-   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-f4f4d563cc",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
-   "yayin_zamani": "2026-12-22T02:42:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html"
-  },
-  {
-   "id": "H-01bdbaac8c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "yayin_zamani": "2026-12-22T02:08:15+03:00",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-76d68e8ae5",
+   "id": "H-335fb7cc6a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
-   "yayin_zamani": "2026-12-21T23:52:58+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
+   "baslik": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+   "yayin_zamani": "2026-12-22T14:55:12+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital"
   },
   {
-   "id": "H-c798a8b766",
+   "id": "H-59f7cf1e51",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Şimşek: 2027'de dezenflasyon hızlanacak, finansal koşullar daha destekleyici hale gelecek",
+   "yayin_zamani": "2026-12-22T14:32:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-dezenflasyon-hizlanacak-finansal-kosullar-daha-destekleyici-hale-gelecek-967482.html"
+  },
+  {
+   "id": "H-be55362fd2",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kartlı ödemelerin tutarı kasımda 3 trilyon lirayı aştı",
+   "yayin_zamani": "2026-12-22T14:17:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kartli-odemelerin-tutari-kasimda-3-trilyon-lirayi-asti-967479.html"
+  },
+  {
+   "id": "H-926b319186",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "UK government borrows less than expected in November",
+   "yayin_zamani": "2026-12-22T13:32:49+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-a82145886a",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "yayin_zamani": "2026-12-22T13:12:07+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-1e2a81a80b",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-   "yayin_zamani": "2026-12-21T23:34:32+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
-  },
-  {
-   "id": "H-0c6392d37a",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Borsa günü 11.098,00 puandan kapattı",
-   "yayin_zamani": "2026-12-21T18:29:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html"
-  },
-  {
-   "id": "H-12b5ae17ed",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın fiyatlarında son durum",
-   "yayin_zamani": "2026-12-21T16:40:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html"
+   "baslik": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
+   "yayin_zamani": "2026-12-22T12:32:09+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology"
   },
   {
    "id": "H-db2f9ecb79",
