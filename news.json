@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-22T02:24:45+03:00",
+ "guncelleme": "2026-12-22T10:16:08+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,52 +41,132 @@
  ],
  "haberler": [
   {
-   "id": "H-01bdbaac8c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-   "yayin_zamani": "2026-12-22T02:08:15+03:00",
-   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-8ae9760aaf",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "yayin_zamani": "2026-12-22T01:52:24+03:00",
+   "yayin_zamani": "2026-12-22T09:54:51+03:00",
    "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-6907129f91",
+   "id": "H-0964e29fe9",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altında düşüş sürüyor: İşte son fiyatlar",
+   "yayin_zamani": "2026-12-22T09:31:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altinda-dusus-suruyor-iste-son-fiyatlar-967419.html"
+  },
+  {
+   "id": "H-a3e5445ed7",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
+   "yayin_zamani": "2026-12-22T09:27:57+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong"
+  },
+  {
+   "id": "H-6c887e3aff",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "yayin_zamani": "2026-12-22T01:46:57+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+   "baslik": "Families to miss out on free Christmas holiday clubs",
+   "yayin_zamani": "2026-12-22T09:16:27+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-552e43ae5e",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-22T01:20:25+03:00",
+   "yayin_zamani": "2026-12-22T09:00:00+03:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-190c7e0947",
-   "kaynak": "Cointelegraph",
+   "id": "H-3c988b331d",
+   "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "US Congress passes bill to ban prediction market bets on war, death",
-   "yayin_zamani": "2026-12-22T00:40:33+03:00",
-   "url": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+   "yayin_zamani": "2026-12-22T08:28:05+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years"
   },
   {
-   "id": "H-17a8e9de2b",
+   "id": "H-6df4f01f60",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+   "yayin_zamani": "2026-12-22T08:21:53+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs"
+  },
+  {
+   "id": "H-d25aea8cc7",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "AI models cast doubt on agentic payments gaining traction in 2027",
-   "yayin_zamani": "2026-12-22T00:00:29+03:00",
-   "url": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+   "yayin_zamani": "2026-12-22T06:36:21+03:00",
+   "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-23b6d67c74",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "US passes bill to ban prediction market bets on death and war",
+   "yayin_zamani": "2026-12-22T05:55:57+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-ead04f9e71",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
+   "yayin_zamani": "2026-12-22T03:41:08+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-0adae863c4",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Fed, ek sermaye gerekliliğini 2027 sonuna kadar mevcut seviyesinde tutacak",
+   "yayin_zamani": "2026-12-22T03:30:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/fed-ek-sermaye-gerekliligini-2027-sonuna-kadar-mevcut-seviyesinde-tutacak-967388.html"
+  },
+  {
+   "id": "H-9cd27ab3e0",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+   "yayin_zamani": "2026-12-22T03:25:54+03:00",
+   "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-a0af678180",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "yayin_zamani": "2026-12-22T03:01:13+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-e3bb560597",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bangladesh banks begin restoring online services after cyberattack fears",
+   "yayin_zamani": "2026-12-22T02:56:36+03:00",
+   "url": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-f4f4d563cc",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Sağlık Bakanlığı 8 bin 939 sürekli işçi alımı yapacak",
+   "yayin_zamani": "2026-12-22T02:42:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligi-8-bin-939-surekli-isci-alimi-yapacak-967386.html"
+  },
+  {
+   "id": "H-01bdbaac8c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+   "yayin_zamani": "2026-12-22T02:08:15+03:00",
+   "url": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-76d68e8ae5",
@@ -97,36 +177,12 @@
    "url": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban"
   },
   {
-   "id": "H-c8068779d2",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "yayin_zamani": "2026-12-21T23:46:23+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-018f28c847",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-   "yayin_zamani": "2026-12-21T23:38:35+03:00",
-   "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-c798a8b766",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
    "yayin_zamani": "2026-12-21T23:34:32+03:00",
    "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
-  },
-  {
-   "id": "H-f2bc94ca7c",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-   "yayin_zamani": "2026-12-21T19:45:59+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
   },
   {
    "id": "H-0c6392d37a",
@@ -137,28 +193,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-1109800-puandan-kapatti-967362.html"
   },
   {
-   "id": "H-0598a30046",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-   "yayin_zamani": "2026-12-21T16:59:30+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security"
-  },
-  {
    "id": "H-12b5ae17ed",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Altın fiyatlarında son durum",
    "yayin_zamani": "2026-12-21T16:40:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967352.html"
-  },
-  {
-   "id": "H-406494e5dc",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Ethereum plans to suspend security penalty over quantum attack concerns",
-   "yayin_zamani": "2026-12-21T15:49:28+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns"
   },
   {
    "id": "H-db2f9ecb79",
@@ -175,46 +215,6 @@
    "baslik": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
    "yayin_zamani": "2026-12-21T14:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
-  },
-  {
-   "id": "H-e41a5631e8",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "South East Water shareholders exploring possible sale",
-   "yayin_zamani": "2026-12-21T13:50:14+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-57ad89c227",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Işıkhan: Asgari Ücret Tespit Komisyonu'nun yapısına ilişkin çalıştay düzenleyeceğiz",
-   "yayin_zamani": "2026-12-21T13:26:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/isikhan-asgari-ucret-tespit-komisyonunun-yapisina-iliskin-calistay-duzenleyecegiz-967333.html"
-  },
-  {
-   "id": "H-26c09418ec",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "TCDD İşletmesi Genel Müdürlüğü 77 işçi alacak",
-   "yayin_zamani": "2026-12-21T12:57:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tcdd-isletmesi-genel-mudurlugu-77-isci-alacak-967329.html"
-  },
-  {
-   "id": "H-1efc9d0698",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "OSD'den Made in Europe uyarısı: Gümrük Birliği hükümlerine aykırı",
-   "yayin_zamani": "2026-12-21T11:52:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/osdden-made-in-europe-uyarisi-gumruk-birligi-hukumlerine-aykiri-967317.html"
-  },
-  {
-   "id": "H-c19505f10f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Controversial park homes fee could be scrapped",
-   "yayin_zamani": "2026-12-21T08:59:06+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-8c35ab384c",
