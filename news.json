@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T14:58:02+03:00",
+ "guncelleme": "2026-12-23T21:18:19+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,92 @@
  ],
  "haberler": [
   {
-   "id": "H-9d2f773d77",
+   "id": "H-ec71a9bee4",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
-   "yayin_zamani": "2026-12-23T14:46:08+03:00",
-   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+   "yayin_zamani": "2026-12-23T21:08:28+03:00",
+   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-7078f1d72f",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+   "yayin_zamani": "2026-12-23T20:40:18+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-868dde8898",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Christmas hamper scheme marks 15th anniversary",
+   "yayin_zamani": "2026-12-23T20:15:48+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-acc0934a90",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+   "yayin_zamani": "2026-12-23T20:14:51+03:00",
+   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-1c361bcaa3",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Pet owners given more information on vet costs as reforms kick in",
+   "yayin_zamani": "2026-12-23T18:14:00+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-0db2459d38",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın fiyatlarında son durum",
+   "yayin_zamani": "2026-12-23T17:49:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html"
+  },
+  {
+   "id": "H-d83eb72d54",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+   "yayin_zamani": "2026-12-23T15:56:21+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
+  },
+  {
+   "id": "H-c7ea093b65",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
+   "yayin_zamani": "2026-12-23T15:54:54+03:00",
+   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-ea0f3d647b",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "yayin_zamani": "2026-12-23T15:36:17+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-5d2bde95da",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
+   "yayin_zamani": "2026-12-23T15:30:44+03:00",
+   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-b8cf19615a",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
+   "yayin_zamani": "2026-12-23T15:09:01+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance"
   },
   {
    "id": "H-f224fd7986",
@@ -55,30 +135,6 @@
    "baslik": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
    "yayin_zamani": "2026-12-23T14:05:30+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
-  },
-  {
-   "id": "H-196579f4b9",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "How to survive a merry little crypto interrogation this Christmas",
-   "yayin_zamani": "2026-12-23T14:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-5cefa024af",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "French working group wants Paris to become a tokenized stock hub by 2030",
-   "yayin_zamani": "2026-12-23T13:44:56+03:00",
-   "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-1c361bcaa3",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Pet owners given more information on vet costs as reforms kick in",
-   "yayin_zamani": "2026-12-23T13:39:00+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-3a613b3d69",
@@ -95,22 +151,6 @@
    "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
    "yayin_zamani": "2026-12-23T12:42:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html"
-  },
-  {
-   "id": "H-8d7e0f9bc2",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
-   "yayin_zamani": "2026-12-23T12:38:14+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-3eba7f614f",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "China takes another swing at Bitcoin mining, this time targets rig production",
-   "yayin_zamani": "2026-12-23T12:00:17+03:00",
-   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-52d28b24a6",
@@ -153,52 +193,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-43df9230db",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
-   "yayin_zamani": "2026-12-23T09:07:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html"
-  },
-  {
    "id": "H-cb950ede6a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
    "yayin_zamani": "2026-12-23T09:02:31+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
-  },
-  {
-   "id": "H-b7a056691f",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
-   "yayin_zamani": "2026-12-23T08:21:39+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
-  },
-  {
-   "id": "H-2be8b14d47",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "yayin_zamani": "2026-12-23T06:03:02+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-024544b038",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Why TV prices are beating inflation",
-   "yayin_zamani": "2026-12-23T03:01:37+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-b88b3f063d",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-   "yayin_zamani": "2026-12-23T01:04:29+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
   },
   {
    "id": "H-db2f9ecb79",
