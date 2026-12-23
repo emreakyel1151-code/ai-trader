@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T00:48:34+03:00",
+ "guncelleme": "2026-12-23T06:02:21+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,54 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-e3c1b035ba",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
+   "yayin_zamani": "2026-12-23T04:55:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html"
+  },
+  {
+   "id": "H-641db67499",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+   "yayin_zamani": "2026-12-23T03:55:18+03:00",
+   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-024544b038",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Why TV prices are beating inflation",
+   "yayin_zamani": "2026-12-23T03:01:37+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-8745b19612",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+   "yayin_zamani": "2026-12-23T02:02:28+03:00",
+   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-23T01:41:22+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-b88b3f063d",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+   "yayin_zamani": "2026-12-23T01:04:29+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
+  },
   {
    "id": "H-84e69a616f",
    "kaynak": "BBC Business",
@@ -97,38 +145,6 @@
    "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-63937d0821",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
-   "yayin_zamani": "2026-12-22T22:22:24+03:00",
-   "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-4de7b418c4",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Bolat: Fahiş fiyat artışlarına yeltenenlere fırsat verilmeyecek",
-   "yayin_zamani": "2026-12-22T22:21:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-fahis-fiyat-artislarina-yeltenenlere-firsat-verilmeyecek-967530.html"
-  },
-  {
-   "id": "H-98b20481e2",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
-   "yayin_zamani": "2026-12-22T22:09:44+03:00",
-   "url": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-4b1d899655",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-   "yayin_zamani": "2026-12-22T20:15:35+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-a3108c2186",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -172,17 +188,9 @@
    "id": "H-75eb7f25e9",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+   "baslik": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
    "yayin_zamani": "2026-12-22T15:58:36+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
-  },
-  {
-   "id": "H-e688861b15",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
-   "yayin_zamani": "2026-12-22T15:23:21+03:00",
-   "url": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund"
   },
   {
    "id": "H-415280fbc8",
@@ -191,14 +199,6 @@
    "baslik": "Roblox sued for 'empty promises' over child safety",
    "yayin_zamani": "2026-12-22T14:56:42+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-926b319186",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "UK government borrows less than expected in November",
-   "yayin_zamani": "2026-12-22T13:32:49+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-db2f9ecb79",
