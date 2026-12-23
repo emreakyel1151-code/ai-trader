@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T21:18:19+03:00",
+ "guncelleme": "2026-12-23T22:26:23+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,22 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-f246c204d8",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
+   "yayin_zamani": "2026-12-23T22:15:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html"
+  },
+  {
+   "id": "H-94373d1198",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+   "yayin_zamani": "2026-12-23T22:00:13+03:00",
+   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-ec71a9bee4",
    "kaynak": "Cointelegraph",
@@ -113,14 +129,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-5d2bde95da",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
-   "yayin_zamani": "2026-12-23T15:30:44+03:00",
-   "url": "https://cointelegraph.com/news/ethereum-devs-pq-orbit-post-quantum-consensus-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-b8cf19615a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -175,14 +183,6 @@
    "baslik": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
    "yayin_zamani": "2026-12-23T09:43:02+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
-  },
-  {
-   "id": "H-4093a0ba6b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
-   "yayin_zamani": "2026-12-23T09:30:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html"
   },
   {
    "id": "H-c5eb7dafeb",
