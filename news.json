@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-23T06:02:21+03:00",
+ "guncelleme": "2026-12-23T14:58:02+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,20 +41,148 @@
  ],
  "haberler": [
   {
-   "id": "H-e3c1b035ba",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "IMF'den Ukrayna'ya 1,6 milyar dolarlık finansman imkanı",
-   "yayin_zamani": "2026-12-23T04:55:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/imfden-ukraynaya-16-milyar-dolarlik-finansman-imkani-967555.html"
-  },
-  {
-   "id": "H-641db67499",
+   "id": "H-9d2f773d77",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
-   "yayin_zamani": "2026-12-23T03:55:18+03:00",
-   "url": "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Paribu puts hot wallet theft at $13.6M as withdrawals resume",
+   "yayin_zamani": "2026-12-23T14:46:08+03:00",
+   "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-f224fd7986",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+   "yayin_zamani": "2026-12-23T14:05:30+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
+  },
+  {
+   "id": "H-196579f4b9",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "How to survive a merry little crypto interrogation this Christmas",
+   "yayin_zamani": "2026-12-23T14:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-5cefa024af",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "French working group wants Paris to become a tokenized stock hub by 2030",
+   "yayin_zamani": "2026-12-23T13:44:56+03:00",
+   "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-1c361bcaa3",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Pet owners given more information on vet costs as reforms kick in",
+   "yayin_zamani": "2026-12-23T13:39:00+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-3a613b3d69",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Why new US chip controls will be all but impossible to enforce",
+   "yayin_zamani": "2026-12-23T12:57:01+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-9f1afd3ec0",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
+   "yayin_zamani": "2026-12-23T12:42:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html"
+  },
+  {
+   "id": "H-8d7e0f9bc2",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+   "yayin_zamani": "2026-12-23T12:38:14+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-3eba7f614f",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "China takes another swing at Bitcoin mining, this time targets rig production",
+   "yayin_zamani": "2026-12-23T12:00:17+03:00",
+   "url": "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-52d28b24a6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Güvensiz ürünlere göz açtırılmıyor: 2 bin 7 firmaya 30,1 milyon liralık ceza",
+   "yayin_zamani": "2026-12-23T10:16:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html"
+  },
+  {
+   "id": "H-220a1b2063",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
+   "yayin_zamani": "2026-12-23T09:53:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html"
+  },
+  {
+   "id": "H-a1cbfc42d8",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
+   "yayin_zamani": "2026-12-23T09:43:02+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
+  },
+  {
+   "id": "H-4093a0ba6b",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın güne düşüşle başladı, işte fiyatlar...",
+   "yayin_zamani": "2026-12-23T09:30:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-dususle-basladi-iste-fiyatlar-967585.html"
+  },
+  {
+   "id": "H-c5eb7dafeb",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Cost of living squeeze hitting foodbank donations",
+   "yayin_zamani": "2026-12-23T09:09:08+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-43df9230db",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kırsal kalkınma alanında 157 projeye 2 milyar lira hibe",
+   "yayin_zamani": "2026-12-23T09:07:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kirsal-kalkinma-alaninda-157-projeye-2-milyar-lira-hibe-967582.html"
+  },
+  {
+   "id": "H-cb950ede6a",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+   "yayin_zamani": "2026-12-23T09:02:31+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
+  },
+  {
+   "id": "H-b7a056691f",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Zcash outperformed bitcoin in crypto's latest bounce. That's only half the story.",
+   "yayin_zamani": "2026-12-23T08:21:39+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story"
+  },
+  {
+   "id": "H-2be8b14d47",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "yayin_zamani": "2026-12-23T06:03:02+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-024544b038",
@@ -65,140 +193,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-8745b19612",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-   "yayin_zamani": "2026-12-23T02:02:28+03:00",
-   "url": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-23T01:41:22+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-b88b3f063d",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
    "yayin_zamani": "2026-12-23T01:04:29+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades"
-  },
-  {
-   "id": "H-84e69a616f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Share Energy set to increase electricity prices by 21%",
-   "yayin_zamani": "2026-12-23T00:37:36+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-59e5de79c2",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "2027 yılı noterlik ücret tarifesi belirlendi",
-   "yayin_zamani": "2026-12-23T00:16:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/2027-yili-noterlik-ucret-tarifesi-belirlendi-967547.html"
-  },
-  {
-   "id": "H-8e961a03bc",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "2027 yılı tanıklık ücret tarifesi belli oldu",
-   "yayin_zamani": "2026-12-23T00:09:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/2027-yili-taniklik-ucret-tarifesi-belli-oldu-967546.html"
-  },
-  {
-   "id": "H-f87fb9d3b6",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bazı ilaçların fiyatlandırılmasında 5 ülkenin fiyat ortalaması esas alınacak",
-   "yayin_zamani": "2026-12-22T23:49:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bazi-ilaclarin-fiyatlandirilmasinda-5-ulkenin-fiyat-ortalamasi-esas-alinacak-967543.html"
-  },
-  {
-   "id": "H-9861acc5b1",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Gemini expands prediction market business as crypto trading slows",
-   "yayin_zamani": "2026-12-22T23:29:20+03:00",
-   "url": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-0fe27c0f24",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Yeni asgari ücretin detayları belli oldu",
-   "yayin_zamani": "2026-12-22T22:55:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/yeni-asgari-ucretin-detaylari-belli-oldu-967538.html"
-  },
-  {
-   "id": "H-ae8eb3c8f3",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
-   "yayin_zamani": "2026-12-22T22:45:13+03:00",
-   "url": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-a3108c2186",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "CFTC sues California over Kalshi legal action, adding to slate of states it's fighting",
-   "yayin_zamani": "2026-12-22T19:39:20+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/22/cftc-sues-california-over-kalshi-legal-action-adding-to-slate-of-states-it-s-fighting"
-  },
-  {
-   "id": "H-2e82860622",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Circle bets on booming crypto-style trading of stocks, oil with $300 million Variational deal",
-   "yayin_zamani": "2026-12-22T19:28:39+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/22/circle-bets-on-booming-crypto-style-trading-of-stocks-oil-with-usd300-million-variational-deal"
-  },
-  {
-   "id": "H-27c766ab67",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Festive 1p supermarket veg sale causes farmer fury",
-   "yayin_zamani": "2026-12-22T18:02:11+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-8ae9760aaf",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "China and EU criticise US move to restrict AI chip exports",
-   "yayin_zamani": "2026-12-22T17:38:28+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-4cb3f7c66a",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Kraken parent names Abra, Virgo as first firms to raise capital through tokenization platform",
-   "yayin_zamani": "2026-12-22T16:42:49+03:00",
-   "url": "https://www.coindesk.com/tokenization/2026/12/22/kraken-parent-names-abra-virgo-as-first-firms-to-raise-capital-through-tokenization-platform"
-  },
-  {
-   "id": "H-75eb7f25e9",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin jolted higher after Anthropic research note on cryptography",
-   "yayin_zamani": "2026-12-22T15:58:36+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles"
-  },
-  {
-   "id": "H-415280fbc8",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Roblox sued for 'empty promises' over child safety",
-   "yayin_zamani": "2026-12-22T14:56:42+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-db2f9ecb79",
