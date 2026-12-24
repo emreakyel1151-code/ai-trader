@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T20:30:51+03:00",
+ "guncelleme": "2026-12-25T02:20:40+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,54 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-66a4ceedbe",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "yayin_zamani": "2026-12-25T01:54:03+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-b56cfc8600",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Şimşek: Eldeki imkanları emeklilerimiz için seferber edeceğiz",
+   "yayin_zamani": "2026-12-24T22:39:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html"
+  },
+  {
+   "id": "H-927b54d824",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "yayin_zamani": "2026-12-24T22:16:27+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-bb4f21a47b",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
+   "yayin_zamani": "2026-12-24T22:12:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html"
+  },
+  {
+   "id": "H-4649183fd9",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+   "yayin_zamani": "2026-12-24T21:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-219347d90e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+   "yayin_zamani": "2026-12-24T20:31:54+03:00",
+   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-14d1f16b76",
    "kaynak": "TRT Haber",
@@ -89,28 +137,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html"
   },
   {
-   "id": "H-8b29a8cb94",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "US and China agree to extend trade truce by six months",
-   "yayin_zamani": "2026-12-24T17:25:11+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-8963e8d815",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Bu yıl 1 milyon 346 bin gıda denetimi gerçekleştirildi",
    "yayin_zamani": "2026-12-24T16:56:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html"
-  },
-  {
-   "id": "H-f13ff7154f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Giant airship company goes into administration",
-   "yayin_zamani": "2026-12-24T16:34:28+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-552e43ae5e",
@@ -124,17 +156,9 @@
    "id": "H-409ce89a0d",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin makes Christmas push for $50,000",
+   "baslik": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
    "yayin_zamani": "2026-12-24T16:17:43+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-  },
-  {
-   "id": "H-7703520d36",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "TANAP, 1811 kilometrelik doğal gaz boru hattının dijital ikizini oluşturdu",
-   "yayin_zamani": "2026-12-24T16:03:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tanap-1811-kilometrelik-dogal-gaz-boru-hattinin-dijital-ikizini-olusturdu-967776.html"
   },
   {
    "id": "H-b2d10dde78",
@@ -143,30 +167,6 @@
    "baslik": "Russia’s largest bank Sberbank rolls out crypto trading",
    "yayin_zamani": "2026-12-24T15:24:16+03:00",
    "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-75aa68d699",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İmalat sektöründeki işverenlerin faydalandığı prim indiriminin süresi uzatıldı",
-   "yayin_zamani": "2026-12-24T14:27:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/imalat-sektorundeki-isverenlerin-faydalandigi-prim-indiriminin-suresi-uzatildi-967767.html"
-  },
-  {
-   "id": "H-bbbfb74997",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "US Treasury finalizes rules for state oversight of stablecoins",
-   "yayin_zamani": "2026-12-24T13:56:22+03:00",
-   "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-e234d41844",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-   "yayin_zamani": "2026-12-24T12:08:08+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-0d7b59e2fd",
