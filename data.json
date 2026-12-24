@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-24T04:05:15+03:00",
+ "guncelleme": "2026-12-24T12:46:09+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "max_kaldirac": 5,
@@ -7,11 +7,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6984.314749999998,
-  "toplam_deger": 10249.559337062246,
-  "kar_zarar_yuzde": 2.495593370622462,
+  "nakit": 6983.663624999997,
+  "toplam_deger": 10422.97339483575,
+  "kar_zarar_yuzde": 4.229733948357506,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 9.68525,
+  "toplam_finansman": 10.336375,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -22,10 +22,10 @@
    "kaldirac": 2,
    "adet": 0.002589703093114123,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2419290.691555023,
+   "guncel_fiyat": 2486505.031004334,
    "teminat": 3000,
-   "anlik_kar_zarar": 265.2445870622492,
-   "anlik_kar_zarar_yuzde": 8.841486235408306,
+   "anlik_kar_zarar": 439.30976983575164,
+   "anlik_kar_zarar_yuzde": 14.643658994525055,
    "likidasyon_fiyati": 1158433.9563777924,
    "acilis_zamani": "2026-12-18T18:57:03+03:00"
   }
@@ -161,6 +161,10 @@
   {
    "zaman": "2026-12-24T04:05:15+03:00",
    "toplam_deger": 10249.559337062246
+  },
+  {
+   "zaman": "2026-12-24T12:46:09+03:00",
+   "toplam_deger": 10422.97339483575
   }
  ],
  "kiyas": {
@@ -398,6 +402,10 @@
    {
     "zaman": "2026-12-24T04:05:15+03:00",
     "deger": 10442.074311770415
+   },
+   {
+    "zaman": "2026-12-24T12:46:09+03:00",
+    "deger": 10732.182949726253
    }
   ],
   "bist100": [
@@ -516,6 +524,10 @@
    {
     "zaman": "2026-12-24T04:05:15+03:00",
     "deger": 9959.367806695484
+   },
+   {
+    "zaman": "2026-12-24T12:46:09+03:00",
+    "deger": 10096.588492560015
    }
   ],
   "mevduat": [
@@ -634,6 +646,10 @@
    {
     "zaman": "2026-12-24T04:05:15+03:00",
     "deger": 10043.121051357899
+   },
+   {
+    "zaman": "2026-12-24T12:46:09+03:00",
+    "deger": 10046.026677312115
    }
   ]
  },
@@ -753,6 +769,10 @@
   {
    "zaman": "2026-12-24T04:05:15+03:00",
    "not": "Teknik: BTC fiyatı 2.42M seviyelerinde yatay-aşağı bir seyir izliyor; SMA20 ve EMA20 altında kalması baskıyı artırıyor. RSI 47 ile nötr ancak MACD histogramındaki negatif değerler yükseliş momentumunun zayıfladığını teyit ediyor. Strateji: CoinDesk (H-d83eb72d54) ve Cointelegraph (H-7078f1d72f) verileri, ABD enflasyon kaynaklı faiz artış beklentilerinin kripto piyasası üzerinde baskı oluşturduğunu ve ETF çıkışlarının devam ettiğini gösteriyor. Mevcut BTC LONG pozisyonum %8.8 kârda olmasına rağmen, piyasadaki makro belirsizlikler ve teknik zayıflık nedeniyle yeni bir risk almıyorum. Pozisyonu 2.40M destek seviyesinin üzerinde tutmaya devam ederek, volatiliteyi ve piyasanın bu destek seviyesindeki tepkisini izleyeceğim. BIST kapalı, hisse işlemleri dışarıda bırakıldı."
+  },
+  {
+   "zaman": "2026-12-24T12:46:09+03:00",
+   "not": "Bekle · Gemini HTTP 503 · Fiyat yok, son değer taşındı: ALTIN"
   }
  ]
 }

@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-24T04:05:19+03:00",
+ "guncelleme": "2026-12-24T12:46:21+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "ERISIM_HATASI",
+   "durum": "GUNCEL_HABER_YOK",
    "adet": 0
   },
   {
@@ -16,7 +16,7 @@
   {
    "kaynak": "ECB",
    "durum": "OK",
-   "adet": 2
+   "adet": 3
   },
   {
    "kaynak": "TRT Haber",
@@ -41,84 +41,164 @@
  ],
  "haberler": [
   {
-   "id": "H-8b29a8cb94",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "US-China trade truce extended by six months",
-   "yayin_zamani": "2026-12-24T03:39:29+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-5499031976",
+   "id": "H-e234d41844",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "5 unsettling ways AI could change privacy forever",
-   "yayin_zamani": "2026-12-24T03:20:48+03:00",
-   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+   "yayin_zamani": "2026-12-24T12:08:08+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-edc15050db",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+   "yayin_zamani": "2026-12-24T10:51:44+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-0d7b59e2fd",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
+   "yayin_zamani": "2026-12-24T10:41:12+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
+  },
+  {
+   "id": "H-52f06346f0",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Planlı Alanlar İmar Yönetmeliği'nde düzenlemeler yapıldı",
+   "yayin_zamani": "2026-12-24T10:19:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/planli-alanlar-imar-yonetmeliginde-duzenlemeler-yapildi-967736.html"
+  },
+  {
+   "id": "H-d16856f833",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Borsa güne 11.016,46 puandan başladı",
+   "yayin_zamani": "2026-12-24T10:01:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gune-1101646-puandan-basladi-967731.html"
+  },
+  {
+   "id": "H-44e665a4bc",
+   "kaynak": "ECB",
+   "kategori": "Avrupa / faiz",
+   "baslik": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "yayin_zamani": "2026-12-24T10:00:00+03:00",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
+  },
+  {
+   "id": "H-68158f6f15",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Asgari ücretteki artış birçok ödeme kalemini değiştirecek",
+   "yayin_zamani": "2026-12-24T09:54:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucretteki-artis-bircok-odeme-kalemini-degistirecek-967728.html"
+  },
+  {
+   "id": "H-bcf13a5279",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Doğum yardımı ödemeleri hesaplara yatırıldı",
+   "yayin_zamani": "2026-12-24T09:35:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/dogum-yardimi-odemeleri-hesaplara-yatirildi-967725.html"
+  },
+  {
+   "id": "H-f4227e43e7",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın güne yükselişle başladı",
+   "yayin_zamani": "2026-12-24T09:27:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-yukselisle-basladi-967724.html"
+  },
+  {
+   "id": "H-0a9bd8dded",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Almost four out of 10 pints are short measures",
+   "yayin_zamani": "2026-12-24T09:25:07+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-7846574f25",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Record numbers juggling two jobs, university says",
+   "yayin_zamani": "2026-12-24T09:22:37+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-99873f73ad",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Foodbank welcomes Christmas vouchers to help families",
+   "yayin_zamani": "2026-12-24T09:13:23+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-3b89fe554a",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Experimental crypto projects are ditching decimals to let miners train AI",
+   "yayin_zamani": "2026-12-24T09:12:18+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
+  },
+  {
+   "id": "H-581806bda5",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Charity food market helps families at Christmas",
+   "yayin_zamani": "2026-12-24T09:10:51+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-552e43ae5e",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-24T00:19:00+03:00",
+   "yayin_zamani": "2026-12-24T09:00:00+03:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-f246c204d8",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Kacır: Türkiye otomotiv yatırımları için en doğru adres olmayı sürdürecek",
-   "yayin_zamani": "2026-12-23T22:15:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-turkiye-otomotiv-yatirimlari-icin-en-dogru-adres-olmayi-surdurecek-967683.html"
+   "id": "H-c5d25b3afa",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+   "yayin_zamani": "2026-12-24T08:59:43+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
   },
   {
-   "id": "H-94373d1198",
+   "id": "H-250580ac04",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+   "yayin_zamani": "2026-12-24T08:28:15+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
+  },
+  {
+   "id": "H-c08f317c89",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
-   "yayin_zamani": "2026-12-23T22:00:13+03:00",
-   "url": "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+   "yayin_zamani": "2026-12-24T07:27:05+03:00",
+   "url": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-ec71a9bee4",
+   "id": "H-5d3f4deda7",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
-   "yayin_zamani": "2026-12-23T21:08:28+03:00",
-   "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+   "yayin_zamani": "2026-12-24T05:53:07+03:00",
+   "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-7078f1d72f",
+   "id": "H-c16c8d165c",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-   "yayin_zamani": "2026-12-23T20:40:18+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-868dde8898",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Christmas hamper scheme marks 15th anniversary",
-   "yayin_zamani": "2026-12-23T20:15:48+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-1c361bcaa3",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Pet owners given more information on vet costs as reforms kick in",
-   "yayin_zamani": "2026-12-23T18:14:00+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-0db2459d38",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın fiyatlarında son durum",
-   "yayin_zamani": "2026-12-23T17:49:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-967664.html"
+   "baslik": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+   "yayin_zamani": "2026-12-24T04:28:26+03:00",
+   "url": "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-d83eb72d54",
@@ -127,78 +207,6 @@
    "baslik": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
    "yayin_zamani": "2026-12-23T15:56:21+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-  },
-  {
-   "id": "H-ea0f3d647b",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "yayin_zamani": "2026-12-23T15:36:17+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-b8cf19615a",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "XRP falls 19% in a month as sellers keep the upper hand on Binance",
-   "yayin_zamani": "2026-12-23T15:09:01+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/23/xrp-falls-19-in-a-month-as-sellers-keep-the-upper-hand-on-binance"
-  },
-  {
-   "id": "H-f224fd7986",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-   "yayin_zamani": "2026-12-23T14:05:30+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/23/bitcoin-traders-cling-to-hedges-down-to-usd35-000-as-usd10-6-billion-expiry-nears"
-  },
-  {
-   "id": "H-3a613b3d69",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Why new US chip controls will be all but impossible to enforce",
-   "yayin_zamani": "2026-12-23T12:57:01+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-9f1afd3ec0",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Asgari ücret artışını fırsata çevirmek isteyen işletmeler mercek altında",
-   "yayin_zamani": "2026-12-23T12:42:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/asgari-ucret-artisini-firsata-cevirmek-isteyen-isletmeler-mercek-altinda-967618.html"
-  },
-  {
-   "id": "H-52d28b24a6",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Güvensiz ürünlere göz açtırılmıyor: 2 bin 7 firmaya 30,1 milyon liralık ceza",
-   "yayin_zamani": "2026-12-23T10:16:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/guvensiz-urunlere-goz-actirilmiyor-2-bin-7-firmaya-301-milyon-liralik-ceza-967592.html"
-  },
-  {
-   "id": "H-220a1b2063",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "EPDK'dan lisanssız elektrik üretiminde mahsuplaşma işlemlerine ilişkin düzenleme",
-   "yayin_zamani": "2026-12-23T09:53:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/epdkdan-lisanssiz-elektrik-uretiminde-mahsuplasma-islemlerine-iliskin-duzenleme-967589.html"
-  },
-  {
-   "id": "H-a1cbfc42d8",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Inside Claude's review of bitcoin's quantum defenses and the gaps it found",
-   "yayin_zamani": "2026-12-23T09:43:02+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
-  },
-  {
-   "id": "H-cb950ede6a",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-   "yayin_zamani": "2026-12-23T09:02:31+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers"
   },
   {
    "id": "H-db2f9ecb79",
