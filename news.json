@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-23T22:26:23+03:00",
+ "guncelleme": "2026-12-24T04:05:19+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "GUNCEL_HABER_YOK",
+   "durum": "ERISIM_HATASI",
    "adet": 0
   },
   {
@@ -16,7 +16,7 @@
   {
    "kaynak": "ECB",
    "durum": "OK",
-   "adet": 3
+   "adet": 2
   },
   {
    "kaynak": "TRT Haber",
@@ -40,6 +40,30 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-8b29a8cb94",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "US-China trade truce extended by six months",
+   "yayin_zamani": "2026-12-24T03:39:29+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-5499031976",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "5 unsettling ways AI could change privacy forever",
+   "yayin_zamani": "2026-12-24T03:20:48+03:00",
+   "url": "https://cointelegraph.com/magazine/5-unsettling-ai-privacy-never-be-the-same?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-24T00:19:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-f246c204d8",
    "kaynak": "TRT Haber",
@@ -81,14 +105,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-acc0934a90",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
-   "yayin_zamani": "2026-12-23T20:14:51+03:00",
-   "url": "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-1c361bcaa3",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -108,17 +124,9 @@
    "id": "H-d83eb72d54",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin slips below $47,000 as inflation data points to more rate hikes",
+   "baslik": "Live updates: Bitcoin slips back to $47,000 as inflation data points to more rate hikes",
    "yayin_zamani": "2026-12-23T15:56:21+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/23/live-updates-bitcoin-trading-near-usd47-000-ahead-of-key-inflation-data"
-  },
-  {
-   "id": "H-c7ea093b65",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "UAE investor exits 49% WLFI stake ahead of US probes: Report",
-   "yayin_zamani": "2026-12-23T15:54:54+03:00",
-   "url": "https://cointelegraph.com/news/uae-investor-exit-world-liberty-stake-us-probes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-ea0f3d647b",
@@ -185,14 +193,6 @@
    "url": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers"
   },
   {
-   "id": "H-c5eb7dafeb",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Cost of living squeeze hitting foodbank donations",
-   "yayin_zamani": "2026-12-23T09:09:08+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-cb950ede6a",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -215,14 +215,6 @@
    "baslik": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
    "yayin_zamani": "2026-12-21T14:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html"
-  },
-  {
-   "id": "H-8c35ab384c",
-   "kaynak": "ECB",
-   "kategori": "Avrupa / faiz",
-   "baslik": "Philip R. Lane: The December 2026 monetary policy decision",
-   "yayin_zamani": "2026-12-21T03:00:00+03:00",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261221~52c73f342b.en.pdf"
   }
  ]
 }
