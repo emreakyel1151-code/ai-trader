@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T10:20:06+03:00",
+ "guncelleme": "2026-12-25T19:12:39+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,84 +41,140 @@
  ],
  "haberler": [
   {
-   "id": "H-2e3662e9ff",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Borsa güne yükselişle başladı",
-   "yayin_zamani": "2026-12-25T10:01:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html"
+   "id": "H-4aa1a2ac26",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+   "yayin_zamani": "2026-12-25T19:04:58+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-da7d7e1b5e",
+   "id": "H-34a84893a4",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Enerji piyasalarında uygulanacak cezalar yeniden belirlendi",
-   "yayin_zamani": "2026-12-25T09:59:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html"
+   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
+   "yayin_zamani": "2026-12-25T18:23:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html"
   },
   {
-   "id": "H-8eb1b33d70",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
-   "yayin_zamani": "2026-12-25T09:55:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html"
-  },
-  {
-   "id": "H-93dca037f8",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
-   "yayin_zamani": "2026-12-25T09:49:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html"
-  },
-  {
-   "id": "H-38ed12f7d1",
+   "id": "H-dd265b9549",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "China moves to ban building, selling and even storing bitcoin mining machines",
-   "yayin_zamani": "2026-12-25T09:45:19+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+   "baslik": "It’s time to update the store-of-value definition in the age of AI and hacking",
+   "yayin_zamani": "2026-12-25T18:00:00+03:00",
+   "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
   },
   {
-   "id": "H-6411bc31e2",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın güne artışla başladı",
-   "yayin_zamani": "2026-12-25T09:36:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html"
-  },
-  {
-   "id": "H-a056ab97d7",
+   "id": "H-ed1b2807de",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
-   "baslik": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
-   "yayin_zamani": "2026-12-25T09:12:21+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+   "baslik": "Coinbase exploited for more than $80 million through deposit-processing bug",
+   "yayin_zamani": "2026-12-25T17:24:30+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+  },
+  {
+   "id": "H-810259380c",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın günü düşüşle kapattı",
+   "yayin_zamani": "2026-12-25T16:49:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html"
   },
   {
    "id": "H-552e43ae5e",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-25T09:00:00+03:00",
+   "yayin_zamani": "2026-12-25T16:33:38+03:00",
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-905a3b843f",
+   "id": "H-eba74a5dee",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "6 of the biggest crypto security questions this year",
-   "yayin_zamani": "2026-12-25T04:49:00+03:00",
-   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Coinbase confirms exploit on Christmas, says user funds safe",
+   "yayin_zamani": "2026-12-25T16:31:41+03:00",
+   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-e1da5b242f",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "The SEC is breaking down the barriers between Wall Street and crypto",
+   "yayin_zamani": "2026-12-25T16:00:00+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+  },
+  {
+   "id": "H-681ae567f6",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
+   "yayin_zamani": "2026-12-25T15:30:00+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
+  },
+  {
+   "id": "H-4b31de7b45",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
+   "yayin_zamani": "2026-12-25T14:30:00+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
+  },
+  {
+   "id": "H-5597152cb5",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
+   "yayin_zamani": "2026-12-25T13:45:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html"
+  },
+  {
+   "id": "H-48dfb405c0",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
+   "yayin_zamani": "2026-12-25T12:42:25+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-cf2785ec60",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Akkuyu'nun 2'nci ünitesinde taşıma portalının yatay kirişleri monte edildi",
+   "yayin_zamani": "2026-12-25T12:39:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html"
+  },
+  {
+   "id": "H-449ba80fb5",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bitkisel üretim tahıllar ve diğer bitkisel ürünlerde arttı",
+   "yayin_zamani": "2026-12-25T11:58:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html"
+  },
+  {
+   "id": "H-04c178ae50",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+   "yayin_zamani": "2026-12-25T11:44:07+03:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-66a4ceedbe",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "yayin_zamani": "2026-12-25T01:54:03+03:00",
+   "yayin_zamani": "2026-12-25T11:19:46+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-6e2c888745",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Christmas shows 'our fears can be met with hope beyond measure'",
+   "yayin_zamani": "2026-12-25T10:52:16+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-927b54d824",
@@ -129,36 +185,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-4649183fd9",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-   "yayin_zamani": "2026-12-24T21:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-219347d90e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-   "yayin_zamani": "2026-12-24T20:31:54+03:00",
-   "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-e27dca1367",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Sale of Meta smart glasses banned in Netherlands",
    "yayin_zamani": "2026-12-24T19:40:54+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-15c12fd20c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-   "yayin_zamani": "2026-12-24T19:26:00+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-d6aebc5c04",
@@ -169,44 +201,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-22df9d878e",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "yayin_zamani": "2026-12-24T18:28:06+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-409ce89a0d",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
-   "yayin_zamani": "2026-12-24T16:17:43+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-  },
-  {
-   "id": "H-0d7b59e2fd",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin coils in a 'tight triangle' after its plunge from $60,000. Here's what happens next",
-   "yayin_zamani": "2026-12-24T10:41:12+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next"
-  },
-  {
    "id": "H-44e665a4bc",
    "kaynak": "ECB",
    "kategori": "Avrupa / faiz",
    "baslik": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
    "yayin_zamani": "2026-12-24T10:00:00+03:00",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html"
-  },
-  {
-   "id": "H-3b89fe554a",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Experimental crypto projects are ditching decimals to let miners train AI",
-   "yayin_zamani": "2026-12-24T09:12:18+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
   }
  ]
 }
