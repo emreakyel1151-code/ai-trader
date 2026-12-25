@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T02:20:40+03:00",
+ "guncelleme": "2026-12-25T10:20:06+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,6 +41,78 @@
  ],
  "haberler": [
   {
+   "id": "H-2e3662e9ff",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Borsa güne yükselişle başladı",
+   "yayin_zamani": "2026-12-25T10:01:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gune-yukselisle-basladi-967850.html"
+  },
+  {
+   "id": "H-da7d7e1b5e",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Enerji piyasalarında uygulanacak cezalar yeniden belirlendi",
+   "yayin_zamani": "2026-12-25T09:59:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/enerji-piyasalarinda-uygulanacak-cezalar-yeniden-belirlendi-967849.html"
+  },
+  {
+   "id": "H-8eb1b33d70",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "DHMİ, 52 ARFF memuru ve 30 hava trafik kontrolörü alacak",
+   "yayin_zamani": "2026-12-25T09:55:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/dhmi-52-arff-memuru-ve-30-hava-trafik-kontroloru-alacak-967847.html"
+  },
+  {
+   "id": "H-93dca037f8",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "İkinci el araç ticaretinde 6 bin kilometre şartı kaldırıldı",
+   "yayin_zamani": "2026-12-25T09:49:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/ikinci-el-arac-ticaretinde-6-bin-kilometre-sarti-kaldirildi-967845.html"
+  },
+  {
+   "id": "H-38ed12f7d1",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "China moves to ban building, selling and even storing bitcoin mining machines",
+   "yayin_zamani": "2026-12-25T09:45:19+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+  },
+  {
+   "id": "H-6411bc31e2",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın güne artışla başladı",
+   "yayin_zamani": "2026-12-25T09:36:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-gune-artisla-basladi-967843.html"
+  },
+  {
+   "id": "H-a056ab97d7",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin climbs toward $50,000 as oil slides and tech stocks bounce",
+   "yayin_zamani": "2026-12-25T09:12:21+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/25/bitcoin-climbs-toward-usd50-000-as-oil-slides-and-tech-stocks-bounce"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-25T09:00:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-905a3b843f",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "6 of the biggest crypto security questions this year",
+   "yayin_zamani": "2026-12-25T04:49:00+03:00",
+   "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "id": "H-66a4ceedbe",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -49,28 +121,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-b56cfc8600",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Şimşek: Eldeki imkanları emeklilerimiz için seferber edeceğiz",
-   "yayin_zamani": "2026-12-24T22:39:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-eldeki-imkanlari-emeklilerimiz-icin-seferber-edecegiz-967807.html"
-  },
-  {
    "id": "H-927b54d824",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "baslik": "Demand for cash jumps in Canada after cyber-attack warning",
    "yayin_zamani": "2026-12-24T22:16:27+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-bb4f21a47b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "BDDK'dan kredi kartı limitlerine yeni düzenleme",
-   "yayin_zamani": "2026-12-24T22:12:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-kredi-karti-limitlerine-yeni-duzenleme-967805.html"
   },
   {
    "id": "H-4649183fd9",
@@ -87,14 +143,6 @@
    "baslik": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
    "yayin_zamani": "2026-12-24T20:31:54+03:00",
    "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-14d1f16b76",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Ticaret Bakanlığı: Made in EU konusunda ortak çalışmalarımızı sürdürüyoruz",
-   "yayin_zamani": "2026-12-24T19:41:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligi-made-in-eu-konusunda-ortak-calismalarimizi-surduruyoruz-967796.html"
   },
   {
    "id": "H-e27dca1367",
@@ -129,44 +177,12 @@
    "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-7f903dff01",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın günü nasıl kapattı? İşte fiyatlar...",
-   "yayin_zamani": "2026-12-24T18:25:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-967793.html"
-  },
-  {
-   "id": "H-8963e8d815",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bu yıl 1 milyon 346 bin gıda denetimi gerçekleştirildi",
-   "yayin_zamani": "2026-12-24T16:56:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bu-yil-1-milyon-346-bin-gida-denetimi-gerceklestirildi-967786.html"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-24T16:25:01+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-409ce89a0d",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Live updates: Bitcoin fails to reach $50,000 after earlier push",
    "yayin_zamani": "2026-12-24T16:17:43+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/24/live-updates-bitcoin-makes-christmas-push-for-usd50-000"
-  },
-  {
-   "id": "H-b2d10dde78",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Russia’s largest bank Sberbank rolls out crypto trading",
-   "yayin_zamani": "2026-12-24T15:24:16+03:00",
-   "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-0d7b59e2fd",
@@ -191,22 +207,6 @@
    "baslik": "Experimental crypto projects are ditching decimals to let miners train AI",
    "yayin_zamani": "2026-12-24T09:12:18+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai"
-  },
-  {
-   "id": "H-c5d25b3afa",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
-   "yayin_zamani": "2026-12-24T08:59:43+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees"
-  },
-  {
-   "id": "H-250580ac04",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
-   "yayin_zamani": "2026-12-24T08:28:15+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/24/sol-strategies-has-sold-35-of-its-solana-tokens-since-september-to-keep-its-lenders-paid"
   }
  ]
 }
