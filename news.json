@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-25T19:12:39+03:00",
+ "guncelleme": "2026-12-26T00:48:14+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,6 +41,46 @@
  ],
  "haberler": [
   {
+   "id": "H-d9cccdf734",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır",
+   "yayin_zamani": "2026-12-25T23:26:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html"
+  },
+  {
+   "id": "H-1ed401b88e",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
+   "yayin_zamani": "2026-12-25T22:55:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html"
+  },
+  {
+   "id": "H-cfe1ed3427",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
+   "yayin_zamani": "2026-12-25T21:23:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html"
+  },
+  {
+   "id": "H-709b31141c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin went mainstream, but can it stay revolutionary?",
+   "yayin_zamani": "2026-12-25T21:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-33db26e2fa",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
+   "yayin_zamani": "2026-12-25T20:00:00+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
+  },
+  {
    "id": "H-4aa1a2ac26",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
@@ -71,6 +111,14 @@
    "baslik": "Coinbase exploited for more than $80 million through deposit-processing bug",
    "yayin_zamani": "2026-12-25T17:24:30+03:00",
    "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+  },
+  {
+   "id": "H-6e48c1f1e4",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "China warns of global economic chaos over US chip law",
+   "yayin_zamani": "2026-12-25T17:01:20+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-810259380c",
@@ -113,52 +161,12 @@
    "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
   },
   {
-   "id": "H-4b31de7b45",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-   "yayin_zamani": "2026-12-25T14:30:00+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target"
-  },
-  {
-   "id": "H-5597152cb5",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Tüketicinin korunmasına yönelik idari para cezaları artırıldı",
-   "yayin_zamani": "2026-12-25T13:45:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tuketicinin-korunmasina-yonelik-idari-para-cezalari-artirildi-967876.html"
-  },
-  {
    "id": "H-48dfb405c0",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
    "baslik": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
    "yayin_zamani": "2026-12-25T12:42:25+03:00",
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-cf2785ec60",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Akkuyu'nun 2'nci ünitesinde taşıma portalının yatay kirişleri monte edildi",
-   "yayin_zamani": "2026-12-25T12:39:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/akkuyunun-2nci-unitesinde-tasima-portalinin-yatay-kirisleri-monte-edildi-967869.html"
-  },
-  {
-   "id": "H-449ba80fb5",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bitkisel üretim tahıllar ve diğer bitkisel ürünlerde arttı",
-   "yayin_zamani": "2026-12-25T11:58:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bitkisel-uretim-tahillar-ve-diger-bitkisel-urunlerde-artti-967864.html"
-  },
-  {
-   "id": "H-04c178ae50",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-   "yayin_zamani": "2026-12-25T11:44:07+03:00",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-66a4ceedbe",
@@ -191,14 +199,6 @@
    "baslik": "Sale of Meta smart glasses banned in Netherlands",
    "yayin_zamani": "2026-12-24T19:40:54+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-d6aebc5c04",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Council seeks to reassure people over bank details request",
-   "yayin_zamani": "2026-12-24T18:44:29+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-44e665a4bc",
