@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T00:48:14+03:00",
+ "guncelleme": "2026-12-26T05:43:43+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,22 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-2edbf53892",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
+   "yayin_zamani": "2026-12-26T05:00:00+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
+  },
+  {
+   "id": "H-d08ddaf0df",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+   "yayin_zamani": "2026-12-26T00:50:46+03:00",
+   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
   {
    "id": "H-d9cccdf734",
    "kaynak": "TRT Haber",
@@ -151,22 +167,6 @@
    "baslik": "The SEC is breaking down the barriers between Wall Street and crypto",
    "yayin_zamani": "2026-12-25T16:00:00+03:00",
    "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-  },
-  {
-   "id": "H-681ae567f6",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-   "yayin_zamani": "2026-12-25T15:30:00+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
-  },
-  {
-   "id": "H-48dfb405c0",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-   "yayin_zamani": "2026-12-25T12:42:25+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-66a4ceedbe",
