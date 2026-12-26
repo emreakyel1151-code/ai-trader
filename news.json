@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T05:43:43+03:00",
+ "guncelleme": "2026-12-26T12:21:02+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,6 +41,54 @@
  ],
  "haberler": [
   {
+   "id": "H-d97cb777cf",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kiraz, kayısı ve şeftalide yüzde 100'ü aşan artış üreticiyi mutlu etti",
+   "yayin_zamani": "2026-12-26T11:40:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kiraz-kayisi-ve-seftalide-yuzde-100u-asan-artis-ureticiyi-mutlu-etti-967964.html"
+  },
+  {
+   "id": "H-424187f466",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçları açıklanacak",
+   "yayin_zamani": "2026-12-26T11:35:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html"
+  },
+  {
+   "id": "H-aa748b64d6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Kamulaştırılmadan ağaçlandırılan araziye eş değer taşınmaz verilecek",
+   "yayin_zamani": "2026-12-26T10:31:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek-967959.html"
+  },
+  {
+   "id": "H-f4f18dcf72",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Are influencers changing the way we see car boot sales?",
+   "yayin_zamani": "2026-12-26T10:11:56+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-201db3e470",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek",
+   "yayin_zamani": "2026-12-26T09:37:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek-967953.html"
+  },
+  {
+   "id": "H-46c233a5fe",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
+   "yayin_zamani": "2026-12-26T09:36:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html"
+  },
+  {
    "id": "H-2edbf53892",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -55,30 +103,6 @@
    "baslik": "Lido operator Launchnodes to exit Ethereum validators following security breach",
    "yayin_zamani": "2026-12-26T00:50:46+03:00",
    "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-d9cccdf734",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Kacır: 'Made in Türkiye'yi kapsamayan bir 'Made in Europe' eksik kalacaktır",
-   "yayin_zamani": "2026-12-25T23:26:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-made-in-turkiyeyi-kapsamayan-bir-made-in-europe-eksik-kalacaktir-967930.html"
-  },
-  {
-   "id": "H-1ed401b88e",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Sabiha Gökçen Havalimanı'nın ikinci pisti 3 yaşında",
-   "yayin_zamani": "2026-12-25T22:55:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/sabiha-gokcen-havalimaninin-ikinci-pisti-3-yasinda-967928.html"
-  },
-  {
-   "id": "H-cfe1ed3427",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Bolat: AB ile ticaret ortaklığımızın korunması için gereken her şeyi yapmaya devam edeceğiz",
-   "yayin_zamani": "2026-12-25T21:23:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-bolat-ab-ile-ticaret-ortakligimizin-korunmasi-icin-gereken-her-seyi-yapmaya-devam-edecegiz-967921.html"
   },
   {
    "id": "H-709b31141c",
@@ -105,14 +129,6 @@
    "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-34a84893a4",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Tarımsal destek ödemeleri hesaplara aktarılacak",
-   "yayin_zamani": "2026-12-25T18:23:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tarimsal-destek-odemeleri-hesaplara-aktarilacak-967905.html"
-  },
-  {
    "id": "H-dd265b9549",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -135,14 +151,6 @@
    "baslik": "China warns of global economic chaos over US chip law",
    "yayin_zamani": "2026-12-25T17:01:20+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-810259380c",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın günü düşüşle kapattı",
-   "yayin_zamani": "2026-12-25T16:49:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-967900.html"
   },
   {
    "id": "H-552e43ae5e",
@@ -191,14 +199,6 @@
    "baslik": "Demand for cash jumps in Canada after cyber-attack warning",
    "yayin_zamani": "2026-12-24T22:16:27+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-e27dca1367",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Sale of Meta smart glasses banned in Netherlands",
-   "yayin_zamani": "2026-12-24T19:40:54+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-44e665a4bc",
