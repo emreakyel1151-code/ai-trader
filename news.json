@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T19:45:21+03:00",
+ "guncelleme": "2026-12-26T23:37:47+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,20 +41,44 @@
  ],
  "haberler": [
   {
+   "id": "H-fd50458b1a",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Boxing Day sales footfall down 11% year on year",
+   "yayin_zamani": "2026-12-26T21:08:04+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-e3422f2231",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "US crypto regulation: The year in review and what’s at stake in 2027",
+   "yayin_zamani": "2026-12-26T21:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-3fabaaaac2",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+   "yayin_zamani": "2026-12-26T20:30:00+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
+  },
+  {
+   "id": "H-14c547bd13",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "yayin_zamani": "2026-12-26T19:45:35+03:00",
+   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "id": "H-415e8e481d",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı",
    "yayin_zamani": "2026-12-26T16:57:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html"
-  },
-  {
-   "id": "H-fd50458b1a",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Boxing Day sales off to steady start, early data suggests",
-   "yayin_zamani": "2026-12-26T16:45:48+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-9359f8c719",
@@ -169,36 +193,12 @@
    "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
   },
   {
-   "id": "H-ed1b2807de",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Coinbase exploited for more than $80 million through deposit-processing bug",
-   "yayin_zamani": "2026-12-25T17:24:30+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
-  },
-  {
    "id": "H-6e48c1f1e4",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "China warns of global economic chaos over US chip law",
    "yayin_zamani": "2026-12-25T17:01:20+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-25T16:33:38+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-66a4ceedbe",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "yayin_zamani": "2026-12-25T11:19:46+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-44e665a4bc",
