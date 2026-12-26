@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-26T12:21:02+03:00",
+ "guncelleme": "2026-12-26T19:45:21+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,28 +41,76 @@
  ],
  "haberler": [
   {
-   "id": "H-d97cb777cf",
+   "id": "H-415e8e481d",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Kiraz, kayısı ve şeftalide yüzde 100'ü aşan artış üreticiyi mutlu etti",
-   "yayin_zamani": "2026-12-26T11:40:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/kiraz-kayisi-ve-seftalide-yuzde-100u-asan-artis-ureticiyi-mutlu-etti-967964.html"
+   "baslik": "Yasa dışı ödeme hizmeti sunan 18 internet sitesi devre dışı bırakıldı",
+   "yayin_zamani": "2026-12-26T16:57:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/yasa-disi-odeme-hizmeti-sunan-18-internet-sitesi-devre-disi-birakildi-967986.html"
   },
   {
-   "id": "H-424187f466",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Cumhuriyet tarihinin en kapsamlı tarım sayımı sonuçları açıklanacak",
-   "yayin_zamani": "2026-12-26T11:35:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/cumhuriyet-tarihinin-en-kapsamli-tarim-sayimi-sonuclari-aciklanacak-967963.html"
+   "id": "H-fd50458b1a",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Boxing Day sales off to steady start, early data suggests",
+   "yayin_zamani": "2026-12-26T16:45:48+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-aa748b64d6",
+   "id": "H-9359f8c719",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "AI models built to catch bitcoin criminals look far better on paper than they are",
+   "yayin_zamani": "2026-12-26T15:30:00+03:00",
+   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
+  },
+  {
+   "id": "H-db54ef1857",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+   "yayin_zamani": "2026-12-26T15:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-85e8fbf35c",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Kamulaştırılmadan ağaçlandırılan araziye eş değer taşınmaz verilecek",
-   "yayin_zamani": "2026-12-26T10:31:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/kamulastirilmadan-agaclandirilan-araziye-es-deger-tasinmaz-verilecek-967959.html"
+   "baslik": "Milli hızlı tren tüm testlerden geçti",
+   "yayin_zamani": "2026-12-26T13:27:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/milli-hizli-tren-tum-testlerden-gecti-967976.html"
+  },
+  {
+   "id": "H-e23e679e64",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Yiyecek içecek sektöründen 27 teşebbüse rekabet soruşturması",
+   "yayin_zamani": "2026-12-26T13:26:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/yiyecek-icecek-sektorunden-27-tesebbuse-rekabet-sorusturmasi-967975.html"
+  },
+  {
+   "id": "H-af3ebdc7f4",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "yayin_zamani": "2026-12-26T12:50:53+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-bf2c4841e0",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "İstanbul Havalimanı'nda yılda 110120 bin eşya unutuluyor",
+   "yayin_zamani": "2026-12-26T12:36:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html"
+  },
+  {
+   "id": "H-403f35471a",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "KVKK'ya yapılan başvuruların yüzde 95'i sonuçlandırıldı",
+   "yayin_zamani": "2026-12-26T12:26:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi-967970.html"
   },
   {
    "id": "H-f4f18dcf72",
@@ -71,22 +119,6 @@
    "baslik": "Are influencers changing the way we see car boot sales?",
    "yayin_zamani": "2026-12-26T10:11:56+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-201db3e470",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İçme suyu arıtma tesislerini işletecek personele sertifika verilecek",
-   "yayin_zamani": "2026-12-26T09:37:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/icme-suyu-aritma-tesislerini-isletecek-personele-sertifika-verilecek-967953.html"
-  },
-  {
-   "id": "H-46c233a5fe",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Terör örgütleriyle bağlantılı 9 kişi ve 11 kuruluşun mal varlığı donduruldu",
-   "yayin_zamani": "2026-12-26T09:36:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/teror-orgutleriyle-baglantili-9-kisi-ve-11-kurulusun-mal-varligi-donduruldu-967952.html"
   },
   {
    "id": "H-2edbf53892",
@@ -161,44 +193,12 @@
    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-eba74a5dee",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Coinbase confirms exploit on Christmas, says user funds safe",
-   "yayin_zamani": "2026-12-25T16:31:41+03:00",
-   "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-e1da5b242f",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "The SEC is breaking down the barriers between Wall Street and crypto",
-   "yayin_zamani": "2026-12-25T16:00:00+03:00",
-   "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
-  },
-  {
    "id": "H-66a4ceedbe",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "yayin_zamani": "2026-12-25T11:19:46+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-6e2c888745",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Christmas shows 'our fears can be met with hope beyond measure'",
-   "yayin_zamani": "2026-12-25T10:52:16+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-927b54d824",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Demand for cash jumps in Canada after cyber-attack warning",
-   "yayin_zamani": "2026-12-24T22:16:27+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-44e665a4bc",
