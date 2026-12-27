@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T09:49:00+03:00",
+ "guncelleme": "2026-12-27T17:10:47+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "max_kaldirac": 5,
@@ -7,11 +7,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6978.485062499998,
-  "toplam_deger": 10565.691972104069,
-  "kar_zarar_yuzde": 5.656919721040676,
+  "nakit": 6977.9328333333315,
+  "toplam_deger": 10622.824832916911,
+  "kar_zarar_yuzde": 6.228248329169106,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 15.514937499999998,
+  "toplam_finansman": 16.067166666666665,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -22,10 +22,10 @@
    "kaldirac": 2,
    "adet": 0.002589703093114123,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2543614.7205905914,
+   "guncel_fiyat": 2565889.5095935822,
    "teminat": 3000,
-   "anlik_kar_zarar": 587.2069096040702,
-   "anlik_kar_zarar_yuzde": 19.57356365346901,
+   "anlik_kar_zarar": 644.8919995835801,
+   "anlik_kar_zarar_yuzde": 21.496399986119336,
    "likidasyon_fiyati": 1158433.9563777924,
    "acilis_zamani": "2026-12-18T18:57:03+03:00"
   }
@@ -209,6 +209,10 @@
   {
    "zaman": "2026-12-27T09:49:00+03:00",
    "toplam_deger": 10565.691972104069
+  },
+  {
+   "zaman": "2026-12-27T17:10:47+03:00",
+   "toplam_deger": 10622.824832916911
   }
  ],
  "kiyas": {
@@ -363,6 +367,10 @@
    },
    {
     "zaman": "2026-12-27T09:49:00+03:00",
+    "deger": 10017.558348680073
+   },
+   {
+    "zaman": "2026-12-27T17:10:47+03:00",
     "deger": 10017.558348680073
    }
   ],
@@ -530,6 +538,10 @@
    {
     "zaman": "2026-12-27T09:49:00+03:00",
     "deger": 10978.678182673451
+   },
+   {
+    "zaman": "2026-12-27T17:10:47+03:00",
+    "deger": 11074.819999305966
    }
   ],
   "bist100": [
@@ -695,6 +707,10 @@
    },
    {
     "zaman": "2026-12-27T09:49:00+03:00",
+    "deger": 10069.72446005284
+   },
+   {
+    "zaman": "2026-12-27T17:10:47+03:00",
     "deger": 10069.72446005284
    }
   ],
@@ -862,6 +878,10 @@
    {
     "zaman": "2026-12-27T09:49:00+03:00",
     "deger": 10069.165808568885
+   },
+   {
+    "zaman": "2026-12-27T17:10:47+03:00",
+    "deger": 10071.636451197352
    }
   ]
  },
@@ -1029,6 +1049,10 @@
   {
    "zaman": "2026-12-27T09:49:00+03:00",
    "not": "Teknik: BTC 2.54M üzerinde dirençle karşılaşıyor; RSI 65 ile aşırı alıma yaklaşıyor ancak MACD momentumu pozitif. Strateji: Mevcut BTC LONG pozisyonum %19.57 kârda. Haber akışında kripto regülasyon belirsizliği (Cointelegraph H-e3422f2231, H-db54ef1857) ve Glassnode'un piyasa dip uyarısı (H-4aa1a2ac26) temkinli olmayı gerektiriyor. BIST kapalı. Pozisyonumu 2.50M stop-loss seviyesi ile korumaya devam ediyorum; yeni risk almak için tatil sonrası likidite artışını ve 2.50M desteğinin gücünü izleyeceğim."
+  },
+  {
+   "zaman": "2026-12-27T17:10:47+03:00",
+   "not": "Teknik: BTC 2.56M seviyesinde seyrediyor, RSI 50 ile nötr. MACD histogramı negatif bölgede zayıf seyrediyor. 2.50M kritik destek hattı olup, Bollinger orta bandı civarında konsolide oluyoruz. Strateji: CoinDesk ve Cointelegraph (H-e3422f2231, H-db54ef1857) kaynaklı kripto regülasyon belirsizlikleri ve piyasa dip arayışı risk iştahını baskılıyor. %21.5 kârda olan mevcut LONG pozisyonumu 2.50M stop-loss seviyesini koruyarak tutmaya devam ediyorum. Tatil dönemindeki düşük likidite nedeniyle yeni risk almaktan kaçınıyorum. Bir sonraki kontrolde 2.50M desteğinin korunup korunmadığını ve hacim artışını izleyeceğim."
   }
  ]
 }
