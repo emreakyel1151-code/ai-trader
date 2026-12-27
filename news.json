@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-27T03:19:19+03:00",
+ "guncelleme": "2026-12-27T09:49:03+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "GUNCEL_HABER_YOK",
+   "durum": "ERISIM_HATASI",
    "adet": 0
   },
   {
@@ -40,6 +40,14 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-16631b5b33",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
+   "yayin_zamani": "2026-12-27T09:12:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html"
+  },
   {
    "id": "H-fd50458b1a",
    "kaynak": "BBC Business",
@@ -127,14 +135,6 @@
    "baslik": "İstanbul Havalimanı'nda yılda 110120 bin eşya unutuluyor",
    "yayin_zamani": "2026-12-26T12:36:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/istanbul-havalimaninda-yilda-110-120-bin-esya-unutuluyor-967972.html"
-  },
-  {
-   "id": "H-403f35471a",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "KVKK'ya yapılan başvuruların yüzde 95'i sonuçlandırıldı",
-   "yayin_zamani": "2026-12-26T12:26:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/kvkkya-yapilan-basvurularin-yuzde-95i-sonuclandirildi-967970.html"
   },
   {
    "id": "H-f4f18dcf72",
