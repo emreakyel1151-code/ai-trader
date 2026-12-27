@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T17:10:51+03:00",
+ "guncelleme": "2026-12-27T22:23:14+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -44,9 +44,33 @@
    "id": "H-100d83b27d",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
-   "baslik": "Rail passengers urged not to travel as 'extremely busy' services expected",
-   "yayin_zamani": "2026-12-27T17:00:47+03:00",
+   "baslik": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "yayin_zamani": "2026-12-27T22:16:26+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-a53815b6a6",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "The $10B question: Where is crypto safe after 2026?",
+   "yayin_zamani": "2026-12-27T21:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-076f3f9c61",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türkşeker 259 sürekli işçi alacak",
+   "yayin_zamani": "2026-12-27T19:34:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html"
+  },
+  {
+   "id": "H-d57ee52324",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Historic Paris BHV department store closes after 170 years",
+   "yayin_zamani": "2026-12-27T19:09:39+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-545fb9e68f",
@@ -97,6 +121,14 @@
    "url": "https://www.trthaber.com/haber/ekonomi/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti-968025.html"
   },
   {
+   "id": "H-5d0251d6d6",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Record rush to court before no-fault evictions ended",
+   "yayin_zamani": "2026-12-27T11:03:38+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "id": "H-d7b207f798",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -113,22 +145,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-16631b5b33",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Elektrikte serbest tüketici limiti 300 kilovatsaat olacak",
-   "yayin_zamani": "2026-12-27T09:12:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/elektrikte-serbest-tuketici-limiti-300-kilovatsaat-olacak-968013.html"
-  },
-  {
-   "id": "H-fd50458b1a",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Boxing Day sales footfall down 11% year on year",
-   "yayin_zamani": "2026-12-26T21:08:04+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-e3422f2231",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
@@ -143,14 +159,6 @@
    "baslik": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
    "yayin_zamani": "2026-12-26T20:30:00+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-  },
-  {
-   "id": "H-14c547bd13",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Watch: Are Boxing Day sales as popular as they used to be?",
-   "yayin_zamani": "2026-12-26T19:45:35+03:00",
-   "url": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-9359f8c719",
@@ -175,14 +183,6 @@
    "baslik": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
    "yayin_zamani": "2026-12-26T05:00:00+03:00",
    "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
-  },
-  {
-   "id": "H-d08ddaf0df",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-   "yayin_zamani": "2026-12-26T00:50:46+03:00",
-   "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-33db26e2fa",
