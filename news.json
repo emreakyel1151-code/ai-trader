@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T10:40:10+03:00",
+ "guncelleme": "2026-12-28T22:41:37+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,124 @@
  ],
  "haberler": [
   {
-   "id": "H-c93a67a4c7",
+   "id": "H-9d776b758a",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+   "yayin_zamani": "2026-12-28T22:17:10+03:00",
+   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-0b5076c66d",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+   "yayin_zamani": "2026-12-28T19:43:29+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-ad9fc5d50f",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
-   "yayin_zamani": "2026-12-28T10:12:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html"
+   "baslik": "Altın fiyatlarında son durum",
+   "yayin_zamani": "2026-12-28T17:30:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html"
+  },
+  {
+   "id": "H-e1487bcc92",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
+   "yayin_zamani": "2026-12-28T17:17:03+03:00",
+   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-fd581ea6cc",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
+   "yayin_zamani": "2026-12-28T16:55:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html"
+  },
+  {
+   "id": "H-eb136a7e94",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Vietnam grants first crypto exchange license to SCEX",
+   "yayin_zamani": "2026-12-28T16:48:41+03:00",
+   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-28T16:30:05+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-8834c0be89",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "THY'den avantajlı bilet kampanyası",
+   "yayin_zamani": "2026-12-28T15:35:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/thyden-avantajli-bilet-kampanyasi-968148.html"
+  },
+  {
+   "id": "H-e898b3bd92",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Işıkhan duyurdu: İŞKUR programlarındaki günlük ödeme yüzde 30 arttı",
+   "yayin_zamani": "2026-12-28T14:34:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-duyurdu-iskur-programlarindaki-gunluk-odeme-yuzde-30-artti-968144.html"
+  },
+  {
+   "id": "H-77ffdf86bf",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Lido moves $400 million in ether after contractor breach cuts staking returns",
+   "yayin_zamani": "2026-12-28T13:20:49+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+  },
+  {
+   "id": "H-685e3d160f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "yayin_zamani": "2026-12-28T12:25:52+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-8a4adacd33",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Su ürünlerinde rekor kıran Türkiye balık yemi ihracatında da güçleniyor",
+   "yayin_zamani": "2026-12-28T12:14:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/su-urunlerinde-rekor-kiran-turkiye-balik-yemi-ihracatinda-da-gucleniyor-968123.html"
+  },
+  {
+   "id": "H-2bb23fc0b6",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Defunct exchange Mt. Gox moves $1.6 billion in bitcoin, ending six-months of inactivity",
+   "yayin_zamani": "2026-12-28T11:35:30+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/mt-gox-wallets-move-usd1-6-billion-in-btc-ending-six-months-of-inactivity"
+  },
+  {
+   "id": "H-6263e927d1",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "yayin_zamani": "2026-12-28T11:29:23+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-7fc5f56554",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "U.S. launches military strike on Cuba. Bitcoin and gold drop",
+   "yayin_zamani": "2026-12-28T10:54:30+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/u-s-attacks-cuba-bitcoin-and-gold-drop"
   },
   {
    "id": "H-9180f81948",
@@ -57,68 +169,12 @@
    "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
   },
   {
-   "id": "H-6263e927d1",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "yayin_zamani": "2026-12-28T10:07:03+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-47c64bdeb4",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın haftaya nasıl başladı? İşte fiyatlar...",
-   "yayin_zamani": "2026-12-28T09:41:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-28T09:00:00+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-3f244b4477",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
-   "yayin_zamani": "2026-12-28T08:40:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html"
-  },
-  {
    "id": "H-751e13fead",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
    "yayin_zamani": "2026-12-28T08:31:28+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
-  },
-  {
-   "id": "H-84a6696dfb",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-   "yayin_zamani": "2026-12-28T08:08:50+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
-  },
-  {
-   "id": "H-a3f6f584a3",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
-   "yayin_zamani": "2026-12-28T07:50:19+03:00",
-   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-053272d475",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-   "yayin_zamani": "2026-12-28T07:04:25+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
   },
   {
    "id": "H-c324f48083",
@@ -129,38 +185,6 @@
    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-e3381c76eb",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
-   "yayin_zamani": "2026-12-28T06:28:24+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-0d48a64aea",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
-   "yayin_zamani": "2026-12-28T04:41:23+03:00",
-   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-685e3d160f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "You don't need a receipt - your rights to return Christmas presents",
-   "yayin_zamani": "2026-12-28T03:45:30+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-a240c953bd",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "How to talk to journalists: State of Crypto",
-   "yayin_zamani": "2026-12-27T22:30:00+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
-  },
-  {
    "id": "H-100d83b27d",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -169,36 +193,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-a53815b6a6",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "The $10B question: Where is crypto safe after 2026?",
-   "yayin_zamani": "2026-12-27T21:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-076f3f9c61",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türkşeker 259 sürekli işçi alacak",
-   "yayin_zamani": "2026-12-27T19:34:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turkseker-259-surekli-isci-alacak-968051.html"
-  },
-  {
    "id": "H-d57ee52324",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Historic Paris BHV department store closes after 170 years",
    "yayin_zamani": "2026-12-27T19:09:39+03:00",
    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-55063097e8",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanacak",
-   "yayin_zamani": "2026-12-27T14:12:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html"
   }
  ]
 }
