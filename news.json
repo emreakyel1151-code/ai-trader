@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-27T22:23:14+03:00",
+ "guncelleme": "2026-12-28T03:31:12+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -40,6 +40,22 @@
   }
  ],
  "haberler": [
+  {
+   "id": "H-6263e927d1",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "yayin_zamani": "2026-12-28T01:57:46+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-a240c953bd",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "How to talk to journalists: State of Crypto",
+   "yayin_zamani": "2026-12-27T22:30:00+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto"
+  },
   {
    "id": "H-100d83b27d",
    "kaynak": "BBC Business",
@@ -137,14 +153,6 @@
    "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-7adcd307a3",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "The parkour coach helping children find their courage",
-   "yayin_zamani": "2026-12-27T10:20:53+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss"
-  },
-  {
    "id": "H-e3422f2231",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
@@ -191,14 +199,6 @@
    "baslik": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
    "yayin_zamani": "2026-12-25T20:00:00+03:00",
    "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
-  },
-  {
-   "id": "H-dd265b9549",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "It’s time to update the store-of-value definition in the age of AI and hacking",
-   "yayin_zamani": "2026-12-25T18:00:00+03:00",
-   "url": "https://www.coindesk.com/opinion/2026/12/25/it-s-time-to-update-the-store-of-value-definition-in-the-age-of-ai-and-hacking"
   }
  ]
 }
