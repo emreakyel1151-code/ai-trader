@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T03:31:12+03:00",
+ "guncelleme": "2026-12-28T10:40:10+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,116 @@
  ],
  "haberler": [
   {
+   "id": "H-c93a67a4c7",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Ekonomi Koordinasyon Kurulu toplandı",
+   "yayin_zamani": "2026-12-28T10:12:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-toplandi-968091.html"
+  },
+  {
+   "id": "H-9180f81948",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
+   "yayin_zamani": "2026-12-28T10:07:51+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
+  },
+  {
    "id": "H-6263e927d1",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "yayin_zamani": "2026-12-28T01:57:46+03:00",
+   "yayin_zamani": "2026-12-28T10:07:03+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-47c64bdeb4",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Altın haftaya nasıl başladı? İşte fiyatlar...",
+   "yayin_zamani": "2026-12-28T09:41:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/altin-haftaya-nasil-basladi-iste-fiyatlar-968087.html"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-28T09:00:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-3f244b4477",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Ticaret Bakanlığından AVMlere ibadet genelgesi",
+   "yayin_zamani": "2026-12-28T08:40:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/ticaret-bakanligindan-avmlere-ibadet-genelgesi-968079.html"
+  },
+  {
+   "id": "H-751e13fead",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
+   "yayin_zamani": "2026-12-28T08:31:28+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
+  },
+  {
+   "id": "H-84a6696dfb",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
+   "yayin_zamani": "2026-12-28T08:08:50+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch"
+  },
+  {
+   "id": "H-a3f6f584a3",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+   "yayin_zamani": "2026-12-28T07:50:19+03:00",
+   "url": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-053272d475",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+   "yayin_zamani": "2026-12-28T07:04:25+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs"
+  },
+  {
+   "id": "H-c324f48083",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "yayin_zamani": "2026-12-28T06:37:58+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-e3381c76eb",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+   "yayin_zamani": "2026-12-28T06:28:24+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-0d48a64aea",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+   "yayin_zamani": "2026-12-28T04:41:23+03:00",
+   "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-685e3d160f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "You don't need a receipt - your rights to return Christmas presents",
+   "yayin_zamani": "2026-12-28T03:45:30+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-a240c953bd",
@@ -89,116 +193,12 @@
    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-545fb9e68f",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "The West is building walls. Build your plan B first",
-   "yayin_zamani": "2026-12-27T17:00:00+03:00",
-   "url": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-3a14043040",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-   "yayin_zamani": "2026-12-27T15:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-55063097e8",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Ekonomi Koordinasyon Kurulu yarın toplanacak",
    "yayin_zamani": "2026-12-27T14:12:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/ekonomi-koordinasyon-kurulu-yarin-toplanacak-968037.html"
-  },
-  {
-   "id": "H-1babf29126",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türkiye altın üretiminde yeni yılda 40 tona yaklaşabilir",
-   "yayin_zamani": "2026-12-27T11:55:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turkiye-altin-uretiminde-yeni-yilda-40-tona-yaklasabilir-968028.html"
-  },
-  {
-   "id": "H-ea0652e2cf",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Apartman ve sitelerde fazla aidatın 2027'den düşülmesi önerisi",
-   "yayin_zamani": "2026-12-27T11:36:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/apartman-ve-sitelerde-fazla-aidatin-2027den-dusulmesi-onerisi-968027.html"
-  },
-  {
-   "id": "H-ecfb228301",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türkiye tarımı 2026'da üretim ve rekor ihracatla öne çıktı",
-   "yayin_zamani": "2026-12-27T11:27:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turkiye-tarimi-2026da-uretim-ve-rekor-ihracatla-one-cikti-968025.html"
-  },
-  {
-   "id": "H-5d0251d6d6",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Record rush to court before no-fault evictions ended",
-   "yayin_zamani": "2026-12-27T11:03:38+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-d7b207f798",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "The woman who went from bankruptcy to helping others with money woes",
-   "yayin_zamani": "2026-12-27T10:22:19+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-e3422f2231",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "US crypto regulation: The year in review and what’s at stake in 2027",
-   "yayin_zamani": "2026-12-26T21:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-3fabaaaac2",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
-   "yayin_zamani": "2026-12-26T20:30:00+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds"
-  },
-  {
-   "id": "H-9359f8c719",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "AI models built to catch bitcoin criminals look far better on paper than they are",
-   "yayin_zamani": "2026-12-26T15:30:00+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are"
-  },
-  {
-   "id": "H-db54ef1857",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "EU’s MiCA crypto register shows cracks 2 years after rollout",
-   "yayin_zamani": "2026-12-26T15:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-2edbf53892",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life.",
-   "yayin_zamani": "2026-12-26T05:00:00+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/26/japan-s-biggest-power-company-sold-its-bitcoin-miner-business-an-onsen-may-give-it-a-second-life"
-  },
-  {
-   "id": "H-33db26e2fa",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-   "yayin_zamani": "2026-12-25T20:00:00+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company"
   }
  ]
 }
