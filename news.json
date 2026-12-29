@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-28T22:41:37+03:00",
+ "guncelleme": "2026-12-29T06:26:20+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,20 +41,52 @@
  ],
  "haberler": [
   {
-   "id": "H-9d776b758a",
+   "id": "H-3eeca0e78b",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-   "yayin_zamani": "2026-12-28T22:17:10+03:00",
-   "url": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+   "yayin_zamani": "2026-12-29T03:20:45+03:00",
+   "url": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
-   "id": "H-0b5076c66d",
+   "id": "H-552e43ae5e",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-   "yayin_zamani": "2026-12-28T19:43:29+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-29T00:59:07+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-c5b7b417ee",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+   "yayin_zamani": "2026-12-29T00:14:45+03:00",
+   "url": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-aad5197348",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+   "yayin_zamani": "2026-12-28T23:56:12+03:00",
+   "url": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-62286eba10",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+   "yayin_zamani": "2026-12-28T23:34:24+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal"
+  },
+  {
+   "id": "H-fcb1aa288c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+   "yayin_zamani": "2026-12-28T22:40:06+03:00",
+   "url": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-ad9fc5d50f",
@@ -65,36 +97,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/altin-fiyatlarinda-son-durum-968158.html"
   },
   {
-   "id": "H-e1487bcc92",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-   "yayin_zamani": "2026-12-28T17:17:03+03:00",
-   "url": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-fd581ea6cc",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
    "baslik": "Bakan Kacır: Kadın girişimcilere 23,5 milyar lira destek sunduk",
    "yayin_zamani": "2026-12-28T16:55:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-kadin-girisimcilere-235-milyar-lira-destek-sunduk-968156.html"
-  },
-  {
-   "id": "H-eb136a7e94",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Vietnam grants first crypto exchange license to SCEX",
-   "yayin_zamani": "2026-12-28T16:48:41+03:00",
-   "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-28T16:30:05+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-8834c0be89",
@@ -167,14 +175,6 @@
    "baslik": "Trump names America's most dangerous enemy, and it's the same one early bitcoiners fought",
    "yayin_zamani": "2026-12-28T10:07:51+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought"
-  },
-  {
-   "id": "H-751e13fead",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "It's almost 2027, and XRP bulls still haven't solved the 2017 problem",
-   "yayin_zamani": "2026-12-28T08:31:28+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem"
   },
   {
    "id": "H-c324f48083",
