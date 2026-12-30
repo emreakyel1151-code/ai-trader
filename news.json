@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T00:41:44+03:00",
+ "guncelleme": "2026-12-30T06:13:49+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,60 @@
  ],
  "haberler": [
   {
-   "id": "H-e4b4391959",
+   "id": "H-ca8471ef90",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
+   "yayin_zamani": "2026-12-30T06:05:57+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-d8a284fae9",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-   "yayin_zamani": "2026-12-30T00:25:13+03:00",
-   "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+   "yayin_zamani": "2026-12-30T04:54:18+03:00",
+   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-8d33de1e93",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "India's biggest corporate feuds that went public in 2026",
+   "yayin_zamani": "2026-12-30T04:40:10+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-3eb00b272d",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "21Shares to shutter 9 US crypto ETFs in January",
+   "yayin_zamani": "2026-12-30T02:02:40+03:00",
+   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-30T01:19:46+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-d974e06282",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+   "yayin_zamani": "2026-12-30T01:12:43+03:00",
+   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-78d353ed44",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Polygon’s $1T stablecoin year follows shift toward payments",
+   "yayin_zamani": "2026-12-30T01:09:54+03:00",
+   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-4852155db4",
@@ -73,44 +121,12 @@
    "url": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html"
   },
   {
-   "id": "H-4bcce2527c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Ethereum to pause attester slashing amid AI security concerns",
-   "yayin_zamani": "2026-12-29T23:35:54+03:00",
-   "url": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-3cdbe458e2",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
    "yayin_zamani": "2026-12-29T22:11:41+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
-  },
-  {
-   "id": "H-8a9da72267",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Argentina rules out crypto payments for citizenship amid economic recession",
-   "yayin_zamani": "2026-12-29T22:07:10+03:00",
-   "url": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-7b654032c1",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
-   "yayin_zamani": "2026-12-29T20:41:49+03:00",
-   "url": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-603ea608a0",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin faces $45K downside risk as US Treasury yields climb",
-   "yayin_zamani": "2026-12-29T19:52:31+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-696ad47df4",
@@ -183,22 +199,6 @@
    "baslik": "Cost of living increases debt concerns",
    "yayin_zamani": "2026-12-29T09:28:44+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-685e3d160f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "yayin_zamani": "2026-12-28T12:25:52+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-6263e927d1",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "yayin_zamani": "2026-12-28T11:29:23+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
