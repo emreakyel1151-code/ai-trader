@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-30T06:13:49+03:00",
+ "guncelleme": "2026-12-30T15:30:44+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,20 +41,140 @@
  ],
  "haberler": [
   {
+   "id": "H-c79f04c1d6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
+   "yayin_zamani": "2026-12-30T15:08:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html"
+  },
+  {
+   "id": "H-c51a07bc66",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+   "yayin_zamani": "2026-12-30T14:55:26+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms"
+  },
+  {
+   "id": "H-6da0dcb72d",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+   "yayin_zamani": "2026-12-30T14:44:23+03:00",
+   "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-8e51030e28",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türkiye'nin OSB sayısı 376'ya ulaştı",
+   "yayin_zamani": "2026-12-30T14:12:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turkiyenin-osb-sayisi-376ya-ulasti-968458.html"
+  },
+  {
+   "id": "H-8fe4d8d687",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Atık yağları boş araziye döken işletmeye 10,4 milyon lira ceza",
+   "yayin_zamani": "2026-12-30T14:04:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/atik-yaglari-bos-araziye-doken-isletmeye-104-milyon-lira-ceza-968455.html"
+  },
+  {
+   "id": "H-c76ccf8b76",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Three ways crypto could deepen its ties with Wall Street in 2027",
+   "yayin_zamani": "2026-12-30T14:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
    "id": "H-ca8471ef90",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-   "yayin_zamani": "2026-12-30T06:05:57+03:00",
+   "yayin_zamani": "2026-12-30T13:47:35+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-d8a284fae9",
+   "id": "H-bd3e4883d6",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Nail Olpak: Öncelikli hedefimiz Made in EU düzenlemesi kapsamına alınmak",
+   "yayin_zamani": "2026-12-30T13:45:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/nail-olpak-oncelikli-hedefimiz-made-in-eu-duzenlemesi-kapsamina-alinmak-968453.html"
+  },
+  {
+   "id": "H-3ee505decc",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türk mühendisler Akkuyu NGS'nin Ana Kontrol Odası'nda",
+   "yayin_zamani": "2026-12-30T13:40:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turk-muhendisler-akkuyu-ngsnin-ana-kontrol-odasinda-968451.html"
+  },
+  {
+   "id": "H-524dda27aa",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-   "yayin_zamani": "2026-12-30T04:54:18+03:00",
-   "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+   "baslik": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+   "yayin_zamani": "2026-12-30T13:25:56+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-72a44b2dfc",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+   "yayin_zamani": "2026-12-30T13:15:47+03:00",
+   "url": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent"
+  },
+  {
+   "id": "H-69d79046e3",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+   "yayin_zamani": "2026-12-30T13:14:59+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks"
+  },
+  {
+   "id": "H-dd3c07dcb4",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bittensor stops producing blocks amid suspected crypto exploit",
+   "yayin_zamani": "2026-12-30T13:01:06+03:00",
+   "url": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-d7c8f50190",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+   "yayin_zamani": "2026-12-30T12:18:02+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps"
+  },
+  {
+   "id": "H-7ebb61dce4",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "What EU crypto users need to know about the Jan. 1 tax deadline",
+   "yayin_zamani": "2026-12-30T11:09:35+03:00",
+   "url": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-988e54263f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Young people have 'important part' in politics",
+   "yayin_zamani": "2026-12-30T09:38:21+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-770377c51b",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
+   "yayin_zamani": "2026-12-30T09:01:00+03:00",
+   "url": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation"
   },
   {
    "id": "H-8d33de1e93",
@@ -65,68 +185,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-3eb00b272d",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "21Shares to shutter 9 US crypto ETFs in January",
-   "yayin_zamani": "2026-12-30T02:02:40+03:00",
-   "url": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-30T01:19:46+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-d974e06282",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-   "yayin_zamani": "2026-12-30T01:12:43+03:00",
-   "url": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-78d353ed44",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Polygon’s $1T stablecoin year follows shift toward payments",
-   "yayin_zamani": "2026-12-30T01:09:54+03:00",
-   "url": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-4852155db4",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Sağlık Bakanlığı'na 29 bin 51 personel alınacak",
-   "yayin_zamani": "2026-12-30T00:13:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/saglik-bakanligina-29-bin-51-personel-alinacak-968347.html"
-  },
-  {
-   "id": "H-f2d847784a",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "SPK: Tasfiye sürecindeki 131 fondan 97'sinin tasfiyesi tamamlandı",
-   "yayin_zamani": "2026-12-30T00:08:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/spk-tasfiye-surecindeki-131-fondan-97sinin-tasfiyesi-tamamlandi-968346.html"
-  },
-  {
-   "id": "H-e501a820b3",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bazı raylı sistem hatları 1 Ocak'ta ücretsiz olacak",
-   "yayin_zamani": "2026-12-30T00:05:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bazi-rayli-sistem-hatlari-1-ocakta-ucretsiz-olacak-968345.html"
-  },
-  {
-   "id": "H-3cdbe458e2",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-   "yayin_zamani": "2026-12-29T22:11:41+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial"
+   "id": "H-c695a92080",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "The end of the world? Why some experts are worried - and others aren't",
+   "yayin_zamani": "2026-12-30T04:03:49+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-696ad47df4",
@@ -135,70 +199,6 @@
    "baslik": "Discount retailer Poundstretcher on brink of administration",
    "yayin_zamani": "2026-12-29T19:18:28+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-6e947fa7ba",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Zcash unveils 'Hinoki' upgrade to further protect private payments from quantum computers",
-   "yayin_zamani": "2026-12-29T18:36:05+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers"
-  },
-  {
-   "id": "H-8b5c7aab6b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "yayin_zamani": "2026-12-29T18:24:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968321.html"
-  },
-  {
-   "id": "H-0bd6a984ad",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altının kilogram fiyatı 6 milyon 12 bin liraya düştü",
-   "yayin_zamani": "2026-12-29T16:29:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html"
-  },
-  {
-   "id": "H-a71f66c2dc",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-   "yayin_zamani": "2026-12-29T15:58:52+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve"
-  },
-  {
-   "id": "H-57e738c74c",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "USDT's share of the crypto market hits a record streak and that's a bad sign for bitcoin",
-   "yayin_zamani": "2026-12-29T14:15:28+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin"
-  },
-  {
-   "id": "H-8d766cd474",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Man who sofa surfed for two years calls for housing action",
-   "yayin_zamani": "2026-12-29T10:10:17+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-3350994548",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-   "yayin_zamani": "2026-12-29T10:05:23+03:00",
-   "url": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins"
-  },
-  {
-   "id": "H-1264cc3b9b",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Cost of living increases debt concerns",
-   "yayin_zamani": "2026-12-29T09:28:44+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
