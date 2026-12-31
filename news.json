@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-31T21:22:24+03:00",
+ "guncelleme": "2027-01-01T02:58:27+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,6 +41,46 @@
  ],
  "haberler": [
   {
+   "id": "H-eeea1c2012",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
+   "yayin_zamani": "2026-12-31T23:50:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html"
+  },
+  {
+   "id": "H-5d71560b63",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
+   "yayin_zamani": "2026-12-31T23:48:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html"
+  },
+  {
+   "id": "H-4488b0bac3",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "BDDK, Kapital Faktoringin faaliyet iznini iptal etti",
+   "yayin_zamani": "2026-12-31T23:47:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bddk-kapital-faktoringin-faaliyet-iznini-iptal-etti-968698.html"
+  },
+  {
+   "id": "H-1b0621b22c",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Yollara çıkan Togg sayısı 150 bini aştı",
+   "yayin_zamani": "2026-12-31T23:38:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/yollara-cikan-togg-sayisi-150-bini-asti-968696.html"
+  },
+  {
+   "id": "H-a2c26487db",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Halka arzda yeni dönem",
+   "yayin_zamani": "2026-12-31T21:28:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/halka-arzda-yeni-donem-968685.html"
+  },
+  {
    "id": "H-4639b5ead6",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
@@ -63,46 +103,6 @@
    "baslik": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
    "yayin_zamani": "2026-12-31T19:59:29+03:00",
    "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-2c0994df8d",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kalktı",
-   "yayin_zamani": "2026-12-31T19:53:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kalkti-968677.html"
-  },
-  {
-   "id": "H-34465193a2",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
-   "yayin_zamani": "2026-12-31T19:50:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html"
-  },
-  {
-   "id": "H-cfc0713440",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Işıkhan: İstihdamı güçlendirmek için kapsamlı çalışmalar yürüttük",
-   "yayin_zamani": "2026-12-31T19:47:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-istihdami-guclendirmek-icin-kapsamli-calismalar-yuruttuk-968675.html"
-  },
-  {
-   "id": "H-dc82d960b2",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Misafirhaneden kreşe kamu sosyal tesislerinin 2027 yılı ücretleri belirlendi",
-   "yayin_zamani": "2026-12-31T19:43:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/misafirhaneden-krese-kamu-sosyal-tesislerinin-2027-yili-ucretleri-belirlendi-968674.html"
-  },
-  {
-   "id": "H-c899756479",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Genel KDV uygulamalarında düzenleme",
-   "yayin_zamani": "2026-12-31T19:42:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/genel-kdv-uygulamalarinda-duzenleme-968673.html"
   },
   {
    "id": "H-16ea6d26c2",
