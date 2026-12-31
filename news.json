@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-31T04:29:43+03:00",
+ "guncelleme": "2026-12-31T13:05:26+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "GUNCEL_HABER_YOK",
+   "durum": "ERISIM_HATASI",
    "adet": 0
   },
   {
@@ -41,6 +41,126 @@
  ],
  "haberler": [
   {
+   "id": "H-b2b321e149",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Household energy bills forecast to fall in spring - but by just 1%",
+   "yayin_zamani": "2026-12-31T12:21:59+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-5dee4769b0",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
+   "yayin_zamani": "2026-12-31T11:59:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html"
+  },
+  {
+   "id": "H-052ca0e6e4",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+   "yayin_zamani": "2026-12-31T11:38:29+03:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-4e639be27f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Bet365 boss gets £276m payout but profits fall",
+   "yayin_zamani": "2026-12-31T11:11:04+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-4afca931c0",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
+   "yayin_zamani": "2026-12-31T11:02:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi-968581.html"
+  },
+  {
+   "id": "H-b962da5405",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
+   "yayin_zamani": "2026-12-31T10:48:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html"
+  },
+  {
+   "id": "H-58e04d62c4",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
+   "yayin_zamani": "2026-12-31T10:29:15+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
+  },
+  {
+   "id": "H-19ee657f0d",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor",
+   "yayin_zamani": "2026-12-31T10:28:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html"
+  },
+  {
+   "id": "H-d67f178c42",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Trump signs legislation to ban Chinese cars from US market",
+   "yayin_zamani": "2026-12-31T10:20:23+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-ba4bdc5fab",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
+   "yayin_zamani": "2026-12-31T10:09:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-31T09:00:00+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-7c8af7ab5a",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+   "yayin_zamani": "2026-12-31T08:09:07+03:00",
+   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-f1e53edfb6",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+   "yayin_zamani": "2026-12-31T07:39:51+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
+  },
+  {
+   "id": "H-ac4ad38835",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+   "yayin_zamani": "2026-12-31T05:14:05+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-2439b1307e",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+   "yayin_zamani": "2026-12-31T04:52:39+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "id": "H-0579597d38",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
@@ -52,33 +172,9 @@
    "id": "H-cf9309e27d",
    "kaynak": "Cointelegraph",
    "kategori": "Kripto",
-   "baslik": "US agencies name cryptographic algorithms at risk from AI advances",
+   "baslik": "NSA names cryptographic algorithms at risk from AI advances",
    "yayin_zamani": "2026-12-31T02:26:58+03:00",
    "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-31T01:19:54+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-8ab94867c3",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Trump signs law banning war, death bets on US prediction markets: Report",
-   "yayin_zamani": "2026-12-31T01:11:27+03:00",
-   "url": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-cc49df90e4",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Fed officials float larger rate hikes as inflation progress stalls",
-   "yayin_zamani": "2026-12-31T00:46:13+03:00",
-   "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-a5988209ca",
@@ -87,14 +183,6 @@
    "baslik": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
    "yayin_zamani": "2026-12-31T00:43:03+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-  },
-  {
-   "id": "H-c9fbf2f2f8",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
-   "yayin_zamani": "2026-12-30T23:04:25+03:00",
-   "url": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-50fb61acb8",
@@ -113,100 +201,12 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
   },
   {
-   "id": "H-f72d64754b",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "BDDK'dan bankacılık işlemlerinde parasal sınır artışı",
-   "yayin_zamani": "2026-12-30T21:11:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bddkdan-bankacilik-islemlerinde-parasal-sinir-artisi-968504.html"
-  },
-  {
    "id": "H-4898dfbeb5",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "New York says new stablecoin regime meets GENIUS Act standards",
    "yayin_zamani": "2026-12-30T19:47:55+03:00",
    "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
-  },
-  {
-   "id": "H-b8a6f79d53",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "yayin_zamani": "2026-12-30T19:27:31+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-22fd0c9c00",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "yayin_zamani": "2026-12-30T18:32:19+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-710569da48",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Borsa günü yükselişle tamamladı",
-   "yayin_zamani": "2026-12-30T18:24:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/borsa-gunu-yukselisle-tamamladi-968493.html"
-  },
-  {
-   "id": "H-80f8922822",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-   "yayin_zamani": "2026-12-30T18:11:40+03:00",
-   "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds"
-  },
-  {
-   "id": "H-ba10dc3367",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Crypto Long & Short: 10 crypto predictions for 2027 and a report card for 2026",
-   "yayin_zamani": "2026-12-30T18:00:53+03:00",
-   "url": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026"
-  },
-  {
-   "id": "H-6494c32028",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Altın günü düşüşle kapattı",
-   "yayin_zamani": "2026-12-30T16:39:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-dususle-kapatti-968483.html"
-  },
-  {
-   "id": "H-68a0a36041",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Kurum: İLBANK ile 28,2 milyar lira yatırım gerçekleştirdik",
-   "yayin_zamani": "2026-12-30T16:28:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kurum-ilbank-ile-282-milyar-lira-yatirim-gerceklestirdik-968481.html"
-  },
-  {
-   "id": "H-c79f04c1d6",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Gelir ve kurum geçici vergisinde eBeyan dönemi başlıyor",
-   "yayin_zamani": "2026-12-30T15:08:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/gelir-ve-kurum-gecici-vergisinde-e-beyan-donemi-basliyor-968469.html"
-  },
-  {
-   "id": "H-ca8471ef90",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Google says cutting-edge AI code stolen in Christmas hack",
-   "yayin_zamani": "2026-12-30T13:47:35+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-988e54263f",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Young people have 'important part' in politics",
-   "yayin_zamani": "2026-12-30T09:38:21+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss"
   }
  ]
 }
