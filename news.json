@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-31T13:05:26+03:00",
+ "guncelleme": "2026-12-31T21:22:24+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
   {
    "kaynak": "TCMB",
-   "durum": "ERISIM_HATASI",
+   "durum": "GUNCEL_HABER_YOK",
    "adet": 0
   },
   {
@@ -41,28 +41,132 @@
  ],
  "haberler": [
   {
+   "id": "H-4639b5ead6",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+   "yayin_zamani": "2026-12-31T21:00:00+03:00",
+   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-8f32010c6c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+   "yayin_zamani": "2026-12-31T20:32:01+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-5c6cb7786b",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+   "yayin_zamani": "2026-12-31T19:59:29+03:00",
+   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-2c0994df8d",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Asgari tamamlayıcı kurumlar vergisinde tasdik zorunluluğu kalktı",
+   "yayin_zamani": "2026-12-31T19:53:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/asgari-tamamlayici-kurumlar-vergisinde-tasdik-zorunlulugu-kalkti-968677.html"
+  },
+  {
+   "id": "H-34465193a2",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Elektronik arşiv fatura düzenleme zorunluluğu ertelendi",
+   "yayin_zamani": "2026-12-31T19:50:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/elektronik-arsiv-fatura-duzenleme-zorunlulugu-ertelendi-968676.html"
+  },
+  {
+   "id": "H-cfc0713440",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Işıkhan: İstihdamı güçlendirmek için kapsamlı çalışmalar yürüttük",
+   "yayin_zamani": "2026-12-31T19:47:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-isikhan-istihdami-guclendirmek-icin-kapsamli-calismalar-yuruttuk-968675.html"
+  },
+  {
+   "id": "H-dc82d960b2",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Misafirhaneden kreşe kamu sosyal tesislerinin 2027 yılı ücretleri belirlendi",
+   "yayin_zamani": "2026-12-31T19:43:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/misafirhaneden-krese-kamu-sosyal-tesislerinin-2027-yili-ucretleri-belirlendi-968674.html"
+  },
+  {
+   "id": "H-c899756479",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Genel KDV uygulamalarında düzenleme",
+   "yayin_zamani": "2026-12-31T19:42:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/genel-kdv-uygulamalarinda-duzenleme-968673.html"
+  },
+  {
+   "id": "H-16ea6d26c2",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+   "yayin_zamani": "2026-12-31T19:02:46+03:00",
+   "url": "https://www.coindesk.com/markets/2026/12/31/nye-day-massacre-bond-market-melts-down-hitting-bitcoin-as-trump-approves-copper-tariffs-mulls-iran-strikes"
+  },
+  {
+   "id": "H-8638064559",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Crypto for Advisors: Crypto is about to get boring, and that's a good thing",
+   "yayin_zamani": "2026-12-31T19:02:11+03:00",
+   "url": "https://www.coindesk.com/coindesk-indices/2026/12/31/crypto-for-advisors-crypto-is-about-to-get-boring-and-that-s-a-good-thing"
+  },
+  {
+   "id": "H-6cc16fc448",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Why has the US banned Chinese cars?",
+   "yayin_zamani": "2026-12-31T18:16:36+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-7fd77e93ff",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "Crypto's center of gravity moves to New York",
+   "yayin_zamani": "2026-12-31T18:00:00+03:00",
+   "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2026-12-31T17:10:18+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-1b10ad6675",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+   "yayin_zamani": "2026-12-31T15:40:29+03:00",
+   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-a1dfd0cc10",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+   "yayin_zamani": "2026-12-31T15:06:55+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+  },
+  {
    "id": "H-b2b321e149",
    "kaynak": "BBC Business",
    "kategori": "Dünya / ekonomi",
    "baslik": "Household energy bills forecast to fall in spring - but by just 1%",
    "yayin_zamani": "2026-12-31T12:21:59+03:00",
    "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-5dee4769b0",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Türkiye, 2027'de enerjide üretimi artırmayı ve yeni hedeflere ulaşmayı planlıyor",
-   "yayin_zamani": "2026-12-31T11:59:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/turkiye-2027de-enerjide-uretimi-artirmayi-ve-yeni-hedeflere-ulasmayi-planliyor-968598.html"
-  },
-  {
-   "id": "H-052ca0e6e4",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-   "yayin_zamani": "2026-12-31T11:38:29+03:00",
-   "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-4e639be27f",
@@ -73,36 +177,12 @@
    "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-4afca931c0",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "İstanbul'daki havalimanları 2026'yı rekorlarla bitirdi",
-   "yayin_zamani": "2026-12-31T11:02:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi-968581.html"
-  },
-  {
-   "id": "H-b962da5405",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "2027 Yılı Merkezi Yönetim Bütçe Kanunu Resmi Gazete'de",
-   "yayin_zamani": "2026-12-31T10:48:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/2027-yili-merkezi-yonetim-butce-kanunu-resmi-gazetede-968577.html"
-  },
-  {
    "id": "H-58e04d62c4",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
    "baslik": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
    "yayin_zamani": "2026-12-31T10:29:15+03:00",
    "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
-  },
-  {
-   "id": "H-19ee657f0d",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Taşınmaz satışlarında 'Güvenli Ödeme' dönemi başlıyor",
-   "yayin_zamani": "2026-12-31T10:28:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-donemi-basliyor-968570.html"
   },
   {
    "id": "H-d67f178c42",
@@ -113,30 +193,6 @@
    "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
   },
   {
-   "id": "H-ba4bdc5fab",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "100 ve üzeri çalışanı bulunan iş yerlerine otomatik şok cihazı zorunluluğu",
-   "yayin_zamani": "2026-12-31T10:09:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/100-ve-uzeri-calisani-bulunan-is-yerlerine-otomatik-sok-cihazi-zorunlulugu-968568.html"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-31T09:00:00+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-7c8af7ab5a",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-   "yayin_zamani": "2026-12-31T08:09:07+03:00",
-   "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
    "id": "H-f1e53edfb6",
    "kaynak": "CoinDesk",
    "kategori": "Kripto",
@@ -145,68 +201,12 @@
    "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
   },
   {
-   "id": "H-ac4ad38835",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-   "yayin_zamani": "2026-12-31T05:14:05+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-2439b1307e",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-   "yayin_zamani": "2026-12-31T04:52:39+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-0579597d38",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "yayin_zamani": "2026-12-31T03:07:05+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-cf9309e27d",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "NSA names cryptographic algorithms at risk from AI advances",
-   "yayin_zamani": "2026-12-31T02:26:58+03:00",
-   "url": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-a5988209ca",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
-   "yayin_zamani": "2026-12-31T00:43:03+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal"
-  },
-  {
-   "id": "H-50fb61acb8",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
-   "yayin_zamani": "2026-12-30T22:32:04+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low"
-  },
-  {
    "id": "H-8fae97a2f6",
    "kaynak": "Fed",
    "kategori": "ABD / faiz",
    "baslik": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
    "yayin_zamani": "2026-12-30T22:00:00+03:00",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
-  },
-  {
-   "id": "H-4898dfbeb5",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "New York says new stablecoin regime meets GENIUS Act standards",
-   "yayin_zamani": "2026-12-30T19:47:55+03:00",
-   "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards"
   }
  ]
 }
