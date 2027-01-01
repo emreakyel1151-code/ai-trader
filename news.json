@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T10:50:20+03:00",
+ "guncelleme": "2027-01-01T11:18:32+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -47,14 +47,6 @@
    "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
    "yayin_zamani": "2027-01-01T10:16:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
-  },
-  {
-   "id": "H-4c96aece5c",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Taşınmaz satışlarında Güvenli Ödeme Sistemi devrede",
-   "yayin_zamani": "2027-01-01T10:00:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-devrede-968736.html"
   },
   {
    "id": "H-f12545f723",
@@ -119,6 +111,14 @@
    "baslik": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
    "yayin_zamani": "2026-12-31T23:50:00+03:00",
    "url": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html"
+  },
+  {
+   "id": "H-5d71560b63",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
+   "yayin_zamani": "2026-12-31T23:48:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html"
   },
   {
    "id": "H-4639b5ead6",

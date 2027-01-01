@@ -1,17 +1,34 @@
 {
- "guncelleme": "2027-01-01T10:49:58+03:00",
+ "guncelleme": "2027-01-01T11:18:29+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
+  "risk": {
+   "zarar_yuzde": 12,
+   "takip_baslangic": 10,
+   "takip_fark_puan": 8,
+   "kademeler": [
+    [
+     15,
+     0.25
+    ],
+    [
+     30,
+     0.5
+    ]
+   ],
+   "azami_brut_oran": 2.0,
+   "nakit_tamponu": 0.05
+  },
   "max_kaldirac": 5,
   "tek_pozisyon_siniri": 0.3,
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6969.408854166664,
-  "toplam_deger": 10589.27513996634,
-  "kar_zarar_yuzde": 5.892751399663387,
+  "nakit": 6969.373208333331,
+  "toplam_deger": 10596.509025878444,
+  "kar_zarar_yuzde": 5.9650902587844445,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 24.591145833333332,
+  "toplam_finansman": 24.626791666666666,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -22,12 +39,17 @@
    "kaldirac": 2,
    "adet": 0.002589703093114123,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2556225.964050293,
+   "guncel_fiyat": 2559033.054857254,
    "teminat": 3000,
-   "anlik_kar_zarar": 619.8662857996746,
-   "anlik_kar_zarar_yuzde": 20.662209526655822,
+   "anlik_kar_zarar": 627.1358175451138,
+   "anlik_kar_zarar_yuzde": 20.904527251503794,
    "likidasyon_fiyati": 1158433.9563777924,
-   "acilis_zamani": "2026-12-18T18:57:03+03:00"
+   "acilis_zamani": "2026-12-18T18:57:03+03:00",
+   "risk_zamani": "2027-01-01T11:18:29+03:00",
+   "zirve": 2559033.054857254,
+   "stop": 2466358.3383470303,
+   "takip": true,
+   "kademe": 0
   }
  ],
  "islemler": [
@@ -273,6 +295,10 @@
   {
    "zaman": "2027-01-01T10:49:58+03:00",
    "toplam_deger": 10589.27513996634
+  },
+  {
+   "zaman": "2027-01-01T11:18:29+03:00",
+   "toplam_deger": 10596.509025878444
   }
  ],
  "kiyas": {
@@ -694,6 +720,10 @@
    {
     "zaman": "2027-01-01T02:58:17+03:00",
     "deger": 11033.110476332791
+   },
+   {
+    "zaman": "2027-01-01T11:18:29+03:00",
+    "deger": 11045.22636257519
    }
   ],
   "bist100": [
@@ -923,6 +953,10 @@
    },
    {
     "zaman": "2027-01-01T10:49:58+03:00",
+    "deger": 10697.118490818459
+   },
+   {
+    "zaman": "2027-01-01T11:18:29+03:00",
     "deger": 10697.118490818459
    }
   ],
@@ -1154,6 +1188,10 @@
    {
     "zaman": "2027-01-01T10:49:58+03:00",
     "deger": 10109.849247686449
+   },
+   {
+    "zaman": "2027-01-01T11:18:29+03:00",
+    "deger": 10110.009351144628
    }
   ]
  },
@@ -1385,6 +1423,327 @@
   {
    "zaman": "2027-01-01T10:49:58+03:00",
    "not": "Teknik: BTC fiyatı 2.55M seviyelerinde yatay bir seyir izliyor. RSI (78) aşırı alım bölgesinde direnç gösterirken, piyasa hacmi yılbaşı tatili nedeniyle düşük seyrediyor. Strateji: CoinDesk ve Cointelegraph'taki (H-16ea6d26c2, H-5c6cb7786b) haber akışları kripto piyasasında regülasyon ve hack risklerine dair uyarılar içeriyor. Fed tutanakları (H-8fae97a2f6) sonrası oluşan makro belirsizlik ve teknik aşırı ısınma, agresif hamleleri kısıtlıyor. Mevcut LONG pozisyonumu koruyarak kar realizasyonu için 2.60M seviyesini ve hacim artışını izlemeyi tercih ediyorum. BIST bugün kapalı, hisse işlemleri yapılamıyor. · Fiyat yok, son değer taşındı: ALTIN, BTC, ETH, EUR, SOL, USD"
+  },
+  {
+   "zaman": "2027-01-01T11:18:29+03:00",
+   "not": "Risk kontrolü • Gemini çağrılmadı. · Fiyat yok, son değer taşındı: ALTIN, GUMUS"
+  }
+ ],
+ "gunluk": [
+  {
+   "zaman": "2027-01-01T11:18:29+03:00",
+   "satirlar": {
+    "THYAO": {
+     "ek_teminat_tavani": {},
+     "fiyat": 344.0,
+     "puan": 59,
+     "ozet": "Son seans • Karışık • RSI 60.7 • SMA20 < SMA50 • Bant genişliği %0.9",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • THYAO.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.5848,
+      "degisim_7g_yuzde": 1.6999,
+      "degisim_30g_yuzde": 7.837,
+      "dusuk_7g": 329.75,
+      "yuksek_7g": 345.0
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Karışık • RSI 60.7 • SMA20 < SMA50 • Bant genişliği %0.9"
+    },
+    "ASELS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 407.0,
+     "puan": 82,
+     "ozet": "Son seans • Yükseliş • RSI 70.7 • SMA20 > SMA50 • Bant genişliği %2.2",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • ASELS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 1.3068,
+      "degisim_7g_yuzde": 12.044,
+      "degisim_30g_yuzde": 19.0929,
+      "dusuk_7g": 362.5,
+      "yuksek_7g": 408.75
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Yükseliş • RSI 70.7 • SMA20 > SMA50 • Bant genişliği %2.2"
+    },
+    "KCHOL": {
+     "ek_teminat_tavani": {},
+     "fiyat": 187.0,
+     "puan": 67,
+     "ozet": "Son seans • Yükseliş • RSI 65.8 • SMA20 > SMA50 • Bant genişliği %1.1",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • KCHOL.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.7543,
+      "degisim_7g_yuzde": 3.6585,
+      "degisim_30g_yuzde": -3.5088,
+      "dusuk_7g": 177.1999969482422,
+      "yuksek_7g": 187.8000030517578
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Yükseliş • RSI 65.8 • SMA20 > SMA50 • Bant genişliği %1.1"
+    },
+    "TUPRS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 374.25,
+     "puan": 71,
+     "ozet": "Son seans • Yükseliş • RSI 73.2 • SMA20 < SMA50 • Bant genişliği %1.4",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • TUPRS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.2679,
+      "degisim_7g_yuzde": 7.6204,
+      "degisim_30g_yuzde": 6.095,
+      "dusuk_7g": 344.25,
+      "yuksek_7g": 375.25
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Yükseliş • RSI 73.2 • SMA20 < SMA50 • Bant genişliği %1.4"
+    },
+    "GARAN": {
+     "ek_teminat_tavani": {},
+     "fiyat": 142.10000610351562,
+     "puan": 70,
+     "ozet": "Son seans • Yükseliş • RSI 70.9 • SMA20 > SMA50 • Bant genişliği %2.3",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • GARAN.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -0.1405,
+      "degisim_7g_yuzde": 1.0669,
+      "degisim_30g_yuzde": 0.7801,
+      "dusuk_7g": 137.5,
+      "yuksek_7g": 144.1999969482422
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Yükseliş • RSI 70.9 • SMA20 > SMA50 • Bant genişliği %2.3"
+    },
+    "BIMAS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 417.0,
+     "puan": 75,
+     "ozet": "Son seans • Yükseliş • RSI 58.0 • SMA20 > SMA50 • Bant genişliği %2.8",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • BIMAS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.9685,
+      "degisim_7g_yuzde": 6.0394,
+      "degisim_30g_yuzde": 11.2742,
+      "dusuk_7g": 388.0,
+      "yuksek_7g": 421.5
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Seans kapalı",
+     "gerekce": "Son seans • Yükseliş • RSI 58.0 • SMA20 > SMA50 • Bant genişliği %2.8"
+    },
+    "ALTIN": {
+     "ek_teminat_tavani": {},
+     "fiyat": null,
+     "puan": null,
+     "ozet": "Fiyat veya mum geçmişi doğrulanamadı.",
+     "engel": "Veri yok",
+     "kaynak": "",
+     "veri_zamani": null,
+     "referans": {
+      "fiyat": 5962.3972567311475,
+      "zaman": "2027-01-01T08:18:29+00:00",
+      "kaynak": "Gold API • spot"
+     },
+     "donem": {},
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Veri yok",
+     "gerekce": "Fiyat veya mum geçmişi doğrulanamadı."
+    },
+    "GUMUS": {
+     "ek_teminat_tavani": {},
+     "fiyat": null,
+     "puan": null,
+     "ozet": "Fiyat veya mum geçmişi doğrulanamadı.",
+     "engel": "Veri yok",
+     "kaynak": "",
+     "veri_zamani": null,
+     "referans": {
+      "fiyat": 70.43206420683306,
+      "zaman": "2027-01-01T08:18:28+00:00",
+      "kaynak": "Gold API • spot"
+     },
+     "donem": {},
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Veri yok",
+     "gerekce": "Fiyat veya mum geçmişi doğrulanamadı."
+    },
+    "USD": {
+     "ek_teminat_tavani": {},
+     "fiyat": 51.83639144897461,
+     "puan": null,
+     "ozet": "50 tamamlanmış mum veya güncel teknik veri yok.",
+     "engel": "Eski fiyat",
+     "kaynak": "Yahoo • USDTRY=X • 5 dk",
+     "veri_zamani": "2027-01-01T06:45:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.0033,
+      "degisim_7g_yuzde": 0.4453,
+      "degisim_30g_yuzde": 1.9204,
+      "dusuk_7g": 51.37799835205078,
+      "yuksek_7g": 51.84519958496094
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Eski fiyat",
+     "gerekce": "50 tamamlanmış mum veya güncel teknik veri yok."
+    },
+    "EUR": {
+     "ek_teminat_tavani": {},
+     "fiyat": 54.64120101928711,
+     "puan": null,
+     "ozet": "50 tamamlanmış mum veya güncel teknik veri yok.",
+     "engel": "Eski fiyat",
+     "kaynak": "Yahoo • EURTRY=X • 5 dk",
+     "veri_zamani": "2027-01-01T07:10:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -0.3522,
+      "degisim_7g_yuzde": -1.1529,
+      "degisim_30g_yuzde": -1.1849,
+      "dusuk_7g": 54.58393096923828,
+      "yuksek_7g": 55.34619140625
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Eski fiyat",
+     "gerekce": "50 tamamlanmış mum veya güncel teknik veri yok."
+    },
+    "MEVDUAT": {
+     "ek_teminat_tavani": {
+      "1": 3178.95
+     },
+     "fiyat": 1.0110009351144629,
+     "puan": 50,
+     "ozet": "Mevduatın varsayımsal getirisi sabit. Kıyas puanı 50.",
+     "engel": "",
+     "kaynak": "Varsayımsal",
+     "veri_zamani": "2027-01-01T11:18:29+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.08,
+      "degisim_7g_yuzde": 0.5613,
+      "degisim_30g_yuzde": 2.428,
+      "dusuk_7g": 1.0053574036202608,
+      "yuksek_7g": 1.0110009351144629,
+      "model": true
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "İzle",
+     "gerekce": "Model kararı yok. Mevduatın varsayımsal getirisi sabit. Kıyas puanı 50."
+    },
+    "BTC": {
+     "ek_teminat_tavani": {
+      "2": 178.95
+     },
+     "fiyat": 2559033.054857254,
+     "puan": 48,
+     "ozet": "Karışık • RSI 58.4 • SMA20 > SMA50 • Bant genişliği %0.3",
+     "engel": "",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:15:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -3.5993,
+      "degisim_7g_yuzde": -0.4684,
+      "degisim_30g_yuzde": -16.3087,
+      "dusuk_7g": 2460935.3148174286,
+      "yuksek_7g": 2677467.7384872437
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "İzle",
+     "gerekce": "Model kararı yok. Karışık • RSI 58.4 • SMA20 > SMA50 • Bant genişliği %0.3"
+    },
+    "ETH": {
+     "ek_teminat_tavani": {
+      "1": 3178.95,
+      "2": 3178.95,
+      "3": 3178.95,
+      "4": 3178.95,
+      "5": 2907.36
+     },
+     "fiyat": 83001.46671592712,
+     "puan": 50,
+     "ozet": "Karışık • RSI 54.0 • SMA20 > SMA50 • Bant genişliği %0.5",
+     "engel": "",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:15:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -2.5878,
+      "degisim_7g_yuzde": 1.9595,
+      "degisim_30g_yuzde": -2.58,
+      "dusuk_7g": 78533.8513250351,
+      "yuksek_7g": 85897.21073478699
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "İzle",
+     "gerekce": "Model kararı yok. Karışık • RSI 54.0 • SMA20 > SMA50 • Bant genişliği %0.5"
+    },
+    "SOL": {
+     "ek_teminat_tavani": {
+      "1": 3178.95,
+      "2": 3178.95,
+      "3": 3178.95,
+      "4": 3178.95,
+      "5": 2907.36
+     },
+     "fiyat": 3115.367126083374,
+     "puan": 49,
+     "ozet": "Karışık • RSI 51.1 • SMA20 > SMA50 • Bant genişliği %0.3",
+     "engel": "",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:15:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -1.3914,
+      "degisim_7g_yuzde": -2.4441,
+      "degisim_30g_yuzde": -15.7903,
+      "dusuk_7g": 2996.1583890914917,
+      "yuksek_7g": 3264.922956352234
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "İzle",
+     "gerekce": "Model kararı yok. Karışık • RSI 51.1 • SMA20 > SMA50 • Bant genişliği %0.3"
+    }
+   },
+   "bist": false,
+   "mod": "Risk kontrolü",
+   "not_metni": "Risk kontrolü • Gemini çağrılmadı."
   }
  ]
 }
