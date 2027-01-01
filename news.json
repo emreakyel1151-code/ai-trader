@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T11:23:06+03:00",
+ "guncelleme": "2027-01-01T20:33:37+03:00",
  "test": false,
  "durum": "Güncel haberler",
  "kaynaklar": [
@@ -41,12 +41,124 @@
  ],
  "haberler": [
   {
-   "id": "H-4689d1d6d7",
+   "id": "H-bf30c42f2c",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Where crypto’s biggest predictions went wrong in 2026",
+   "yayin_zamani": "2027-01-01T20:13:39+03:00",
+   "url": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-99f3cefba7",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+   "yayin_zamani": "2027-01-01T19:14:13+03:00",
+   "url": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-15104979b6",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "If Senate Banking Committee returns to crypto gatekeeping, here's who the industry faces",
+   "yayin_zamani": "2027-01-01T19:13:16+03:00",
+   "url": "https://www.coindesk.com/policy/2027/01/01/if-senate-banking-committee-returns-to-crypto-gatekeeping-here-s-who-the-industry-faces"
+  },
+  {
+   "id": "H-4d552e94e4",
+   "kaynak": "CoinDesk",
+   "kategori": "Kripto",
+   "baslik": "10 outrageous forecasts for 2027",
+   "yayin_zamani": "2027-01-01T18:46:53+03:00",
+   "url": "https://www.coindesk.com/opinion/2027/01/01/10-outrageous-forecasts-for-2027"
+  },
+  {
+   "id": "H-8986940907",
    "kaynak": "TRT Haber",
    "kategori": "Türkiye / ekonomi",
-   "baslik": "Gıdada yeni dönem başladı: Etiketten menüye birçok kural değişti",
-   "yayin_zamani": "2027-01-01T10:16:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/gidada-yeni-donem-basladi-etiketten-menuye-bircok-kural-degisti-968738.html"
+   "baslik": "Tarım ve Orman Bakanlığı'ndan 'beyaz et üretimi ve arzı'na ilişkin açıklama",
+   "yayin_zamani": "2027-01-01T18:33:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/tarim-ve-orman-bakanligindan-beyaz-et-uretimi-ve-arzina-iliskin-aciklama-968803.html"
+  },
+  {
+   "id": "H-9d38dc70ef",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+   "yayin_zamani": "2027-01-01T16:33:03+03:00",
+   "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-552e43ae5e",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Here’s what happened in crypto today",
+   "yayin_zamani": "2027-01-01T16:31:03+03:00",
+   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-7b748d8b8a",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Mehmet Şimşek: Emeklilerin alım gücünü iyileştireceğiz, kazanımlar refaha yansıyacak",
+   "yayin_zamani": "2027-01-01T16:07:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/mehmet-simsek-emeklilerin-alim-gucunu-iyilestirecegiz-kazanimlar-refaha-yansiyacak-968791.html"
+  },
+  {
+   "id": "H-8dcfa80b16",
+   "kaynak": "Cointelegraph",
+   "kategori": "Kripto",
+   "baslik": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+   "yayin_zamani": "2027-01-01T15:20:41+03:00",
+   "url": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+  },
+  {
+   "id": "H-48a9295d0f",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Elektrik santrallerine kasımda 1,09 milyar liralık destek",
+   "yayin_zamani": "2027-01-01T15:07:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/elektrik-santrallerine-kasimda-109-milyar-liralik-destek-968784.html"
+  },
+  {
+   "id": "H-09246781e8",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "2026'da 21 tünel ve 161 köprü tamamlandı",
+   "yayin_zamani": "2027-01-01T14:17:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/2026da-21-tunel-ve-161-kopru-tamamlandi-968780.html"
+  },
+  {
+   "id": "H-cf38c42d9f",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Energy bills rise for millions as price cap jumps by 26%",
+   "yayin_zamani": "2027-01-01T13:43:50+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-543cce3848",
+   "kaynak": "TRT Haber",
+   "kategori": "Türkiye / ekonomi",
+   "baslik": "Enerjide siber güvenlik ihtiyacı artıyor",
+   "yayin_zamani": "2027-01-01T12:59:00+03:00",
+   "url": "https://www.trthaber.com/haber/ekonomi/enerjide-siber-guvenlik-ihtiyaci-artiyor-968770.html"
+  },
+  {
+   "id": "H-ea4a6f6185",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "Energy bills are soaring - here are four things you can do",
+   "yayin_zamani": "2027-01-01T12:15:44+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
+  },
+  {
+   "id": "H-c735563515",
+   "kaynak": "BBC Business",
+   "kategori": "Dünya / ekonomi",
+   "baslik": "It's now easier to end a subscription - here's how to do it",
+   "yayin_zamani": "2027-01-01T11:59:50+03:00",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss"
   },
   {
    "id": "H-f12545f723",
@@ -63,86 +175,6 @@
    "baslik": "Could you be entitled to a £100 energy payment?",
    "yayin_zamani": "2027-01-01T09:18:08+03:00",
    "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-15372f75db",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "yayin_zamani": "2027-01-01T07:10:27+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-f03285d33d",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Taşınmaz satışlarında Güvenli Ödeme Sistemi başladı",
-   "yayin_zamani": "2027-01-01T06:10:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/tasinmaz-satislarinda-guvenli-odeme-sistemi-basladi-968714.html"
-  },
-  {
-   "id": "H-490c17f714",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "KOOPBİS yükümlülüklerine uymayan yöneticilere verilecek cezalar yeniden belirlendi",
-   "yayin_zamani": "2027-01-01T05:09:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/koopbis-yukumluluklerine-uymayan-yoneticilere-verilecek-cezalar-yeniden-belirlendi-968710.html"
-  },
-  {
-   "id": "H-80e2a13ab4",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Will I get the £100 energy payment and when will I receive it?",
-   "yayin_zamani": "2027-01-01T04:36:19+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-ea4a6f6185",
-   "kaynak": "BBC Business",
-   "kategori": "Dünya / ekonomi",
-   "baslik": "Four things to consider as energy prices soar",
-   "yayin_zamani": "2027-01-01T04:34:37+03:00",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss"
-  },
-  {
-   "id": "H-eeea1c2012",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Patent başvurularında 2027'de geçerli olacak ücretler belirlendi",
-   "yayin_zamani": "2026-12-31T23:50:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/patent-basvurularinda-2027de-gecerli-olacak-ucretler-belirlendi-968700.html"
-  },
-  {
-   "id": "H-5d71560b63",
-   "kaynak": "TRT Haber",
-   "kategori": "Türkiye / ekonomi",
-   "baslik": "Bakan Kacır: COP31'de ülke sanayii için yeni kazanımların önünü açtık",
-   "yayin_zamani": "2026-12-31T23:48:00+03:00",
-   "url": "https://www.trthaber.com/haber/ekonomi/bakan-kacir-cop31de-ulke-sanayii-icin-yeni-kazanimlarin-onunu-actik-968699.html"
-  },
-  {
-   "id": "H-4639b5ead6",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-   "yayin_zamani": "2026-12-31T21:00:00+03:00",
-   "url": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-8f32010c6c",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-   "yayin_zamani": "2026-12-31T20:32:01+03:00",
-   "url": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-5c6cb7786b",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-   "yayin_zamani": "2026-12-31T19:59:29+03:00",
-   "url": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
   },
   {
    "id": "H-16ea6d26c2",
@@ -167,38 +199,6 @@
    "baslik": "Crypto's center of gravity moves to New York",
    "yayin_zamani": "2026-12-31T18:00:00+03:00",
    "url": "https://www.coindesk.com/tokenization/2026/12/30/crypto-s-center-of-gravity-moves-to-new-york"
-  },
-  {
-   "id": "H-552e43ae5e",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "Here’s what happened in crypto today",
-   "yayin_zamani": "2026-12-31T17:10:18+03:00",
-   "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-1b10ad6675",
-   "kaynak": "Cointelegraph",
-   "kategori": "Kripto",
-   "baslik": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-   "yayin_zamani": "2026-12-31T15:40:29+03:00",
-   "url": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-  },
-  {
-   "id": "H-58e04d62c4",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "U.S. agencies, led by NSA, call for urgent post-quantum upgrade as older encryption faces faster phase-out",
-   "yayin_zamani": "2026-12-31T10:29:15+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/31/u-s-agencies-led-by-nsa-call-for-urgent-post-quantum-upgrade-as-older-encryption-faces-faster-phase-out"
-  },
-  {
-   "id": "H-f1e53edfb6",
-   "kaynak": "CoinDesk",
-   "kategori": "Kripto",
-   "baslik": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-   "yayin_zamani": "2026-12-31T07:39:51+03:00",
-   "url": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show"
   },
   {
    "id": "H-8fae97a2f6",
