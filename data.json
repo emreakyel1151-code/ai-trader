@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T02:58:17+03:00",
+ "guncelleme": "2027-01-01T10:49:58+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "max_kaldirac": 5,
@@ -7,11 +7,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6969.998458333331,
-  "toplam_deger": 10589.864744133005,
-  "kar_zarar_yuzde": 5.8986474413300405,
+  "nakit": 6969.408854166664,
+  "toplam_deger": 10589.27513996634,
+  "kar_zarar_yuzde": 5.892751399663387,
   "toplam_komisyon": 6.0,
-  "toplam_finansman": 24.001541666666665,
+  "toplam_finansman": 24.591145833333332,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -269,6 +269,10 @@
   {
    "zaman": "2027-01-01T02:58:17+03:00",
    "toplam_deger": 10589.864744133005
+  },
+  {
+   "zaman": "2027-01-01T10:49:58+03:00",
+   "toplam_deger": 10589.27513996634
   }
  ],
  "kiyas": {
@@ -916,6 +920,10 @@
    {
     "zaman": "2027-01-01T02:58:17+03:00",
     "deger": 10697.118490818459
+   },
+   {
+    "zaman": "2027-01-01T10:49:58+03:00",
+    "deger": 10697.118490818459
    }
   ],
   "mevduat": [
@@ -1142,6 +1150,10 @@
    {
     "zaman": "2027-01-01T02:58:17+03:00",
     "deger": 10107.201405074682
+   },
+   {
+    "zaman": "2027-01-01T10:49:58+03:00",
+    "deger": 10109.849247686449
    }
   ]
  },
@@ -1369,6 +1381,10 @@
   {
    "zaman": "2027-01-01T02:58:17+03:00",
    "not": "Teknik: BTC fiyatı 2.55M bölgesinde sıkışmış durumda, MACD histogramı negatifleşirken RSI 50 seviyesinde nötr. Piyasa, CoinDesk (H-16ea6d26c2) kaynaklı 'yıl sonu tahvil piyasası erimesi' ve Fed tutanaklarının şahin tonu (H-8fae97a2f6) nedeniyle artan bir belirsizlik yaşıyor. Strateji: Mevcut %20.66 kârdaki BTC LONG pozisyonumu, piyasadaki düşük yıl sonu hacmi ve makroekonomik baskılar nedeniyle korumaya devam ediyorum. Yeni bir giriş için BTC'nin 2.58M direncini hacimli kırmasını veya daha güvenli bir düzeltme seviyesine çekilmesini bekleyeceğim. BIST kapalı olduğundan hisse tarafında işlem yok. Bir sonraki kontrolde 2.54M destek seviyesinin korunup korunmadığını ve 2027 başı likidite durumunu izleyeceğim. · Fiyat yok, son değer taşındı: ALTIN"
+  },
+  {
+   "zaman": "2027-01-01T10:49:58+03:00",
+   "not": "Teknik: BTC fiyatı 2.55M seviyelerinde yatay bir seyir izliyor. RSI (78) aşırı alım bölgesinde direnç gösterirken, piyasa hacmi yılbaşı tatili nedeniyle düşük seyrediyor. Strateji: CoinDesk ve Cointelegraph'taki (H-16ea6d26c2, H-5c6cb7786b) haber akışları kripto piyasasında regülasyon ve hack risklerine dair uyarılar içeriyor. Fed tutanakları (H-8fae97a2f6) sonrası oluşan makro belirsizlik ve teknik aşırı ısınma, agresif hamleleri kısıtlıyor. Mevcut LONG pozisyonumu koruyarak kar realizasyonu için 2.60M seviyesini ve hacim artışını izlemeyi tercih ediyorum. BIST bugün kapalı, hisse işlemleri yapılamıyor. · Fiyat yok, son değer taşındı: ALTIN, BTC, ETH, EUR, SOL, USD"
   }
  ]
 }
