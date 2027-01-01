@@ -1,5 +1,5 @@
 {
- "guncelleme": "2027-01-01T11:18:29+03:00",
+ "guncelleme": "2027-01-01T11:23:01+03:00",
  "baslangic_nakit": 10000,
  "ayarlar": {
   "risk": {
@@ -24,11 +24,11 @@
   "gunluk_islem_siniri": 3
  },
  "portfoy": {
-  "nakit": 6969.373208333331,
-  "toplam_deger": 10596.509025878444,
-  "kar_zarar_yuzde": 5.9650902587844445,
-  "toplam_komisyon": 6.0,
-  "toplam_finansman": 24.626791666666666,
+  "nakit": 7873.874468969919,
+  "toplam_deger": 10592.363740150864,
+  "kar_zarar_yuzde": 5.92363740150863,
+  "toplam_komisyon": 7.656163090393648,
+  "toplam_finansman": 24.632458333333332,
   "likidasyon_sayisi": 0
  },
  "pozisyonlar": [
@@ -37,19 +37,19 @@
    "varlik": "BTC",
    "yon": "LONG",
    "kaldirac": 2,
-   "adet": 0.002589703093114123,
+   "adet": 0.001942277319835592,
    "giris_fiyati": 2316867.912755585,
-   "guncel_fiyat": 2559033.054857254,
-   "teminat": 3000,
-   "anlik_kar_zarar": 627.1358175451138,
-   "anlik_kar_zarar_yuzde": 20.904527251503794,
+   "guncel_fiyat": 2558074.081615448,
+   "teminat": 2250.0,
+   "anlik_kar_zarar": 468.48927118094633,
+   "anlik_kar_zarar_yuzde": 20.821745385819835,
    "likidasyon_fiyati": 1158433.9563777924,
    "acilis_zamani": "2026-12-18T18:57:03+03:00",
-   "risk_zamani": "2027-01-01T11:18:29+03:00",
+   "risk_zamani": "2027-01-01T11:23:01+03:00",
    "zirve": 2559033.054857254,
    "stop": 2466358.3383470303,
    "takip": true,
-   "kademe": 0
+   "kademe": 1
   }
  ],
  "islemler": [
@@ -65,6 +65,21 @@
    "durum": "uygulandi",
    "red_nedeni": null,
    "kar_zarar": null
+  },
+  {
+   "zaman": "2027-01-01T11:23:01+03:00",
+   "varlik": "BTC",
+   "islem": "AZALT",
+   "fiyat": 2558074.081615448,
+   "miktar_tl": 750.0,
+   "kaldirac": 2,
+   "komisyon": 1.6561630903936486,
+   "gerekce": "%15 teminat getirisi • 1. kâr kademesi",
+   "durum": "uygulandi",
+   "red_nedeni": null,
+   "kar_zarar": 156.1630903936488,
+   "kaynak": "Risk",
+   "pozisyon_id": "40ac9aea8b47407b8ea652573eafca52"
   }
  ],
  "gecmis": [
@@ -299,6 +314,10 @@
   {
    "zaman": "2027-01-01T11:18:29+03:00",
    "toplam_deger": 10596.509025878444
+  },
+  {
+   "zaman": "2027-01-01T11:23:01+03:00",
+   "toplam_deger": 10592.363740150864
   }
  ],
  "kiyas": {
@@ -724,6 +743,10 @@
    {
     "zaman": "2027-01-01T11:18:29+03:00",
     "deger": 11045.22636257519
+   },
+   {
+    "zaman": "2027-01-01T11:23:01+03:00",
+    "deger": 11041.087269290992
    }
   ],
   "bist100": [
@@ -957,6 +980,10 @@
    },
    {
     "zaman": "2027-01-01T11:18:29+03:00",
+    "deger": 10697.118490818459
+   },
+   {
+    "zaman": "2027-01-01T11:23:01+03:00",
     "deger": 10697.118490818459
    }
   ],
@@ -1192,6 +1219,10 @@
    {
     "zaman": "2027-01-01T11:18:29+03:00",
     "deger": 10110.009351144628
+   },
+   {
+    "zaman": "2027-01-01T11:23:01+03:00",
+    "deger": 10110.03480324297
    }
   ]
  },
@@ -1427,6 +1458,10 @@
   {
    "zaman": "2027-01-01T11:18:29+03:00",
    "not": "Risk kontrolü • Gemini çağrılmadı. · Fiyat yok, son değer taşındı: ALTIN, GUMUS"
+  },
+  {
+   "zaman": "2027-01-01T11:23:01+03:00",
+   "not": "Kripto piyasasında düşük hacim ve makro belirsizlik (Fed tutanakları) nedeniyle temkinli duruşumu koruyorum. BTC LONG pozisyonumda ilk kar realizasyonu ile riskimi azalttım, kalan kısmı takip ediyorum. BIST kapalı. Haber akışında kripto regülasyon uyarıları ve tahvil piyasasındaki satışlar öne çıkıyor. · Fiyat yok, son değer taşındı: ALTIN, GUMUS"
   }
  ],
  "gunluk": [
@@ -1744,6 +1779,319 @@
    "bist": false,
    "mod": "Risk kontrolü",
    "not_metni": "Risk kontrolü • Gemini çağrılmadı."
+  },
+  {
+   "zaman": "2027-01-01T11:23:01+03:00",
+   "satirlar": {
+    "THYAO": {
+     "ek_teminat_tavani": {},
+     "fiyat": 344.0,
+     "puan": 59,
+     "ozet": "Son seans • Karışık • RSI 60.7 • SMA20 < SMA50 • Bant genişliği %0.9",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • THYAO.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.5848,
+      "degisim_7g_yuzde": 1.6999,
+      "degisim_30g_yuzde": 7.837,
+      "dusuk_7g": 329.75,
+      "yuksek_7g": 345.0
+     },
+     "bekleme": 0,
+     "onceki_puan": 59,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, piyasa verileri güncel değil. Beklemede kalınmalı."
+    },
+    "ASELS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 407.0,
+     "puan": 82,
+     "ozet": "Son seans • Yükseliş • RSI 70.7 • SMA20 > SMA50 • Bant genişliği %2.2",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • ASELS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 1.3068,
+      "degisim_7g_yuzde": 12.044,
+      "degisim_30g_yuzde": 19.0929,
+      "dusuk_7g": 362.5,
+      "yuksek_7g": 408.75
+     },
+     "bekleme": 0,
+     "onceki_puan": 82,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, teknik veriler son seansa ait. Beklemede kalınmalı."
+    },
+    "KCHOL": {
+     "ek_teminat_tavani": {},
+     "fiyat": 187.0,
+     "puan": 67,
+     "ozet": "Son seans • Yükseliş • RSI 65.8 • SMA20 > SMA50 • Bant genişliği %1.1",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • KCHOL.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.7543,
+      "degisim_7g_yuzde": 3.6585,
+      "degisim_30g_yuzde": -3.5088,
+      "dusuk_7g": 177.1999969482422,
+      "yuksek_7g": 187.8000030517578
+     },
+     "bekleme": 0,
+     "onceki_puan": 67,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, işlem yapılamaz. Beklemede kalınmalı."
+    },
+    "TUPRS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 374.25,
+     "puan": 71,
+     "ozet": "Son seans • Yükseliş • RSI 73.2 • SMA20 < SMA50 • Bant genişliği %1.4",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • TUPRS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.2679,
+      "degisim_7g_yuzde": 7.6204,
+      "degisim_30g_yuzde": 6.095,
+      "dusuk_7g": 344.25,
+      "yuksek_7g": 375.25
+     },
+     "bekleme": 0,
+     "onceki_puan": 71,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, işlem yapılamaz. Beklemede kalınmalı."
+    },
+    "GARAN": {
+     "ek_teminat_tavani": {},
+     "fiyat": 142.10000610351562,
+     "puan": 70,
+     "ozet": "Son seans • Yükseliş • RSI 70.9 • SMA20 > SMA50 • Bant genişliği %2.3",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • GARAN.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -0.1405,
+      "degisim_7g_yuzde": 1.0669,
+      "degisim_30g_yuzde": 0.7801,
+      "dusuk_7g": 137.5,
+      "yuksek_7g": 144.1999969482422
+     },
+     "bekleme": 0,
+     "onceki_puan": 70,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, işlem yapılamaz. Beklemede kalınmalı."
+    },
+    "BIMAS": {
+     "ek_teminat_tavani": {},
+     "fiyat": 417.0,
+     "puan": 75,
+     "ozet": "Son seans • Yükseliş • RSI 58.0 • SMA20 > SMA50 • Bant genişliği %2.8",
+     "engel": "Seans kapalı",
+     "kaynak": "Yahoo • BIMAS.IS • 5 dk",
+     "veri_zamani": "2026-12-31T17:55:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.9685,
+      "degisim_7g_yuzde": 6.0394,
+      "degisim_30g_yuzde": 11.2742,
+      "dusuk_7g": 388.0,
+      "yuksek_7g": 421.5
+     },
+     "bekleme": 0,
+     "onceki_puan": 75,
+     "karar": "Seans kapalı",
+     "gerekce": "BIST kapalı, piyasa kapalı durumda. Beklemede kalınmalı."
+    },
+    "ALTIN": {
+     "ek_teminat_tavani": {},
+     "fiyat": null,
+     "puan": null,
+     "ozet": "Fiyat veya mum geçmişi doğrulanamadı.",
+     "engel": "Veri yok",
+     "kaynak": "",
+     "veri_zamani": null,
+     "referans": {
+      "fiyat": 5962.3972567311475,
+      "zaman": "2027-01-01T08:22:59+00:00",
+      "kaynak": "Gold API • spot"
+     },
+     "donem": {},
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Veri yok",
+     "gerekce": "Fiyat verisi anlık değil, doğrulanabilir güncel spot veri eksik."
+    },
+    "GUMUS": {
+     "ek_teminat_tavani": {},
+     "fiyat": null,
+     "puan": null,
+     "ozet": "Fiyat veya mum geçmişi doğrulanamadı.",
+     "engel": "Veri yok",
+     "kaynak": "",
+     "veri_zamani": null,
+     "referans": {
+      "fiyat": 70.43206420683306,
+      "zaman": "2027-01-01T08:22:58+00:00",
+      "kaynak": "Gold API • spot"
+     },
+     "donem": {},
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Veri yok",
+     "gerekce": "Fiyat verisi anlık değil, doğrulanabilir güncel spot veri eksik."
+    },
+    "USD": {
+     "ek_teminat_tavani": {},
+     "fiyat": 51.83639144897461,
+     "puan": null,
+     "ozet": "50 tamamlanmış mum veya güncel teknik veri yok.",
+     "engel": "Eski fiyat",
+     "kaynak": "Yahoo • USDTRY=X • 5 dk",
+     "veri_zamani": "2027-01-01T06:45:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.0033,
+      "degisim_7g_yuzde": 0.4453,
+      "degisim_30g_yuzde": 1.9204,
+      "dusuk_7g": 51.37799835205078,
+      "yuksek_7g": 51.84519958496094
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Eski fiyat",
+     "gerekce": "Kur tarafında volatilite düşük, yön arayışı sürüyor. Bekleme tercih ediliyor."
+    },
+    "EUR": {
+     "ek_teminat_tavani": {},
+     "fiyat": 54.64120101928711,
+     "puan": null,
+     "ozet": "50 tamamlanmış mum veya güncel teknik veri yok.",
+     "engel": "Eski fiyat",
+     "kaynak": "Yahoo • EURTRY=X • 5 dk",
+     "veri_zamani": "2027-01-01T07:10:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -0.3522,
+      "degisim_7g_yuzde": -1.1529,
+      "degisim_30g_yuzde": -1.1849,
+      "dusuk_7g": 54.58393096923828,
+      "yuksek_7g": 55.34619140625
+     },
+     "bekleme": 0,
+     "onceki_puan": null,
+     "karar": "Eski fiyat",
+     "gerekce": "Teknik göstergeler kararsız ve hacim eksik. Beklemede kalınmalı."
+    },
+    "MEVDUAT": {
+     "ek_teminat_tavani": {
+      "1": 3177.7
+     },
+     "fiyat": 1.011003480324297,
+     "puan": 50,
+     "ozet": "Mevduatın varsayımsal getirisi sabit. Kıyas puanı 50.",
+     "engel": "",
+     "kaynak": "Varsayımsal",
+     "veri_zamani": "2027-01-01T11:23:01+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": 0.08,
+      "degisim_7g_yuzde": 0.5613,
+      "degisim_30g_yuzde": 2.428,
+      "dusuk_7g": 1.005359934622421,
+      "yuksek_7g": 1.011003480324297,
+      "model": true
+     },
+     "bekleme": 1,
+     "onceki_puan": 50,
+     "karar": "Bekle",
+     "gerekce": "Güvenli liman olarak nakit bekletilerek volatilite riski yönetiliyor."
+    },
+    "BTC": {
+     "ek_teminat_tavani": {},
+     "fiyat": 2558074.081615448,
+     "puan": 48,
+     "ozet": "Karışık • RSI 60.4 • SMA20 > SMA50 • Bant genişliği %0.3",
+     "engel": "Risk çıkışı",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:20:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -3.6354,
+      "degisim_7g_yuzde": -0.5057,
+      "degisim_30g_yuzde": -16.3401,
+      "dusuk_7g": 2460935.3148174286,
+      "yuksek_7g": 2677467.7384872437
+     },
+     "bekleme": 0,
+     "onceki_puan": 48,
+     "karar": "AZALT",
+     "gerekce": "%15 teminat getirisi • 1. kâr kademesi"
+    },
+    "ETH": {
+     "ek_teminat_tavani": {
+      "1": 3177.7,
+      "2": 3177.7,
+      "3": 3177.7,
+      "4": 3177.7,
+      "5": 3177.7
+     },
+     "fiyat": 83019.60945293427,
+     "puan": 54,
+     "ozet": "Karışık • RSI 62.0 • SMA20 > SMA50 • Bant genişliği %0.5",
+     "engel": "",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:20:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -2.5665,
+      "degisim_7g_yuzde": 1.9818,
+      "degisim_30g_yuzde": -2.5588,
+      "dusuk_7g": 78533.8513250351,
+      "yuksek_7g": 85897.21073478699
+     },
+     "bekleme": 1,
+     "onceki_puan": 50,
+     "karar": "Bekle",
+     "gerekce": "BTC ile korelasyon yüksek, piyasa yönü netleşene kadar pozisyon açılmamalı."
+    },
+    "SOL": {
+     "ek_teminat_tavani": {
+      "1": 3177.7,
+      "2": 3177.7,
+      "3": 3177.7,
+      "4": 3177.7,
+      "5": 3177.7
+     },
+     "fiyat": 3115.8854899978637,
+     "puan": 50,
+     "ozet": "Karışık • RSI 53.3 • SMA20 > SMA50 • Bant genişliği %0.3",
+     "engel": "",
+     "kaynak": "Kraken • son kur",
+     "veri_zamani": "2027-01-01T11:20:00+03:00",
+     "referans": null,
+     "donem": {
+      "degisim_24s_yuzde": -1.375,
+      "degisim_7g_yuzde": -2.4278,
+      "degisim_30g_yuzde": -15.7763,
+      "dusuk_7g": 2996.1583890914917,
+      "yuksek_7g": 3264.922956352234
+     },
+     "bekleme": 1,
+     "onceki_puan": 49,
+     "karar": "Bekle",
+     "gerekce": "Hacim zayıf ve teknik görünüm nötr, giriş için yeterli sinyal yok."
+    }
+   },
+   "bist": false,
+   "mod": "Gemini",
+   "not_metni": "Kripto piyasasında düşük hacim ve makro belirsizlik (Fed tutanakları) nedeniyle temkinli duruşumu koruyorum. BTC LONG pozisyonumda ilk kar realizasyonu ile riskimi azalttım, kalan kısmı takip ediyorum. BIST kapalı. Haber akışında kripto regülasyon uyarıları ve tahvil piyasasındaki satışlar öne çıkıyor."
   }
  ]
 }
