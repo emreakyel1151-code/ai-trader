@@ -1,4 +1,4 @@
-const CACHE = "vektor-v1-" + self.registration.scope;
+const CACHE = "vektor-v2-" + self.registration.scope;
 self.addEventListener("install", (e) =>
   e.waitUntil(
     caches
@@ -18,14 +18,10 @@ self.addEventListener("install", (e) =>
 self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {
   const u = new URL(e.request.url);
-  if (
-    e.request.method !== "GET" ||
-    (u.origin !== location.origin && u.hostname !== "cdnjs.cloudflare.com")
-  )
-    return;
+  if (e.request.method !== "GET" || u.origin !== location.origin) return;
   // Haber akışı her zaman ağdan gelir; eski başlıklar güncelmiş gibi gösterilmez.
   if (u.origin === location.origin && u.pathname.endsWith("/news.json")) {
-    e.respondWith(fetch(e.request, {cache: "no-store"}));
+    e.respondWith(fetch(e.request, { cache: "no-store" }));
     return;
   }
   const data = u.pathname.endsWith("/data.json"),

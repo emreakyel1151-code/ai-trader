@@ -5,6 +5,10 @@ import logging, os, json, time
 from urllib.request import Request, urlopen
 from bisect import bisect_right
 from datetime import datetime
+from urllib.parse import quote as encode
+
+metadata = {}
+METALS = {"ALTIN": "GC=F", "GUMUS": "SI=F"}
 from functools import lru_cache
 
 COINS = {
@@ -157,20 +161,80 @@ def quote(bars, since, step=300, continuous=False):
     if since < bars[0][0] and continuous:
         raise ValueError("OHLC geçmişi yetersiz")
     window = [b for b in bars if b[0] + step > since]
+    if continuous and window and window[0][0] > since:
+        raise ValueError("Başlangıç mumu eksik")
     if continuous and any(y[0] - x[0] > step * 1.5 for x, y in zip(window, window[1:])):
         raise ValueError("Mum boşluğu")
     close = bars[-1][3]
+    # İlk kesişen mumdaki uçlar pozisyondan önce oluşmuş olabilir.
+    # O mumun kapanışını, sonraki mumların tam aralığını kullan.
     return (
         close,
-        min([close] + [b[1] for b in window]),
-        max([close] + [b[2] for b in window]),
+        min([close] + [b[1] if b[0] >= since else b[3] for b in window]),
+        max([close] + [b[2] if b[0] >= since else b[3] for b in window]),
+    )
+
+
+def backup(code, since, interval="15m", period="1mo"):
+    """Aynı sembol için doğrudan Chart verisi. Eksik ara mumları uydurma."""
+    raw = get(
+        "https://query1.finance.yahoo.com/v8/finance/chart/"
+        + encode(code, safe="")
+        + "?range="
+        + period
+        + "&interval="
+        + interval,
+        {"User-Agent": "Mozilla/5.0"},
+    )
+    result = raw["chart"]["result"][0]
+    if result["meta"]["symbol"] != code:
+        raise ValueError("Farklı sembol")
+    if (
+        code in METALS.values()
+        and result["meta"].get("regularMarketTime", 0) < result["timestamp"][-1] - 3600
+    ):
+        raise ValueError("Piyasa saati eski")
+    cols = result["indicators"]["quote"][0]
+    rows = []
+    step = 900 if interval == "15m" else 3600
+    for ts, l, h, c in zip(
+        result["timestamp"], cols["low"], cols["high"], cols["close"], strict=True
+    ):
+        if None in (l, h, c):
+            if ts == result["timestamp"][-1] or (
+                since is not None and ts + step > since
+            ):
+                raise ValueError("Yedek mum eksik")
+            continue
+        rows.append((int(ts), float(l), float(h), float(c)))
+    return check(rows)
+
+
+def spot_reference(a, t, rate):
+    symbol = {"ALTIN": "XAU", "GUMUS": "XAG"}[a]
+    raw = get("https://api.gold-api.com/price/" + symbol)
+    stamp = datetime.fromisoformat(raw["updatedAt"])
+    if (
+        raw["symbol"] != symbol
+        or raw.get("currency", "USD") != "USD"
+        or not 0 < raw["price"] < 1e9
+        or not 0 < rate < 1e6
+        or not -60 <= (t - stamp).total_seconds() <= 1800
+    ):
+        raise ValueError("Spot doğrulanamadı")
+    return dict(
+        fiyat=raw["price"] * rate / 31.1035,
+        zaman=stamp.isoformat(),
+        kaynak="Gold API • spot",
     )
 
 
 def prices(stocks, t, last, leveraged):
     analiz.series.clear()
+    metadata.clear()
     out = {}
     now = int(t.timestamp())
+    opened = bist_open(t)
 
     def prev(a):
         return (
@@ -179,73 +243,105 @@ def prices(stocks, t, last, leveraged):
             else None
         )
 
-    def warn(a, e):
-        logging.warning("%s fiyat sorunu: %s", a, reason(e))
+    def stamp(a, source, bars, stale=False):
+        metadata[a] = dict(
+            kaynak=source,
+            zaman=datetime.fromtimestamp(bars[-1][0], t.tzinfo).isoformat(),
+            eski=stale,
+        )
 
     fx = None
     for a, code in [
         ("USD", "USDTRY=X"),
         ("EUR", "EURTRY=X"),
-        ("ALTIN", "GC=F"),
+        *METALS.items(),
         ("XU100", "XU100.IS"),
     ] + [(s, s + ".IS") for s in stocks]:
-        for attempt in range(1, 4):
+        since = prev(a)
+        needed = since
+        if a == "USD":
+            needed = min(
+                (
+                    v
+                    for v in [since, *(prev(c) for c in [*METALS, *COINS])]
+                    if v is not None
+                ),
+                default=None,
+            )
+        for step in (300, 900, 3600):
             try:
-                since = prev(a)
-                if a == "USD":
-                    since = min(
-                        (
-                            v
-                            for v in [since, prev("ALTIN"), *(prev(c) for c in COINS)]
-                            if v is not None
-                        ),
-                        default=None,
-                    )
-                bars = yahoo(code, since)
+                if step == 3600 and (needed is None or now - needed < 4 * 86400):
+                    break
+                if step == 300:
+                    bars = yahoo(code, needed)
+                elif step == 900:
+                    bars = backup(code, needed)
+                else:
+                    bars = backup(code, needed, "1h", "60d")
                 age = now - bars[-1][0]
-                if age > 7 * 86400 or (
-                    (a in stocks or a == "XU100") and bist_open(t) and age > 2700
-                ):
-                    raise ValueError("Eski piyasa")
                 if (
-                    a in ("USD", "EUR", "ALTIN")
-                    and age > 3600
-                    and not (
+                    age < -180
+                    or age > 7 * 86400
+                    or (a in stocks or a == "XU100")
+                    and opened
+                    and age > 2700
+                ):
+                    raise ValueError("Geçersiz piyasa zamanı")
+                stale = age > 3600 and a in ("USD", "EUR", *METALS)
+                if stale and (
+                    a in METALS
+                    or age > 4 * 86400
+                    or not (
                         t.weekday() >= 5
                         or (t.weekday() == 0 and t.hour < 5)
                         or t.hour < 3
+                        or (t.month, t.day) == (1, 1)
                     )
                 ):
                     raise ValueError("Eski fiyat")
-
-                if a == "ALTIN":
-                    if not fx:
-                        raise ValueError("USD/TL yok")
-                    bars = convert(bars, fx, 31.1035)
-                since = prev(a)
-                if since and since < bars[0][0] - 86400:
+                if a in METALS:
+                    if not fx or metadata["USD"]["eski"]:
+                        raise ValueError("Güncel USD/TL yok")
+                    bars = convert(bars, fx, 31.1035, step)
+                if needed and needed < bars[0][0] - 86400:
                     raise ValueError("Geçmiş yetersiz")
-                out[a] = quote(bars, since)
-                analiz.capture(a, bars, 300, t)
+                out[a] = quote(bars, since, step)
+                analiz.capture(a, bars, step, t)
+                stamp(
+                    a, "Yahoo • " + code + " • " + str(step // 60) + " dk", bars, stale
+                )
                 if a == "USD":
                     fx = bars
                 break
             except Exception as e:
-                logging.warning("%s deneme %d/3: %s", code, attempt, reason(e))
-                if attempt < 3:
-                    time.sleep(2**attempt)
+                logging.warning("%s %s: %s", code, step, reason(e))
+                metadata[a] = dict(hata="Fiyat veya mum geçmişi doğrulanamadı.")
+        if a in METALS and a not in out and fx:
+            try:
+                metadata[a]["referans"] = spot_reference(a, t, fx[-1][3])
+            except Exception as e:
+                logging.warning("%s spot: %s", a, reason(e))
     if not fx:
         return out
     for a in COINS:
-        for step in (300, 1800):
+        for step, source in ((300, "Kraken"), (1800, "CoinGecko"), (3600, "Yahoo")):
             try:
-                bars = kraken(a) if step == 300 else gecko(a, now)
-                if now - bars[-1][0] > 900:
+                if step == 300:
+                    bars = kraken(a)
+                elif step == 1800:
+                    bars = gecko(a, now)
+                else:
+                    bars = backup(a + "-USD", prev(a), "1h", "60d")
+                if not -180 <= now - bars[-1][0] <= max(900, step):
                     raise ValueError("Eski kripto fiyatı")
                 converted = convert(bars, fx, step=step)
                 out[a] = quote(converted, prev(a), step, True)
                 analiz.capture(a, converted, step, t, True)
+                stamp(
+                    a, source + (" • son kur" if metadata["USD"]["eski"] else ""), bars
+                )
                 break
             except Exception as e:
-                warn(a + (" Kraken" if step == 300 else " CoinGecko"), e)
+                logging.warning("%s %s: %s", a, source, reason(e))
+                metadata[a] = dict(hata="Kripto fiyatı veya kesintisiz geçmiş yok.")
     return out

@@ -10,7 +10,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <link rel="manifest" href="manifest.json" />
     <link rel="apple-touch-icon" href="icon192.png" />
-    <title>Vektör • Sanal Trader</title>
+    <title>Vektör 2.0 • Sanal Trader</title>
     <style>
       * {
         box-sizing: border-box;
@@ -203,7 +203,7 @@
         color: #b6bbff;
       }
       #status {
-        color: #ffc779;
+        color: #a0b3c0;
       }
       #status:empty {
         display: none;
@@ -234,17 +234,51 @@
       #legend {
         margin: 8px 0 12px;
       }
-      #news { padding: 18px; }
-      #newsStatus { margin-bottom: 10px; }
-      #newsStatus.warn { color: #ffc779; }
-      #newsSources { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
-      #newsSources .chip { font-weight: 550; }
-      #newsSources .warn { color: #ffc779; }
-      .headline { display: block; padding: 12px 0; border-top: 1px solid #213540; }
-      .headline a { display: block; color: #f1f7fa; font-weight: 620; text-decoration: none; overflow-wrap: anywhere; }
-      .headline a:hover { color: #76ebbc; text-decoration: underline; }
-      .headline small { display: block; margin-top: 5px; }
-      #newsMore { width: 100%; margin-top: 12px; }
+      #news {
+        padding: 18px;
+      }
+      #newsStatus {
+        margin-bottom: 10px;
+      }
+      #newsStatus.warn {
+        color: #ffc779;
+      }
+      #newsSources {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin: 10px 0;
+      }
+      #newsSources .chip {
+        font-weight: 550;
+      }
+      #newsSources .warn {
+        color: #ffc779;
+      }
+      .headline {
+        display: block;
+        padding: 12px 0;
+        border-top: 1px solid #213540;
+      }
+      .headline a {
+        display: block;
+        color: #f1f7fa;
+        font-weight: 620;
+        text-decoration: none;
+        overflow-wrap: anywhere;
+      }
+      .headline a:hover {
+        color: #76ebbc;
+        text-decoration: underline;
+      }
+      .headline small {
+        display: block;
+        margin-top: 5px;
+      }
+      #newsMore {
+        width: 100%;
+        margin-top: 12px;
+      }
       #more {
         width: 100%;
       }
@@ -275,11 +309,229 @@
           padding: 22px;
         }
       }
+      [hidden] {
+        display: none !important;
+      }
+      .top,
+      .columns {
+        min-width: 0;
+      }
+      .columns > div {
+        min-width: 0;
+      }
+      #radar .label {
+        color: #78e7bb;
+        margin-bottom: 4px;
+      }
+      #radar h2 {
+        font-size: 23px;
+        margin: 0;
+      }
+      #radar {
+        background: linear-gradient(150deg, #102932 0, #101e28 30%);
+      }
+      select {
+        border: 1px solid #35515c;
+        background: #10232d;
+        color: #e5f3f4;
+        padding: 9px 12px;
+        border-radius: 10px;
+        font: inherit;
+        font-size: 13px;
+        max-width: 100%;
+      }
+      #summary {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin: 15px 0 10px;
+      }
+      #model {
+        line-height: 1.65;
+        color: #c4d2da;
+        overflow-wrap: anywhere;
+      }
+      #groups {
+        margin: 18px 0 13px;
+      }
+      #groups button {
+        padding: 8px 12px;
+      }
+      #marketRows details,
+      #scale {
+        border-top: 1px solid #263c48;
+      }
+      summary {
+        list-style: none;
+        cursor: pointer;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      .security {
+        display: grid;
+        align-items: center;
+        grid-template-columns: 1fr 1.2fr 1fr 1.1fr 1fr 12px;
+        gap: 12px;
+        padding: 13px 0;
+      }
+      .security small,
+      .security b {
+        display: block;
+      }
+      .security b {
+        font-size: 14px;
+      }
+      .security em {
+        color: #9db5c0;
+        font-style: normal;
+        text-align: right;
+      }
+      .security .chip {
+        justify-self: start;
+        letter-spacing: 0;
+      }
+      .security .bar {
+        display: block;
+        margin-top: 5px;
+        background: #314551;
+        border-radius: 6px;
+        height: 5px;
+        position: relative;
+      }
+      .bar:after {
+        content: "";
+        position: absolute;
+        left: 50%;
+        top: -2px;
+        height: 9px;
+        border-left: 1px solid #abc3cc;
+      }
+      .bar i {
+        display: block;
+        height: 100%;
+        border-radius: 6px;
+      }
+      #marketRows details[open] em {
+        transform: rotate(90deg);
+      }
+      .rbody {
+        background: #0a1720;
+        padding: 16px;
+        border-radius: 12px;
+        margin-bottom: 14px;
+        overflow-wrap: anywhere;
+      }
+      .rbody > p:first-child {
+        color: #e7f3fa;
+        margin-top: 0;
+        font-size: 14px;
+      }
+      .rbody .metrics {
+        grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+        margin: 10px 0;
+      }
+      #scale summary {
+        padding-top: 14px;
+        color: #9dcad1;
+        font-size: 13px;
+      }
+      .warn {
+        color: #ffc779;
+      }
+      .chart svg {
+        width: 100%;
+        height: 100%;
+        display: block;
+        touch-action: pan-y;
+      }
+      .chart output {
+        position: absolute;
+        pointer-events: none;
+        top: 0;
+        left: 0;
+        background: #071318ee;
+        border: 1px solid #345160;
+        border-radius: 10px;
+        font-size: 12px;
+        padding: 8px 12px;
+      }
+      #chartHint {
+        min-height: 18px;
+      }
+      #updated {
+        margin-top: 15px;
+      }
+      #news > summary {
+        margin-bottom: 0;
+      }
+      #news h2 {
+        margin: 0;
+      }
+      #news[open] h2 {
+        margin-bottom: 10px;
+      }
+      #news > summary h2:before {
+        content: "＋ ";
+        color: #8af2c6;
+      }
+      #news[open] > summary h2:before {
+        content: "− ";
+      }
+      #news {
+        background: #101e28;
+        border: 1px solid #213540;
+        border-radius: 18px;
+      }
+      .security:hover {
+        background: #19333e55;
+      }
+      @media (max-width: 680px) {
+        .security {
+          grid-template-columns: 1fr 1fr 1fr 12px;
+          gap: 7px;
+        }
+        .security .changes,
+        .security .price {
+          display: none;
+        }
+        .security b {
+          font-size: 13px;
+        }
+        .security .chip {
+          padding: 4px 5px;
+          font-size: 10px;
+        }
+        .security small {
+          font-size: 11px;
+        }
+        #groups button {
+          font-size: 12px;
+          padding: 7px 10px;
+        }
+        #radar {
+          padding: 15px;
+        }
+        #tour {
+          width: 100%;
+        }
+        #radar h2 {
+          font-size: 20px;
+        }
+        .chart {
+          height: 205px;
+        }
+        #news {
+          padding: 15px;
+        }
+        #news > summary {
+          gap: 2px;
+        }
+        .grid {
+          display: block;
+        }
+      }
     </style>
-    <script
-      defer
-      src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"
-    ></script>
   </head>
   <body>
     <main>
@@ -296,6 +548,10 @@
           <h1 id="value">—</h1>
           <b id="change"></b>
           <div class="metrics" id="metrics"></div>
+          <button
+            id="holdings"
+            style="margin-top: 16px; align-self: flex-start"
+          ></button>
           <p id="updated"></p>
         </section>
         <section>
@@ -305,22 +561,55 @@
           </div>
           <nav id="legend"></nav>
           <div class="chart">
-            <canvas id="plot" aria-label="Portföy ve kıyas değerleri"></canvas>
+            <div style="height: 100%" id="plot"></div>
           </div>
           <p id="chartHint"></p>
         </section>
       </div>
-      <section id="news" aria-label="Piyasa haberleri">
+      <section id="radar">
         <div class="row">
+          <div>
+            <div class="label">Vektör 2.0</div>
+            <h2>Piyasa taraması</h2>
+          </div>
+          <select id="tour" aria-label="Karar geçmişi"></select>
+        </div>
+        <div id="summary"></div>
+        <p id="model"></p>
+        <nav id="groups" aria-label="Piyasa filtresi"></nav>
+        <div id="marketRows"></div>
+        <details id="scale">
+          <summary>Puanı ve risk kurallarını nasıl okumalıyım?</summary>
+          <p>
+            Yön puanı 0’a yaklaştıkça düşüş, 100’e yaklaştıkça yükseliş baskısı
+            artar. 50 nötrdür. Puan bir kazanma olasılığı veya otomatik emir
+            değildir. Hesapta ortalamalar, MACD, RSI, 24 saatlik ve haftalık
+            hareketler kullanılır. Yüksek oynaklık ve aşırı RSI puanı nötre
+            yaklaştırır.
+          </p>
+          <p>
+            Risk kontrolü yalnız simülasyon çalıştığında yapılır. Kâr ve stop
+            eşikleri fiyat değişimi yerine brüt teminat getirisine göre
+            hesaplanır. Seans, veri kesintisi, fiyat boşluğu ve likidasyon
+            sonucu değiştirebilir. Yenile düğmesi son kaydı okur ve emir
+            üretmez.
+          </p>
+          <p id="rules"></p>
+        </details>
+      </section>
+      <details id="news">
+        <summary class="row">
           <h2>Piyasa haberleri</h2>
           <small id="newsUpdated"></small>
-        </div>
+        </summary>
         <p id="newsStatus" role="status">Haber akışı okunuyor…</p>
         <div id="newsSources"></div>
         <div id="newsList"></div>
         <button id="newsMore" hidden type="button">Tüm haberleri göster</button>
-        <p>Gemini bu haber başlıklarını ve mevcut kısa özetleri işlem kararında değerlendirir. AI yorumları işlem akışındadır.</p>
-      </section>
+        <p>
+          Gemini turunda haber başlıkları ve mevcut özetler modele iletilir.
+        </p>
+      </details>
       <nav id="filters"></nav>
       <div class="columns">
         <div>
@@ -373,20 +662,19 @@
         "</b></div>";
       let data,
         filter = 0,
-        limit = 40,
-        graph;
+        limit = 20;
       const hidden = new Set();
       const types = [
         "Tümü",
         "Kripto",
         "Hisse",
-        "Altın-Döviz",
+        "Metal ve döviz",
         "Sadece kaldıraçlı",
       ];
       function match(i) {
         const a = i.varlik,
           crypto = ["BTC", "ETH", "SOL"].includes(a),
-          fx = ["ALTIN", "USD", "EUR"].includes(a);
+          fx = ["ALTIN", "GUMUS", "USD", "EUR"].includes(a);
         return [
           true,
           crypto,
@@ -395,6 +683,220 @@
           i.kaldirac > 1,
         ][filter];
       }
+      let group = 0,
+        tourIndex = 0;
+      const groups = [
+        "Tümü",
+        "Kripto",
+        "BIST",
+        "Metaller",
+        "Döviz",
+        "Mevduat",
+        "Engelli",
+      ];
+      const money = (v) => (v == null ? "—" : tl(v)),
+        percent = (v) => (v == null ? "—" : pct(v));
+      function category(a) {
+        if (["BTC", "ETH", "SOL"].includes(a)) return 1;
+        if (["ALTIN", "GUMUS"].includes(a)) return 3;
+        if (["USD", "EUR"].includes(a)) return 4;
+        return a === "MEVDUAT" ? 5 : 2;
+      }
+      const labelAsset = (a) =>
+        ({ GUMUS: "Gümüş", ALTIN: "Altın", MEVDUAT: "Mevduat" })[a] || a;
+      function radar() {
+        const entries = [...(data.gunluk || [])].reverse();
+        $("tour").hidden = !entries.length;
+        $("tour").innerHTML = entries
+          .map(
+            (e, i) =>
+              '<option value="' +
+              i +
+              '">' +
+              (i ? "" : "Son tur · ") +
+              date(e.zaman) +
+              "</option>",
+          )
+          .join("");
+        if (!entries.length) {
+          $("summary").textContent =
+            "Henüz 2.0 taraması yok. İlk risk kontrolü veya Gemini turuyla varlık bazında kararlar burada görünecek.";
+          for (const id of ["model", "groups", "marketRows", "rules"])
+            $(id).replaceChildren();
+          return;
+        }
+        tourIndex = Math.min(entries.length - 1, tourIndex);
+        $("tour").value = tourIndex;
+        const entry = entries[tourIndex],
+          rows = Object.entries(entry.satirlar);
+        const opened = new Set(
+          [...document.querySelectorAll("#marketRows details[open]")].map(
+            (x) => x.dataset.key,
+          ),
+        );
+        $("summary").innerHTML = [
+          entry.mod,
+          rows.length + " varlık",
+          entry.bist ? "BIST açık" : "BIST kapalı",
+          rows.filter(([, x]) => x.fiyat == null).length + " eksik fiyat",
+          rows.filter(([, x]) => x.bekleme >= 3).length +
+            " tekrarlanan bekleme",
+        ]
+          .map(
+            (v, i) =>
+              '<span class="chip ' +
+              (i ? "" : "up") +
+              '">' +
+              esc(v) +
+              "</span>",
+          )
+          .join("");
+        $("model").textContent = entry.not_metni;
+        $("groups").innerHTML = groups
+          .map(
+            (g, i) =>
+              '<button data-i="' +
+              i +
+              '" class="' +
+              (i === group ? "active" : "") +
+              '">' +
+              g +
+              "</button>",
+          )
+          .join("");
+        const rules = data.ayarlar.risk;
+        $("rules").textContent = rules
+          ? "Başlangıç stopu %" +
+            rules.zarar_yuzde +
+            " • Takip %" +
+            rules.takip_baslangic +
+            " sonrası " +
+            rules.takip_fark_puan +
+            " puan geriden • " +
+            rules.kademeler
+              .map(
+                ([a, b]) =>
+                  "%" +
+                  a +
+                  " getiride kalanın %" +
+                  Math.round(b * 100) +
+                  "’i kapanır",
+              )
+              .join(" • ")
+          : "";
+        $("marketRows").innerHTML =
+          rows
+            .filter(
+              ([a, x]) =>
+                !group || category(a) === group || (group === 6 && x.engel),
+            )
+            .sort(
+              ([, a], [, b]) =>
+                Number(!!a.engel) - Number(!!b.engel) ||
+                (b.puan ?? -1) - (a.puan ?? -1),
+            )
+            .map(([a, x]) => {
+              const s = x.puan,
+                stats = x.donem || {},
+                v = stats.degisim_24s_yuzde;
+              const color =
+                s == null
+                  ? "#668291"
+                  : s >= 65
+                    ? "#77ebbc"
+                    : s <= 35
+                      ? "#ff868e"
+                      : "#9eb5c7";
+              const reason =
+                x.gerekce === x.ozet ? "" : "<p>" + esc(x.ozet) + "</p>";
+              const source = [x.kaynak, x.veri_zamani && date(x.veri_zamani)]
+                .filter(Boolean)
+                .join(" · ");
+              const warn =
+                x.engel || x.karar === "Ret"
+                  ? "warn"
+                  : x.karar === "Bekle" || x.karar === "İzle"
+                    ? ""
+                    : "up";
+              return (
+                '<details data-key="' +
+                esc(a) +
+                '" ' +
+                (opened.has(a) ? "open" : "") +
+                '><summary class="security">' +
+                "<span><b>" +
+                esc(labelAsset(a)) +
+                "</b><small>" +
+                groups[category(a)] +
+                "</small></span>" +
+                '<span class="price"><small>Fiyat</small><b>' +
+                money(x.fiyat) +
+                "</b></span>" +
+                '<span class="changes"><small>24 saat</small><b class="' +
+                (v == null ? "" : tone(v)) +
+                '">' +
+                percent(v) +
+                "</b></span>" +
+                "<span><small>Yön · " +
+                (s == null ? "—" : Number(s)) +
+                '</small><span class="bar"><i style="width:' +
+                Number(s ?? 0) +
+                "%;background:" +
+                color +
+                '"></i></span></span>' +
+                '<span class="chip ' +
+                warn +
+                '">' +
+                esc(x.karar) +
+                "</span><em>›</em></summary>" +
+                '<div class="rbody"><p>' +
+                esc(x.gerekce) +
+                "</p>" +
+                reason +
+                (x.referans
+                  ? '<p class="warn">Spot referans · ' +
+                    money(x.referans.fiyat) +
+                    " / g · " +
+                    esc(x.referans.kaynak) +
+                    " · " +
+                    date(x.referans.zaman) +
+                    " · Son bilinen kurla, emir dışı.</p>"
+                  : "") +
+                '<div class="metrics">' +
+                metric("Fiyat", money(x.fiyat)) +
+                metric("24 saat", percent(v)) +
+                metric("7 gün", percent(stats.degisim_7g_yuzde)) +
+                metric("30 gün", percent(stats.degisim_30g_yuzde)) +
+                metric("7 gün düşük", money(stats.dusuk_7g)) +
+                metric("7 gün yüksek", money(stats.yuksek_7g)) +
+                metric("Önceki puan", esc(x.onceki_puan ?? "—")) +
+                metric("Ardışık bekleme", Number(x.bekleme)) +
+                "</div>" +
+                (Object.keys(x.ek_teminat_tavani || {}).length
+                  ? "<p>Tur başında eklenebilir teminat sınırı · " +
+                    Object.entries(x.ek_teminat_tavani)
+                      .map(([k, m]) => esc(k) + "× " + tl(m))
+                      .join(" / ") +
+                    "</p>"
+                  : "") +
+                "<small>" +
+                esc(source || "İşlem fiyatı alınamadı") +
+                "</small></div></details>"
+              );
+            })
+            .join("") || "<p>Bu filtrede kayıt yok.</p>";
+      }
+      $("tour").onchange = (e) => {
+        tourIndex = Number(e.target.value);
+        radar();
+      };
+      $("groups").onclick = (e) => {
+        const b = e.target.closest("button");
+        if (b) {
+          group = +b.dataset.i;
+          radar();
+        }
+      };
       function render() {
         const d = data,
           p = d.portfoy;
@@ -412,6 +914,20 @@
           metric("Başlangıç", tl(d.baslangic_nakit)) +
           metric("Likidasyon", Number(p.likidasyon_sayisi));
         $("updated").textContent = "Son güncelleme · " + date(d.guncelleme);
+        const stale = Date.now() - Date.parse(d.guncelleme) > 4 * 3600000;
+        $("updated").className = stale ? "warn" : "";
+        if (stale) $("updated").textContent += " • Eski kayıt";
+        $("holdings").textContent =
+          d.pozisyonlar.length +
+          " açık pozisyon · " +
+          tl(d.pozisyonlar.reduce((n, i) => n + i.anlik_kar_zarar, 0)) +
+          " ↘";
+        $("holdings").onclick = () => {
+          filter = 0;
+          panels();
+          $("posTitle").scrollIntoView();
+        };
+        radar();
         panels();
         chart();
       }
@@ -446,7 +962,7 @@
                 Number(i.kaldirac) +
                 '×</span></div><div class="metrics">' +
                 metric("Giriş", tl(i.giris_fiyati)) +
-                metric("Güncel", tl(i.guncel_fiyat)) +
+                metric("Son değer", tl(i.guncel_fiyat)) +
                 metric(
                   "Anlık K/Z",
                   tl(i.anlik_kar_zarar) + "<br>" + pct(i.anlik_kar_zarar_yuzde),
@@ -455,7 +971,23 @@
                 metric("Teminat", tl(i.teminat)) +
                 metric("Likidasyon", liq == null ? "—" : tl(liq)) +
                 metric("Adet", num(i.adet, 9)) +
+                metric(i.takip ? "İz süren stop" : "Stop", money(i.stop)) +
+                metric(
+                  "Kâr kademesi",
+                  i.kademe == null
+                    ? "—"
+                    : Number(i.kademe) +
+                        " / " +
+                        data.ayarlar.risk.kademeler.length,
+                ) +
+                metric("Pozisyon büyüklüğü", tl(i.adet * i.guncel_fiyat)) +
+                metric("Yönün en iyi fiyatı", money(i.zirve)) +
                 "</div>" +
+                (data.gunluk?.at(-1)?.satirlar[i.varlik]?.engel
+                  ? '<p class="warn">' +
+                    esc(data.gunluk.at(-1).satirlar[i.varlik].engel) +
+                    " • Son kayıt gösteriliyor</p>"
+                  : "") +
                 (dist != null
                   ? '<p><span class="chip ' +
                     (dist < 10 ? "alert" : "") +
@@ -480,7 +1012,7 @@
               let t = "<time>" + date(i.zaman) + "</time>";
               if ("not" in i)
                 return (
-                  '<article class="note"><div class="row"><b>AI notu</b>' +
+                  '<article class="note"><div class="row"><b>Tur notu</b>' +
                   t +
                   "</div><p>" +
                   esc(i.not) +
@@ -494,6 +1026,7 @@
                 '"><div class="row"><b><span class="chip ' +
                 (danger ? "alert" : "") +
                 '">' +
+                (i.kaynak === "Risk" ? "Risk • " : "") +
                 esc(i.islem) +
                 "</span> " +
                 esc(i.varlik) +
@@ -505,6 +1038,8 @@
                 tl(i.fiyat) +
                 " · Miktar " +
                 tl(i.miktar_tl) +
+                " · Komisyon " +
+                tl(i.komisyon) +
                 "</p><p>" +
                 esc(i.gerekce) +
                 "</p>" +
@@ -552,73 +1087,127 @@
           data.gecmis.length < 2
             ? "İkinci değerlemede çizgiler oluşacak."
             : "Kıyas serilerini açmak veya gizlemek için adlarına dokun.";
-        if (!window.Chart) {
-          $("chartHint").textContent =
-            "Grafik kitaplığı yüklenemedi. İnternet bağlantısını kontrol et.";
+        const root = $("plot"),
+          w = Math.max(230, root.clientWidth),
+          h = root.clientHeight || 220;
+        const lines = series.filter(
+          ([, , rows], i) => !hidden.has(i) && rows.length,
+        );
+        const points = lines.flatMap(([, , rows]) => rows);
+        if (!points.length) {
+          root.innerHTML = "";
+          $("chartHint").textContent = "Görmek istediğin seriyi seç.";
           return;
         }
-        graph?.destroy();
-        graph = new Chart($("plot"), {
-          type: "line",
-          data: {
-            datasets: series.map(([label, color, rows], i) => ({
-              label,
-              data: rows.map((r) => ({
-                x: Date.parse(r.zaman),
-                y: r.deger ?? r.toplam_deger,
-              })),
-              hidden: hidden.has(i),
-              borderColor: color,
-              backgroundColor: color,
-              pointRadius: rows.length < 3 ? 4 : 0,
-              pointHoverRadius: 4,
-              borderWidth: i ? 1.7 : 3,
-              spanGaps: true,
-            })),
-          },
-          options: {
-            maintainAspectRatio: false,
-            animation: false,
-            interaction: { intersect: false, mode: "nearest", axis: "x" },
-            plugins: {
-              legend: { display: false },
-              tooltip: {
-                callbacks: {
-                  title: (v) => date(v[0].parsed.x),
-                  label: (i) => i.dataset.label + " " + tl(i.parsed.y),
-                },
-              },
-            },
-            scales: {
-              x: {
-                type: "linear",
-                grid: { display: false },
-                ticks: {
-                  maxTicksLimit: 4,
-                  color: "#94aeba",
-                  callback: (x) =>
-                    new Date(x).toLocaleString("tr-TR", {
-                      timeZone: "Europe/Istanbul",
-                      day: "numeric",
-                      month: "short",
-                      hour: "2-digit",
-                      minute: "2-digit",
-                    }),
-                },
-              },
-              y: {
-                grid: { color: "#20323c" },
-                ticks: {
-                  color: "#94aeba",
-                  maxTicksLimit: 6,
-                  callback: (y) => y.toLocaleString("tr-TR"),
-                },
-              },
-            },
-          },
-        });
+        const times = points.map((r) => Date.parse(r.zaman)),
+          values = points.map((r) => r.deger ?? r.toplam_deger);
+        const start = Math.min(...times),
+          end = Math.max(...times),
+          min = Math.min(...values),
+          max = Math.max(...values);
+        const pad = Math.max(1, (max - min) * 0.09);
+        const px = (t) =>
+          50 + ((w - 60) * (t - start)) / Math.max(1, end - start);
+        const py = (v) =>
+          10 + ((h - 40) * (max + pad - v)) / (max - min + 2 * pad);
+        let html =
+          '<svg role="img" aria-label="Portföy değerlerinin zaman içindeki değişimi" viewBox="0 0 ' +
+          w +
+          " " +
+          h +
+          '">';
+        for (let j = 0; j < 5; j++) {
+          const v = max + pad - ((max - min + 2 * pad) * j) / 4,
+            y = py(v);
+          html +=
+            '<path stroke="#233b47" d="M50 ' +
+            y +
+            " H" +
+            w +
+            '"/><text x="0" y="' +
+            (y + 4) +
+            '" font-size="10" fill="#95acb9">' +
+            Math.round(v).toLocaleString("tr-TR") +
+            "</text>";
+        }
+        for (const [name, c, rows] of [...lines].reverse()) {
+          const pts = rows.map((r) => [
+            px(Date.parse(r.zaman)),
+            py(r.deger ?? r.toplam_deger),
+          ]);
+          const [x, y] = pts.at(-1);
+          html +=
+            '<polyline fill="none" stroke-linejoin="round" stroke="' +
+            c +
+            '" stroke-width="' +
+            (name === "Portföy" ? 2.8 : 1.55) +
+            '" points="' +
+            pts.map((p) => p.join(",")).join(" ") +
+            '"/><circle cx="' +
+            x +
+            '" cy="' +
+            y +
+            '" r="3" fill="' +
+            c +
+            '"/>';
+        }
+        for (const j of start === end ? [0] : [0, 0.5, 1]) {
+          const t = start + (end - start) * j;
+          html +=
+            '<text x="' +
+            px(t) +
+            '" y="' +
+            (h - 6) +
+            '" fill="#9bb2bf" font-size="10" text-anchor="' +
+            (j === 0 ? "start" : j === 1 ? "end" : "middle") +
+            '">' +
+            new Date(t).toLocaleString("tr-TR", {
+              timeZone: "Europe/Istanbul",
+              day: "numeric",
+              month: "short",
+            }) +
+            "</text>";
+        }
+        root.innerHTML = html + "</svg><output hidden></output>";
+        const tip = root.querySelector("output");
+        root.onpointermove = root.onpointerdown = (e) => {
+          const dx = e.clientX - root.getBoundingClientRect().left,
+            t =
+              start +
+              (end - start) * Math.min(1, Math.max(0, (dx - 50) / (w - 60)));
+          const tick = times.reduce((a, b) =>
+            Math.abs(b - t) < Math.abs(a - t) ? b : a,
+          );
+          tip.innerHTML =
+            date(tick) +
+            lines
+              .map(([name, c, rows]) => {
+                const p = rows.findLast((r) => Date.parse(r.zaman) <= tick);
+                return (
+                  '<br><span style="color:' +
+                  c +
+                  '">' +
+                  name +
+                  " · " +
+                  (p ? tl(p.deger ?? p.toplam_deger) : "—") +
+                  (p && Date.parse(p.zaman) < tick ? " *" : "") +
+                  "</span>"
+                );
+              })
+              .join("") +
+            "<br>* Önceki kayıt";
+          tip.hidden = false;
+          tip.style.left = dx < w / 2 ? "auto" : "0";
+          tip.style.right = dx < w / 2 ? "0" : "auto";
+        };
+        root.onpointerleave = () => (tip.hidden = true);
       }
-      let newsRows = [], newsExpanded = false, newsRequest = 0;
+      window.addEventListener("resize", () => {
+        if (data) chart();
+      });
+      let newsRows = [],
+        newsExpanded = false,
+        newsRequest = 0;
       function renderNews() {
         $("newsList").replaceChildren();
         for (const h of newsRows.slice(0, newsExpanded ? newsRows.length : 6)) {
@@ -636,33 +1225,60 @@
           } catch {}
           title.textContent = h.baslik;
           const meta = document.createElement("small");
-          meta.textContent = h.kaynak + " · " + h.kategori + " · " + date(h.yayin_zamani) + " · " + h.id;
+          meta.textContent =
+            h.kaynak +
+            " · " +
+            h.kategori +
+            " · " +
+            date(h.yayin_zamani) +
+            " · " +
+            h.id;
           row.append(title, meta);
           $("newsList").append(row);
         }
         $("newsMore").hidden = newsRows.length <= 6;
-        $("newsMore").textContent = newsExpanded ? "Daha az göster" : "Tüm " + newsRows.length + " haberi göster";
+        $("newsMore").textContent = newsExpanded
+          ? "Daha az göster"
+          : "Tüm " + newsRows.length + " haberi göster";
       }
       async function refreshNews() {
         const request = ++newsRequest;
         try {
-          const r = await fetch("news.json?t=" + Date.now(), {cache: "no-store"});
+          const r = await fetch("news.json?t=" + Date.now(), {
+            cache: "no-store",
+          });
           if (!r.ok) throw Error();
           const d = await r.json();
-          if (!Array.isArray(d.haberler) || !Array.isArray(d.kaynaklar)) throw Error();
+          if (!Array.isArray(d.haberler) || !Array.isArray(d.kaynaklar))
+            throw Error();
           if (request !== newsRequest) return;
           newsRows = d.haberler;
           $("newsUpdated").textContent = "Tarama · " + date(d.guncelleme);
           const age = (Date.now() - Date.parse(d.guncelleme)) / 3600000;
-          const failed = d.kaynaklar.filter(s => s.durum === "ERISIM_HATASI").length;
+          const failed = d.kaynaklar.filter(
+            (s) => s.durum === "ERISIM_HATASI",
+          ).length;
           const stale = !Number.isFinite(age) || age > 4 || age < -0.1;
-          $("newsStatus").textContent = (stale ? "Eski tarama · " : "") + d.durum + " · " + newsRows.length + " haber" + (failed ? " · " + failed + " kaynak erişilemedi" : "");
-          $("newsStatus").classList.toggle("warn", stale || !!failed || !newsRows.length || d.test);
+          $("newsStatus").textContent =
+            (stale ? "Eski tarama · " : "") +
+            d.durum +
+            " · " +
+            newsRows.length +
+            " haber" +
+            (failed ? " · " + failed + " kaynak erişilemedi" : "");
+          $("newsStatus").classList.toggle(
+            "warn",
+            stale || !!failed || !newsRows.length || d.test,
+          );
           $("newsSources").replaceChildren();
           for (const s of d.kaynaklar) {
             const badge = document.createElement("span");
-            badge.className = "chip" + (s.durum === "ERISIM_HATASI" ? " warn" : "");
-            badge.textContent = s.kaynak + " · " + (s.durum === "ERISIM_HATASI" ? "erişilemedi" : s.adet);
+            badge.className =
+              "chip" + (s.durum === "ERISIM_HATASI" ? " warn" : "");
+            badge.textContent =
+              s.kaynak +
+              " · " +
+              (s.durum === "ERISIM_HATASI" ? "erişilemedi" : s.adet);
             $("newsSources").append(badge);
           }
           renderNews();
@@ -671,12 +1287,16 @@
           newsRows = [];
           $("newsUpdated").textContent = "";
           $("newsSources").replaceChildren();
-          $("newsStatus").textContent = "Haber akışı henüz hazır değil veya ağ erişimi yok.";
+          $("newsStatus").textContent =
+            "Haber akışı henüz hazır değil veya ağ erişimi yok.";
           $("newsStatus").classList.add("warn");
           renderNews();
         }
       }
-      $("newsMore").onclick = () => { newsExpanded = !newsExpanded; renderNews(); };
+      $("newsMore").onclick = () => {
+        newsExpanded = !newsExpanded;
+        renderNews();
+      };
       async function refresh() {
         refreshNews();
         $("refresh").disabled = true;
@@ -690,7 +1310,10 @@
           data = d;
           $("status").textContent = r.headers.get("X-Offline")
             ? "Çevrimdışı · Son kayıt gösteriliyor."
-            : "";
+            : "Son kayıt okundu · " +
+              new Date().toLocaleTimeString("tr-TR", {
+                timeZone: "Europe/Istanbul",
+              });
           render();
         } catch (e) {
           $("status").textContent = data

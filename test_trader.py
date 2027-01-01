@@ -135,21 +135,20 @@ class Engine(unittest.TestCase):
             market.convert([(0, 10, 11, 10)], [(0, 30, 30, 30)])[0], (0, 300, 330, 300)
         )
 
-    def test_retry(self):
+    def test_single_call_no_retry(self):
         ok = dict(emirler=[], genel_not="bekle")
         with (
             patch.dict(tr.os.environ, GEMINI_API_KEY="test"),
             patch.object(tr, "reserve", return_value=True),
             patch.object(tr, "now", return_value=self.t),
-            patch.object(tr.time, "sleep"),
             patch.object(
                 tr,
                 "gemini",
                 side_effect=[HTTPError("", 429, "", None, None), ValueError(), ok],
             ) as api,
         ):
-            self.assertEqual(tr.ask({}, self.t, False), ok)
-            self.assertEqual(api.call_count, 3)
+            self.assertIn("429", tr.ask({}, self.t, False)["genel_not"])
+            self.assertEqual(api.call_count, 1)
 
     def test_quota(self):
         with TemporaryDirectory() as root, chdir(root):
