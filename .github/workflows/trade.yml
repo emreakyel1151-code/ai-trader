@@ -1,9 +1,16 @@
 name: Sanal Trader
 on:
-  schedule:
-    - cron: "0 */2 * * *"
-      timezone: "Europe/Istanbul"
+  # Otomatik tur kapalı. İstenirse aşağıdaki iki satırı etkinleştirin.
+  # schedule:
+  #   - cron: "0 */2 * * *"
   workflow_dispatch:
+    inputs:
+      mode:
+        description: "Panel = yalnız yayın. Risk = Gemini olmadan değerleme ve risk işlemleri. Gemini = tam tur."
+        required: true
+        default: panel
+        type: choice
+        options: [panel, risk, gemini]
 permissions:
   contents: write
   pages: write
@@ -28,20 +35,26 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: python -m unittest -v
-      - name: Simülasyon
+      - name: Sanal tur
+        if: inputs.mode == 'risk' || inputs.mode == 'gemini' || github.event_name == 'schedule'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          MODE: ${{ inputs.mode || 'gemini' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          python trader.py --live
-      - name: Durumu kaydet
-        run: |
+          if [ "$MODE" = "risk" ]; then
+            python trader.py --live --risk-only
+          else
+            python trader.py --live --with-ai
+          fi
           git add data.json runtime.json
           if [ -f news.json ]; then git add news.json; fi
           git diff --cached --quiet || git commit -m "Update virtual portfolio"
           git push origin HEAD:main
+      - name: Paneli hazırla
+        run: |
           mkdir -p _site
           cp index.html manifest.json sw.js icon*.png data.json _site/
           if [ -f news.json ]; then cp news.json _site/; fi
